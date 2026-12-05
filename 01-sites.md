@@ -1,7 +1,7 @@
 ---
 title: "网站资源总表"
-description: "原文 100 个设计网站 + 15 个文章之外补充站点：内容、资源类型、作品风格、适用场景、推荐用途与逐站核验状态（表一）"
-updated: 2026-11-26
+description: "原文 100 个设计网站 + 16 个文章之外补充站点：内容、资源类型、作品风格、适用场景、推荐用途与逐站核验状态（表一）"
+updated: 2026-12-05
 tags: [sites, resources, verification, design-kb]
 ---
 
@@ -9,7 +9,7 @@ tags: [sites, resources, verification, design-kb]
 
 > 核验日期：2026-11-15（Asia/Shanghai）。方法：curl（桌面 UA）→ 失败则 WebFetch → 再用无头 Chrome 截图。各站点收录数量等简介信息整理自公开介绍。
 
-**核验统计（文章 100 个）**：✅ 已核验 97｜🟡 部分核验 2｜❌ 访问失败 1　**扩展 15 个**：✅ 13｜🟡 1｜❌ 1
+**核验统计（文章 100 个）**：✅ 已核验 97｜🟡 部分核验 2｜❌ 访问失败 1　**扩展 16 个**：✅ 14｜🟡 1｜❌ 1
 
 ## 表一 网站资源总表
 
@@ -936,7 +936,7 @@ tags: [sites, resources, verification, design-kb]
 - 使用场景与价值：品牌设计判断力；看新旧对比
 - 核验：✅ 已核验（2026-11-15）curl HTTP 200，页面标题「Brand New」
 
-## 文章之外补充（扩展 15 个，不计入 100）
+## 文章之外补充（扩展 16 个，不计入 100）
 
 > 以下为补充收录的中文站与常用站，统一归类为「文章之外补充」。
 
@@ -957,3 +957,4 @@ tags: [sites, resources, verification, design-kb]
 | S13 | Httpster（文章之外补充） | https://httpster.net/ | 网页灵感合集 | 网页灵感 | 现代网页、大字 | 网页灵感 | ✅ 已核验：curl HTTP 200，页面标题「Website Design Inspiration ／ Httpster」 |
 | S14 | Logo Design Love（文章之外补充） | https://www.logodesignlove.com/ | Logo 与品牌识别博客 | 媒体/品牌 | 经典标志设计 | Logo 设计参考 | ✅ 已核验：curl HTTP 200，页面标题「Logo Design Love ／ on logos, symbols, icons, and m」 |
 | S15 | styles.refero.design（文章之外补充） | https://styles.refero.design/ | Refero 免费子站：真实网站的 DESIGN.md 风格库（原文提及） | AI设计规范 | 真实网站配色/字体/间距 | 喂给AI的风格规范 | ✅ 已核验：curl HTTP 200，页面标题「Website Styles & DESIGN.md Library ／ Refero Styles」 |
+| S16 | Contra Labs: Frontier Design Benchmark（文章之外补充） | https://contralabs.com/frontierdesign/rubric | 真实商业 Brief 的 AI 网页设计基准：3 领域 × 11 维度 Rubric、AI Slop 检测、Human Golden 对照画廊（/gallery）及 CC-BY-4.0 开源样本集（HF） | AI设计评估/基准 | 商业落地页与产品 UI（Human Golden vs 前沿模型对照） | 网页/UI 验收自查、去 AI 味、同题人机对照 | ✅ 已核验（2026-12-05）：rubric/gallery/research/HF 均 HTTP 200，已拉取 49 条设计师评语与 191 条 Rubric 评分 |

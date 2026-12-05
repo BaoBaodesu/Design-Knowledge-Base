@@ -1,7 +1,7 @@
 ---
 title: "来源与访问状态"
 description: "初始学习资料与所有风格/受众引用来源及其访问状态"
-updated: 2026-11-26
+updated: 2026-12-05
 tags: [sources, citations, design-kb]
 ---
 
@@ -125,5 +125,14 @@ tags: [sources, citations, design-kb]
 | 配方 R01（瑞士/包豪斯） | [芝加哥艺术博物馆：Armin Hofmann《Silkscreen Portfolio》](https://www.artic.edu/artworks/228746/silkscreen-portfolio) | T1 | HTTP 200，已核验 AIC API metadata（2026-11-25） |
 | 配方 R01（瑞士/包豪斯） | [芝加哥艺术博物馆：Herbert Bayer《50 Years Bauhaus Exhibition Poster》](https://www.artic.edu/artworks/229987/50-years-bauhaus-exhibition-poster) | T1 | HTTP 200，已核验 AIC API metadata（2026-11-25） |
 
+## AI 设计评估与基准来源（2026-12-05）
+
+| 来源 | 链接 | 协议/说明 | 访问与核验状态 |
+|---|---|---|---|
+| Contra Labs：Frontier Design Benchmark Rubric | https://contralabs.com/frontierdesign/rubric | 3 领域 × 11 维度 / 35 细项评审标准与 AI Slop 检测说明 | ✅ HTTP 200（2026-12-05，标题「Rubric · Frontier Design Benchmark」） |
+| Contra Labs：Frontier Design Benchmark Gallery | https://contralabs.com/frontierdesign/gallery | 真实商业 Brief 的 Human Golden vs AI 并排对照画廊 | ✅ HTTP 200（2026-12-05，标题「Gallery · Frontier Design Benchmark」） |
+| Contra Labs：Frontier Design Benchmark 研究报告 | https://contralabs.com/research/frontier-design-benchmark | 评测方法论、专业设计师盲测相关性与 AI 弱点分析 | ✅ HTTP 200（2026-12-05，标题「Frontier Design Benchmark: Evaluating AI Design · Contra Labs」） |
+| Hugging Face：`contralabs/Frontier-Design-Benchmark` | https://huggingface.co/datasets/contra-labs/Frontier-Design-Benchmark | CC-BY-4.0 开源样本集（12 完整 Brief / 191 站点 / 49 条设计师评语 / Rubric 评分） | ✅ 2026-12-05 已通过 HF API 与 Datasets Server 拉取 README、`rationale`（49 条）与 `rubric_scores`（191 条） |
+
 ## 网站核验明细
-见 `data/verification.tsv`（115 个初始站点及 10 个扩展风格档案的方法、HTTP 状态、最终地址、结论）与 `01-sites.md` 表一最后一列。
+见 `data/verification.tsv`（116 个站点及 10 个扩展风格档案的方法、HTTP 状态、最终地址、结论）与 `01-sites.md` 表一最后一列。

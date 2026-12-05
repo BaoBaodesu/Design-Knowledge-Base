@@ -41,7 +41,7 @@
 |---|---|---|---|
 | 海报 | swiss、acid、riso、kinetic、bauhaus、memphis、guochao | Tokyo TDC(10)、D&AD(7)、One Show & ADC(8)、Fonts In Use(86)、Typewolf(85)、Savee(98)、It's Nice That(99)、Pinterest(95) | 03 受众 → 06 组合 → 07 提示词 |
 | 品牌 / VI | minimal、swiss、editorial、luxury、organic、guochao | Brand New(100)、D&AD(7)、Savee(98)、Fonts In Use(86)、Logo Design Love(S14)、Behance(S1) | 03 受众 → 05 精选 |
-| 网页 / UI | minimal、bento、glass、darkmode、neobrutal、webgl、flat | Awwwards(2)、Recent(59)、Siteinspire(60)、Land-book(61)、Landingfolio(62)、Mobbin(43)、Refero(45)、awesome-design-md(63)、Apple HIG(49)、Material 3(50)、Vercel Guidelines(51)、Impeccable(52) | 03 中 NN/g 的可用性结论；用 Vercel Guidelines / WCAG 自查 |
+| 网页 / UI | minimal、bento、glass、darkmode、neobrutal、webgl、flat | Awwwards(2)、Recent(59)、Siteinspire(60)、Land-book(61)、Landingfolio(62)、Mobbin(43)、Refero(45)、awesome-design-md(63)、Apple HIG(49)、Material 3(50)、Vercel Guidelines(51)、Impeccable(52)、Frontier Design Benchmark(S16) | 03 中 NN/g 的可用性结论；用 Vercel Guidelines / WCAG / 11 中 FDB 清单自查 |
 | 社媒内容 / 短视频 | kinetic、clay、y2k、gradient、neobrutal、acid | Motionographer(13)、Promonews(21)、Golden Wolf(25)、EyeCannndy(40)、Cosmos(97)、Pinterest(95) | 07 提示词；平台审美差异见 03 地域/平台观察 |
 | 电商 | clay、guochao、organic、minimal、flat（Flat 2.0） | 花瓣(S4)、站酷(S3)、Landingfolio(62)、Mobbin(43)、Page Flows(44，结账/订阅流程)、Pinterest(95) | 原文 100 个里没有专门的电商站，需要说明这一点 |
 | AI 出图 / AI 视频 | 任意风格，先在 07 找模板 | ShotDeck(36)、StillsLab(38)、Flim(39)、EyeCannndy(40)、StudioBinder(41)、Runway AIF(9)、styles.refero.design(S15) | 07 的「通用应用建议」 |
