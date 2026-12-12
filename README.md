@@ -64,3 +64,7 @@
 - **参考来源**：优先整理自官方文档、博物馆/学术机构与专业设计社区，完整引用列表见 [sources.md](sources.md)。
 - **链接核验**：全库 115 个网站均做过访问检查（已核验 110、部分核验 3、访问失败 2），明细见 [data/verification.tsv](data/verification.tsv)。
 - **研究过程**：各轮整理与核对记录存档在 `notes/` 目录，供查阅背景与脉络。
+
+## 可选个人设计记忆
+
+本地 CLI 位于 `scripts/design_memory.py`。私库单独初始化，使用方式见[个性化设计记忆协议](13-personal-taste-memory-and-decision-tree.md)。

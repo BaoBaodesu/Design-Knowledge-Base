@@ -10,6 +10,8 @@ Agent 请先读 AGENTS.md 了解检索路径与推荐规则；程序化检索优
 - [11-design-evaluation.md](11-design-evaluation.md): 视觉设计验收与评分
 - [12-style-compatibility-and-composition.md](12-style-compatibility-and-composition.md): 9×9 类型兼容矩阵、维度所有权、风格对兼容表与 Agent 自主组合 6 步算法
 
+- [个性化设计记忆协议](13-personal-taste-memory-and-decision-tree.md) · 可选本地 CLI 接入、八维参考、确认与蒸馏
+
 ## 机器可读扩展数据
 
 - [data/style-relations.json](data/style-relations.json): 扩展风格完整档案、T1–T3 分级来源、作品级参考图、概念边界、关系图谱与主库 29 种风格类型映射

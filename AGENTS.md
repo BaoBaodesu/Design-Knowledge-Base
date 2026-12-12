@@ -26,6 +26,8 @@
 
 ## 2. Agent 视觉设计工作流
 
+- 创意方向、旧作或系列相关任务可先查询已配置的个人记忆。缺失即沿用公库流程。见[个性化设计记忆协议](13-personal-taste-memory-and-decision-tree.md)。
+
 - 先读 `08-agent-visual-design-system.md`，识别交付物、主体约束、受众、平台与画幅。
 - 查 `data/kb.json` 获取现有风格，再查 `data/style-relations.json` 获取扩展档案、来源、参考图和边界；组合时查 `data/visual-recipes.json` 与 `10-visual-recipes.md`。
 - 每次只选一个主风格，最多两个辅助风格。说明辅助风格具体作用于版式、几何、色彩、材质或图像技法中的哪一项。

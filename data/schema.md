@@ -87,3 +87,7 @@
 - `data/compatibility-matrix.json`：包含 `type_compatibility_matrix`（9×9 类型兼容矩阵）、`dimension_ownership_rules`（主/辅/点缀权重与维度槽位规则）、`deliverable_constraints`（6 类交付物约束）与 `style_pairs[]`（34 组具体风格对兼容规则及关联 `recipe_id`）。
 - `data/extended-prompts.json`：`prompts[]`（共 16 条，覆盖 10 个扩展风格 + 6 个高频主库风格）除兼容 `kb.json` 的基础字段外，新增 `source_layer` 与 `modular_tokens`（`layout_tokens`、`geometry_tokens`、`palette_tokens`、`material_tokens`、`treatment_tokens`、`lighting_tokens`、`identity_guard`），支持 Agent 按维度拼装提示词。
 - 类型本体定义与使用规则见 `09-style-taxonomy-and-relations.md`；Agent 路由见 `08-agent-visual-design-system.md`；自主组合与兼容矩阵见 `12-style-compatibility-and-composition.md`；验收规则见 `11-design-evaluation.md`。
+
+## 个人记忆的维度映射
+
+公共组合规则沿用原维度。入个人记忆时 `image_treatment` 和 `lighting` 并入 `materials`，视频补充 `motion`、`pacing`、`transition`。
