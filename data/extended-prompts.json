@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.0.0",
-  "updated": "2026-11-25",
-  "description": "面向 Agent 自主组合的扩展提示词库：覆盖全部 10 个扩展风格与 6 个高频主库风格，每条提供完整中英文模板及按视觉维度拆分的 modular_tokens，便于跨风格精准抽取局部维度而不整段冲突堆叠。",
+  "schema_version": "1.1.0",
+  "updated": "2026-12-13",
+  "description": "面向 Agent 自主组合的扩展提示词库：覆盖全部 15 个扩展风格（含 5 个动画/三渲二 NPR 风格）与 6 个高频主库风格，每条提供完整中英文模板及按视觉维度拆分的 modular_tokens。",
   "usage_rules": [
     "单风格任务可直接使用 style_en / style_zh 与 composition / lighting / palette / negative。",
     "跨风格自主组合时，从主风格读取 layout_tokens + geometry_tokens（及核心 style_en），从辅助风格仅抽取 1–2 个维度（如 material_tokens 或 treatment_tokens），并合并 identity_guard 与 negative。",
@@ -21,12 +21,28 @@
       "compatibility": "通用（MJ / SD / Flux）；海报文字建议后期排版",
       "tips": "只保留一条主导斜线，不要把所有元素都倾斜；红黑米白是经典组合但并非唯一选择",
       "modular_tokens": {
-        "layout_tokens": ["single dominant diagonal axis", "asymmetric constructivist poster grid"],
-        "geometry_tokens": ["geometric wedges, rings and sharp rectangular blocks", "strong scale contrast"],
-        "palette_tokens": ["signal red, deep black and warm cream paper"],
-        "material_tokens": ["matte letterpress paper grain", "flat spot-ink overprint"],
-        "treatment_tokens": ["angular photomontage cutouts", "high-contrast graphic simplification"],
-        "lighting_tokens": ["flat high-contrast graphic contrast"],
+        "layout_tokens": [
+          "single dominant diagonal axis",
+          "asymmetric constructivist poster grid"
+        ],
+        "geometry_tokens": [
+          "geometric wedges, rings and sharp rectangular blocks",
+          "strong scale contrast"
+        ],
+        "palette_tokens": [
+          "signal red, deep black and warm cream paper"
+        ],
+        "material_tokens": [
+          "matte letterpress paper grain",
+          "flat spot-ink overprint"
+        ],
+        "treatment_tokens": [
+          "angular photomontage cutouts",
+          "high-contrast graphic simplification"
+        ],
+        "lighting_tokens": [
+          "flat high-contrast graphic contrast"
+        ],
         "identity_guard": "preserve character silhouette, face and key costume markers despite geometric cropping"
       }
     },
@@ -43,12 +59,27 @@
       "compatibility": "通用；适合模块化海报与角色卡，避免过度抽象导致角色失真",
       "tips": "区分 Mondrian 的严格正交体系与 Van Doesburg 的对角线实验；颜色用于划分平面而非渐变装饰",
       "modular_tokens": {
-        "layout_tokens": ["strict orthogonal horizontal and vertical grid", "asymmetric rectangular division"],
-        "geometry_tokens": ["rectangular color planes", "crisp black structural grid lines"],
-        "palette_tokens": ["primary red, yellow, blue anchored by white, black and gray"],
-        "material_tokens": ["flat matte color planes", "clean uncoated paper surface"],
-        "treatment_tokens": ["geometric modular abstraction of background and framing"],
-        "lighting_tokens": ["flat even graphic lighting"],
+        "layout_tokens": [
+          "strict orthogonal horizontal and vertical grid",
+          "asymmetric rectangular division"
+        ],
+        "geometry_tokens": [
+          "rectangular color planes",
+          "crisp black structural grid lines"
+        ],
+        "palette_tokens": [
+          "primary red, yellow, blue anchored by white, black and gray"
+        ],
+        "material_tokens": [
+          "flat matte color planes",
+          "clean uncoated paper surface"
+        ],
+        "treatment_tokens": [
+          "geometric modular abstraction of background and framing"
+        ],
+        "lighting_tokens": [
+          "flat even graphic lighting"
+        ],
         "identity_guard": "keep character face and recognizable silhouette intact while abstracting surrounding panels"
       }
     },
@@ -65,12 +96,27 @@
       "compatibility": "通用；MJ / Flux 对石版插画表现极佳",
       "tips": "边框应与人物发丝、衣摆形成呼应而非生硬套框；确保面部周围保留呼吸空间",
       "modular_tokens": {
-        "layout_tokens": ["central iconic portrait with integrated organic arch framing"],
-        "geometry_tokens": ["sinuous whiplash curves", "botanical vine and floral linear ornament"],
-        "palette_tokens": ["muted sage green, antique gold, ivory and deep burgundy"],
-        "material_tokens": ["vintage color lithography paper grain", "delicate metallic gold ink accents"],
-        "treatment_tokens": ["crisp expressive ink contour lines", "stylized flat decorative shading"],
-        "lighting_tokens": ["soft flattened diffused illustrative light"],
+        "layout_tokens": [
+          "central iconic portrait with integrated organic arch framing"
+        ],
+        "geometry_tokens": [
+          "sinuous whiplash curves",
+          "botanical vine and floral linear ornament"
+        ],
+        "palette_tokens": [
+          "muted sage green, antique gold, ivory and deep burgundy"
+        ],
+        "material_tokens": [
+          "vintage color lithography paper grain",
+          "delicate metallic gold ink accents"
+        ],
+        "treatment_tokens": [
+          "crisp expressive ink contour lines",
+          "stylized flat decorative shading"
+        ],
+        "lighting_tokens": [
+          "soft flattened diffused illustrative light"
+        ],
         "identity_guard": "preserve exact facial features, hair color and costume insignia without ornament crowding the face"
       }
     },
@@ -87,12 +133,27 @@
       "compatibility": "通用；避免只用黑金，可加入祖母绿、钴蓝、酒红提升层次",
       "tips": "扇形、阶梯与放射线最多同时使用两种，避免装饰争夺主体视觉焦点",
       "modular_tokens": {
-        "layout_tokens": ["monumental axial symmetry", "stepped Art Deco framing"],
-        "geometry_tokens": ["stepped ziggurat borders", "sunburst fan and chevron lines", "streamlined contours"],
-        "palette_tokens": ["obsidian black, ivory, emerald green and restrained brass gold"],
-        "material_tokens": ["lacquered finish, brushed metallic gold foil and fine lithograph paper"],
-        "treatment_tokens": ["streamlined geometric stylization of silhouette"],
-        "lighting_tokens": ["crisp dramatic rim highlights with sharp shadow edges"],
+        "layout_tokens": [
+          "monumental axial symmetry",
+          "stepped Art Deco framing"
+        ],
+        "geometry_tokens": [
+          "stepped ziggurat borders",
+          "sunburst fan and chevron lines",
+          "streamlined contours"
+        ],
+        "palette_tokens": [
+          "obsidian black, ivory, emerald green and restrained brass gold"
+        ],
+        "material_tokens": [
+          "lacquered finish, brushed metallic gold foil and fine lithograph paper"
+        ],
+        "treatment_tokens": [
+          "streamlined geometric stylization of silhouette"
+        ],
+        "lighting_tokens": [
+          "crisp dramatic rim highlights with sharp shadow edges"
+        ],
         "identity_guard": "keep facial structure and costume details recognizable while streamlining outer contours"
       }
     },
@@ -109,12 +170,27 @@
       "compatibility": "通用；拟声词和对话气泡建议后期排版",
       "tips": "确保半色调网点避开眼睛和表情核心区域；使用大众符号时注意版权与肖像权",
       "modular_tokens": {
-        "layout_tokens": ["comic panel division or bold Warhol-style repeated portrait grid"],
-        "geometry_tokens": ["heavy black comic outlines", "flat graphic color planes"],
-        "palette_tokens": ["high-saturation cyan, magenta, process yellow and stark black"],
-        "material_tokens": ["silkscreen ink texture", "Ben-Day halftone dot screen"],
-        "treatment_tokens": ["screenprint color separation", "slight commercial print misregistration"],
-        "lighting_tokens": ["flat high-contrast graphic lighting"],
+        "layout_tokens": [
+          "comic panel division or bold Warhol-style repeated portrait grid"
+        ],
+        "geometry_tokens": [
+          "heavy black comic outlines",
+          "flat graphic color planes"
+        ],
+        "palette_tokens": [
+          "high-saturation cyan, magenta, process yellow and stark black"
+        ],
+        "material_tokens": [
+          "silkscreen ink texture",
+          "Ben-Day halftone dot screen"
+        ],
+        "treatment_tokens": [
+          "screenprint color separation",
+          "slight commercial print misregistration"
+        ],
+        "lighting_tokens": [
+          "flat high-contrast graphic lighting"
+        ],
         "identity_guard": "keep eyes, facial expression and character markers crisp and free of heavy halftone noise"
       }
     },
@@ -131,12 +207,28 @@
       "compatibility": "通用；适合科技海报、AI 虚拟角色与界面概念图",
       "tips": "与 Y2K 区分：减少硬核铬金属与暗调赛博，强调蓝绿、水滴、阳光与透明玻璃的乐观感",
       "modular_tokens": {
-        "layout_tokens": ["open airy composition with generous sky negative space", "floating translucent foreground elements"],
-        "geometry_tokens": ["smooth spheres, bubbles, water droplets and soft rounded glass panels"],
-        "palette_tokens": ["luminous sky blue, aqua cyan, fresh green and crisp white"],
-        "material_tokens": ["clear refractive glass", "glossy translucent plastic", "crisp water droplets"],
-        "treatment_tokens": ["clean nature-meets-technology juxtaposition", "subtle airy light bloom"],
-        "lighting_tokens": ["bright optimistic daylight with clean specular highlights"],
+        "layout_tokens": [
+          "open airy composition with generous sky negative space",
+          "floating translucent foreground elements"
+        ],
+        "geometry_tokens": [
+          "smooth spheres, bubbles, water droplets and soft rounded glass panels"
+        ],
+        "palette_tokens": [
+          "luminous sky blue, aqua cyan, fresh green and crisp white"
+        ],
+        "material_tokens": [
+          "clear refractive glass",
+          "glossy translucent plastic",
+          "crisp water droplets"
+        ],
+        "treatment_tokens": [
+          "clean nature-meets-technology juxtaposition",
+          "subtle airy light bloom"
+        ],
+        "lighting_tokens": [
+          "bright optimistic daylight with clean specular highlights"
+        ],
         "identity_guard": "keep subject contrast readable against bright sky and translucent glass layers"
       }
     },
@@ -153,12 +245,28 @@
       "compatibility": "通用；关键文字放在独立未故障层后期排版",
       "tips": "不要把随机噪点当成故障逻辑；保留清晰脸部与轮廓作为“错误”的视觉参照系",
       "modular_tokens": {
-        "layout_tokens": ["anchored focal subject disrupted by selective horizontal signal slices"],
-        "geometry_tokens": ["pixel-block displacement bands", "fractured scanline offsets"],
-        "palette_tokens": ["source tones with localized RGB channel split accents"],
-        "material_tokens": ["CRT scanlines", "digital codec compression blocks", "signal feedback"],
-        "treatment_tokens": ["controlled databending slice offsets", "localized chromatic aberration"],
-        "lighting_tokens": ["crisp screen-emitted digital contrast"],
+        "layout_tokens": [
+          "anchored focal subject disrupted by selective horizontal signal slices"
+        ],
+        "geometry_tokens": [
+          "pixel-block displacement bands",
+          "fractured scanline offsets"
+        ],
+        "palette_tokens": [
+          "source tones with localized RGB channel split accents"
+        ],
+        "material_tokens": [
+          "CRT scanlines",
+          "digital codec compression blocks",
+          "signal feedback"
+        ],
+        "treatment_tokens": [
+          "controlled databending slice offsets",
+          "localized chromatic aberration"
+        ],
+        "lighting_tokens": [
+          "crisp screen-emitted digital contrast"
+        ],
         "identity_guard": "keep eyes, facial identity and key silhouette undistorted; confine glitch artifacts to edges and background"
       }
     },
@@ -175,12 +283,29 @@
       "compatibility": "通用；适合概念海报、杂志配图与世界观插画",
       "tips": "先确定一个可解释的视觉隐喻，最多引入 1–2 个次级异质物体，避免无意义堆砌",
       "modular_tokens": {
-        "layout_tokens": ["conceptual surrealist focal composition", "controlled gallery negative space"],
-        "geometry_tokens": ["impossible scale relationships", "nested architectural and natural silhouettes"],
-        "palette_tokens": ["unified muted archival tones with one focal accent"],
-        "material_tokens": ["vintage photographic paper", "archival print grain", "tactile collage edges"],
-        "treatment_tokens": ["surrealist photomontage juxtaposition", "seamless tonal harmonization"],
-        "lighting_tokens": ["unified dreamlike directional light across disparate elements"],
+        "layout_tokens": [
+          "conceptual surrealist focal composition",
+          "controlled gallery negative space"
+        ],
+        "geometry_tokens": [
+          "impossible scale relationships",
+          "nested architectural and natural silhouettes"
+        ],
+        "palette_tokens": [
+          "unified muted archival tones with one focal accent"
+        ],
+        "material_tokens": [
+          "vintage photographic paper",
+          "archival print grain",
+          "tactile collage edges"
+        ],
+        "treatment_tokens": [
+          "surrealist photomontage juxtaposition",
+          "seamless tonal harmonization"
+        ],
+        "lighting_tokens": [
+          "unified dreamlike directional light across disparate elements"
+        ],
         "identity_guard": "preserve character identity while applying surreal scale shifts to surrounding space and props"
       }
     },
@@ -197,12 +322,28 @@
       "compatibility": "通用；非常容易与 Swiss Grid 或 Pop Art 组合",
       "tips": "剪切边缘必须避开头发细丝、手指与面部关键特征；不要让所有边缘都用同一种撕纸纹理",
       "modular_tokens": {
-        "layout_tokens": ["layered cutout depth strata with clear silhouette hierarchy"],
-        "geometry_tokens": ["hand-cut paper silhouettes", "varied crisp-cut and torn paper edges"],
-        "palette_tokens": ["limited matte painted paper tones plus one bold accent"],
-        "material_tokens": ["matte gouache paper", "scanned paper fiber", "subtle masking tape accents"],
-        "treatment_tokens": ["physical paper layering and overlap", "slight analog print shift"],
-        "lighting_tokens": ["soft flat studio light with delicate paper-layer contact shadows"],
+        "layout_tokens": [
+          "layered cutout depth strata with clear silhouette hierarchy"
+        ],
+        "geometry_tokens": [
+          "hand-cut paper silhouettes",
+          "varied crisp-cut and torn paper edges"
+        ],
+        "palette_tokens": [
+          "limited matte painted paper tones plus one bold accent"
+        ],
+        "material_tokens": [
+          "matte gouache paper",
+          "scanned paper fiber",
+          "subtle masking tape accents"
+        ],
+        "treatment_tokens": [
+          "physical paper layering and overlap",
+          "slight analog print shift"
+        ],
+        "lighting_tokens": [
+          "soft flat studio light with delicate paper-layer contact shadows"
+        ],
         "identity_guard": "protect hair silhouette, fingers and facial contours from rough cutout tears"
       }
     },
@@ -219,12 +360,28 @@
       "compatibility": "通用；主体文字与编号建议后期在排版软件完成",
       "tips": "不要把“丑陋或无法阅读”当成野兽派定义，也不要硬塞混凝土照片；正文必须保持独立可读层级",
       "modular_tokens": {
-        "layout_tokens": ["coarse exposed graphic grid", "aggressive hard-edged image cropping"],
-        "geometry_tokens": ["stark rectangular structural blocks", "heavy dividing rules"],
-        "palette_tokens": ["high-contrast monochrome with single pure RGB blue accent"],
-        "material_tokens": ["raw uncoated print paper", "harsh xerox or offset ink grain"],
-        "treatment_tokens": ["unpolished hard cropping", "visible vector/grid construction"],
-        "lighting_tokens": ["stark high-contrast flat print tone"],
+        "layout_tokens": [
+          "coarse exposed graphic grid",
+          "aggressive hard-edged image cropping"
+        ],
+        "geometry_tokens": [
+          "stark rectangular structural blocks",
+          "heavy dividing rules"
+        ],
+        "palette_tokens": [
+          "high-contrast monochrome with single pure RGB blue accent"
+        ],
+        "material_tokens": [
+          "raw uncoated print paper",
+          "harsh xerox or offset ink grain"
+        ],
+        "treatment_tokens": [
+          "unpolished hard cropping",
+          "visible vector/grid construction"
+        ],
+        "lighting_tokens": [
+          "stark high-contrast flat print tone"
+        ],
         "identity_guard": "crop frame decisively without severing face or primary character identity markers"
       }
     },
@@ -241,12 +398,27 @@
       "compatibility": "通用；极易作为几何辅助层与 Swiss Grid 或 Y2K 组合",
       "tips": "用基础几何模块转译发束、衣摆或背景，不要把人物本身彻底打散成不可辨认的色块",
       "modular_tokens": {
-        "layout_tokens": ["functional Bauhaus modernist composition", "balanced geometric alignment"],
-        "geometry_tokens": ["elementary circle, triangle and square modules", "geometric decomposition of garments and hair"],
-        "palette_tokens": ["Bauhaus red, yellow, cobalt blue with off-white and charcoal"],
-        "material_tokens": ["matte modernist print paper", "clean flat vector planes"],
-        "treatment_tokens": ["functional geometric abstraction"],
-        "lighting_tokens": ["flat even graphic lighting"],
+        "layout_tokens": [
+          "functional Bauhaus modernist composition",
+          "balanced geometric alignment"
+        ],
+        "geometry_tokens": [
+          "elementary circle, triangle and square modules",
+          "geometric decomposition of garments and hair"
+        ],
+        "palette_tokens": [
+          "Bauhaus red, yellow, cobalt blue with off-white and charcoal"
+        ],
+        "material_tokens": [
+          "matte modernist print paper",
+          "clean flat vector planes"
+        ],
+        "treatment_tokens": [
+          "functional geometric abstraction"
+        ],
+        "lighting_tokens": [
+          "flat even graphic lighting"
+        ],
         "identity_guard": "decompose only peripheral shapes into geometric modules while keeping face and proportions intact"
       }
     },
@@ -263,12 +435,25 @@
       "compatibility": "通用；控制纹样密度，避免全画面铺满导致视觉疲劳",
       "tips": "把波浪、圆点、黑白条纹限制在 2–3 个局部装饰区，保留主体周围的干净色块",
       "modular_tokens": {
-        "layout_tokens": ["playful asymmetric postmodern arrangement"],
-        "geometry_tokens": ["squiggles, zigzags, polka dots and geometric confetti accents"],
-        "palette_tokens": ["bold pastel-and-bright clashing palette with black-and-white stripes"],
-        "material_tokens": ["matte laminate finish", "terrazzo and flat screenprint pattern"],
-        "treatment_tokens": ["playful geometric pattern framing"],
-        "lighting_tokens": ["bright flat lighting with crisp graphic shadows"],
+        "layout_tokens": [
+          "playful asymmetric postmodern arrangement"
+        ],
+        "geometry_tokens": [
+          "squiggles, zigzags, polka dots and geometric confetti accents"
+        ],
+        "palette_tokens": [
+          "bold pastel-and-bright clashing palette with black-and-white stripes"
+        ],
+        "material_tokens": [
+          "matte laminate finish",
+          "terrazzo and flat screenprint pattern"
+        ],
+        "treatment_tokens": [
+          "playful geometric pattern framing"
+        ],
+        "lighting_tokens": [
+          "bright flat lighting with crisp graphic shadows"
+        ],
         "identity_guard": "keep busy Memphis patterns strictly in background zones away from face and key details"
       }
     },
@@ -285,12 +470,26 @@
       "compatibility": "通用；作为印刷材质辅助层与 Editorial、Bauhaus、Pop Art 极其契合",
       "tips": "Riso 是真实套色印刷工艺，限制在 2–4 个专色并利用叠印产生中间色，不要只加廉价噪点滤镜",
       "modular_tokens": {
-        "layout_tokens": ["bold graphic print framing with clean paper margins"],
-        "geometry_tokens": ["layered overprint color shapes"],
-        "palette_tokens": ["limited 2–3 fluorescent Risograph spot inks on warm uncoated paper"],
-        "material_tokens": ["tactile soy-ink grain", "uncoated cream paper fiber", "fine stencil halftone"],
-        "treatment_tokens": ["subtle spot-color overprint and intentional registration shift"],
-        "lighting_tokens": ["flat tactile print illumination"],
+        "layout_tokens": [
+          "bold graphic print framing with clean paper margins"
+        ],
+        "geometry_tokens": [
+          "layered overprint color shapes"
+        ],
+        "palette_tokens": [
+          "limited 2–3 fluorescent Risograph spot inks on warm uncoated paper"
+        ],
+        "material_tokens": [
+          "tactile soy-ink grain",
+          "uncoated cream paper fiber",
+          "fine stencil halftone"
+        ],
+        "treatment_tokens": [
+          "subtle spot-color overprint and intentional registration shift"
+        ],
+        "lighting_tokens": [
+          "flat tactile print illumination"
+        ],
         "identity_guard": "keep registration shift subtle around eyes and fine facial contours"
       }
     },
@@ -307,12 +506,27 @@
       "compatibility": "通用；避免把石膏像、棕榈树、日文假名、Win95 窗口全部塞进同一画面",
       "tips": "从蒸汽波符号库中每次只选 1–2 个元素（例如渐变+线框），防止沦为刻板模板",
       "modular_tokens": {
-        "layout_tokens": ["retro-digital horizon grid or nostalgic framed composition"],
-        "geometry_tokens": ["retro 3D perspective wireframe grid", "clean geometric sun disc"],
-        "palette_tokens": ["nostalgic pastel pink, twilight violet and turquoise gradient"],
-        "material_tokens": ["soft VHS analog scanlines", "iridescent retro-CGI sheen"],
-        "treatment_tokens": ["dreamy 1990s digital haze", "subtle chromatic bloom"],
-        "lighting_tokens": ["soft magenta and cyan twilight rim glow"],
+        "layout_tokens": [
+          "retro-digital horizon grid or nostalgic framed composition"
+        ],
+        "geometry_tokens": [
+          "retro 3D perspective wireframe grid",
+          "clean geometric sun disc"
+        ],
+        "palette_tokens": [
+          "nostalgic pastel pink, twilight violet and turquoise gradient"
+        ],
+        "material_tokens": [
+          "soft VHS analog scanlines",
+          "iridescent retro-CGI sheen"
+        ],
+        "treatment_tokens": [
+          "dreamy 1990s digital haze",
+          "subtle chromatic bloom"
+        ],
+        "lighting_tokens": [
+          "soft magenta and cyan twilight rim glow"
+        ],
         "identity_guard": "keep character face clear of heavy VHS distortion and preserve authentic skin/hair cues"
       }
     },
@@ -329,12 +543,27 @@
       "compatibility": "通用；适合建筑、器物、展览与高端生活方式品牌",
       "tips": "留白不是空白偷懒，需要用纸张肌理、自然光影或精准比例建立温度，避免显得冰冷",
       "modular_tokens": {
-        "layout_tokens": ["generous Ma negative space", "serene asymmetric visual rhythm"],
-        "geometry_tokens": ["delicate thin rules", "quiet uncluttered spatial framing"],
-        "palette_tokens": ["warm washi off-white, sumi charcoal and muted natural earth tone"],
-        "material_tokens": ["natural handmade washi paper fiber", "matte ceramic or timber touch"],
-        "treatment_tokens": ["quiet poetic visual restraint"],
-        "lighting_tokens": ["soft diffused natural daylight with gentle shadows"],
+        "layout_tokens": [
+          "generous Ma negative space",
+          "serene asymmetric visual rhythm"
+        ],
+        "geometry_tokens": [
+          "delicate thin rules",
+          "quiet uncluttered spatial framing"
+        ],
+        "palette_tokens": [
+          "warm washi off-white, sumi charcoal and muted natural earth tone"
+        ],
+        "material_tokens": [
+          "natural handmade washi paper fiber",
+          "matte ceramic or timber touch"
+        ],
+        "treatment_tokens": [
+          "quiet poetic visual restraint"
+        ],
+        "lighting_tokens": [
+          "soft diffused natural daylight with gentle shadows"
+        ],
         "identity_guard": "let subject breathe cleanly in negative space without over-stylizing natural proportions"
       }
     },
@@ -351,13 +580,214 @@
       "compatibility": "通用；极易与 Organic、Japanese Minimalism 或 Editorial 组合",
       "tips": "明确指定单一画材（如水粉、彩铅或钢笔淡彩），避免同时混用多种冲突笔触导致画风割裂",
       "modular_tokens": {
-        "layout_tokens": ["warm narrative editorial illustration framing"],
-        "geometry_tokens": ["organic hand-drawn contours", "soft imperfect illustrative shapes"],
-        "palette_tokens": ["warm terracotta, sage green, ochre and cream paper"],
-        "material_tokens": ["cold-press watercolor paper grain", "tactile gouache and ink brushwork"],
-        "treatment_tokens": ["hand-crafted linework and painterly color washes"],
-        "lighting_tokens": ["warm soft storybook daylight"],
+        "layout_tokens": [
+          "warm narrative editorial illustration framing"
+        ],
+        "geometry_tokens": [
+          "organic hand-drawn contours",
+          "soft imperfect illustrative shapes"
+        ],
+        "palette_tokens": [
+          "warm terracotta, sage green, ochre and cream paper"
+        ],
+        "material_tokens": [
+          "cold-press watercolor paper grain",
+          "tactile gouache and ink brushwork"
+        ],
+        "treatment_tokens": [
+          "hand-crafted linework and painterly color washes"
+        ],
+        "lighting_tokens": [
+          "warm soft storybook daylight"
+        ],
         "identity_guard": "maintain consistent character facial likeness and costume details across hand-drawn brushwork"
+      }
+    },
+    {
+      "style_key": "anime_cel_film",
+      "source_layer": "extended",
+      "subject_example": "剧场版动画雨夜站台镜头 / 黄昏逆光二次元海报",
+      "style_en": "[subject], theatrical Japanese cel anime film still, crisp 2-band cel-shaded character with tinted colored linework, rich painterly gouache background with atmospheric depth, generous Ma negative space, warm backlight rim with subtle anime satsuei Light Wrap",
+      "style_zh": "[主体]，日系剧场版赛璐珞动画电影静帧，清透 2 档赛璐珞明暗角色配彩色线稿（色トレス），手绘厚涂质感背景与空气透视，充裕“間”留白，暖色逆光边缘光与克制日式动画摄影（撮影）Light Wrap 融合",
+      "composition": "telephoto cinematic framing, dark foreground occlusion (15-20%), hero on rule-of-thirds line with clear silhouette / 长焦电影构图，15–20% 暗前景框景，三分线主体配清晰大剪影",
+      "lighting": "single motivated key plus crisp warm backlight rim, clean 2-band face shadow with cool hue-shifted shadow tone / 单一动机主光配利落暖逆光边缘光，面部干净 2 档冷偏阴影",
+      "palette": "60% cool atmospheric indigo or twilight teal, 30% muted environmental neutral, 10% vivid warm backlight accent / 60% 冷调空气靛蓝/青灰 + 30% 中性环境色 + 10% 暖光强调",
+      "negative": "glossy plastic 3D specular, muddy black multiply shadows, generic uniform thick black outlines, full-screen washed-out white fog, cluttered noisy background, AI garbled text / 塑料感3D高光、脏黑乘法阴影、呆板均一粗黑描边、全屏泛白糊雾、杂乱高频背景、乱码文字",
+      "compatibility": "通用（MJ / SD / Flux / Blender 2D-3D 混合参考）",
+      "tips": "不要在二次元/动画电影任务里误加 `--no cartoon`；重点描述 2 档干净阴影、彩色线稿与前景框景纵深，而非泛泛的“anime style”",
+      "modular_tokens": {
+        "layout_tokens": [
+          "telephoto cinematic framing with dark foreground occlusion",
+          "generous Ma negative space"
+        ],
+        "geometry_tokens": [
+          "crisp Big-Medium-Small character silhouette",
+          "clean graphic 2-band shadow shapes"
+        ],
+        "palette_tokens": [
+          "60% cool atmospheric indigo, 30% muted architecture, 10% warm golden rim"
+        ],
+        "material_tokens": [
+          "clean matte cel color fills",
+          "painterly gouache background texture"
+        ],
+        "treatment_tokens": [
+          "tinted colored linework vanishing on lit rim",
+          "subtle anime satsuei Light Wrap and Z-depth air haze"
+        ],
+        "lighting_tokens": [
+          "motivated backlight rim with clean hue-shifted cel shadow"
+        ],
+        "identity_guard": "preserve exact character facial proportions, hair silhouette, eye color and costume markers without photoreal distortion"
+      }
+    },
+    {
+      "style_key": "nextgen_anime_3d2d",
+      "source_layer": "extended",
+      "subject_example": "次时代三渲二角色镜头 / 游戏过场动画关键帧",
+      "style_en": "[subject], next-gen anime 3D-to-2D NPR render in the craft of Guilty Gear Xrd and modern cel CGI, smoothed custom facial normals with crisp 1D stepped cel shadow ramp, stable distance-tapered tinted contour lines, stylized hard-edge hair specular halo, zero plastic PBR sheen",
+      "style_zh": "[主体]，次时代三渲二（NPR）动画渲染，平滑自定义面部法线配利落 1D 阶梯赛璐珞阴影，按镜头距离衰减的稳定彩色描边，硬边风格化发丝高光，杜绝写实 PBR 塑料反光",
+      "composition": "3D cinematic depth staging locked to 2D graphic silhouette clarity, motivated camera framing / 3D 电影纵深机位服从 2D 平面图形剪影清晰度，动机化构图",
+      "lighting": "per-character directional key light plus crisp rim light separation, hue-shifted cel shadow ramp / 逐角色定向主光配利落边缘光，色相偏移阶梯暗部",
+      "palette": "clean Standard anime color saturation, crisp cool-violet shadow ramp, high-clarity focal contrast / 清透二次元色域，冷紫偏阴影阶梯，明确焦点明暗反差",
+      "negative": "default Principled BSDF glossy plastic skin, realistic noisy normal/bump maps, muddy cheek/nose shadows, broken flickering wireframe outlines, flat viewport 50mm snapshot / 默认PBR塑料皮肤高光、写实细碎凹凸法线、面部脏灰鼻影颧骨影、闪烁断续描边、呆板默认50mm视口截图",
+      "compatibility": "通用（Blender EEVEE / Unreal NPR / Unity Cel / 生图概念帧）",
+      "tips": "三渲二成败在「平滑面部法线/SDF 阴影 + 1D 阶梯着色 + 稳定彩色线稿 + 角色 on-2s / 相机 on-1s 分拍」四件套，切忌拿写实材质套边缘滤镜",
+      "modular_tokens": {
+        "layout_tokens": [
+          "3D cinematic depth staging serving 2D silhouette clarity"
+        ],
+        "geometry_tokens": [
+          "smoothed custom facial normals",
+          "hard-edged stylized hair halo and crisp fold geometry"
+        ],
+        "palette_tokens": [
+          "clean vivid anime color management with hue-shifted cool cel shadows"
+        ],
+        "material_tokens": [
+          "1D stepped toon shadow ramp",
+          "matte simplified non-PBR surfaces"
+        ],
+        "treatment_tokens": [
+          "camera-distance-tapered tinted Line Art",
+          "controlled anime compositing rim wrap"
+        ],
+        "lighting_tokens": [
+          "directional character key plus crisp separation rim light"
+        ],
+        "identity_guard": "lock character model silhouette, facial likeness and key costume emblems across all camera angles"
+      }
+    },
+    {
+      "style_key": "painterly_3d_arcane",
+      "source_layer": "extended",
+      "subject_example": "次世代绘本厚涂 3D 剧照 / 戏剧光影角色特写",
+      "style_en": "[subject], painterly 3D animated film still inspired by Fortiche Arcane craft, sculpted angular 3D facial planes wrapped in visible directional oil and gouache brushstroke textures, dramatic theatrical chiaroscuro lighting with dust-lit beams, hand-painted 2D atmospheric smoke, no uniform black outlines",
+      "style_zh": "[主体]，次世代绘本笔触 3D 动画电影静帧，棱角雕塑感 3D 面部体块覆盖清晰方向性油画/水粉手绘笔触贴图，强戏剧舞台明暗布光与丁达尔光束，2D 手绘烟雾光效，无均一粗黑描边",
+      "composition": "theatrical architectural framing, shallow 85mm cinema depth of field, strong foreground-to-background value drop / 舞台建筑框景，85mm 电影浅景深，强前中后景明度落差",
+      "lighting": "dramatic theatrical chiaroscuro, deep cool teal shadows against warm amber key and subtle neon accent / 戏剧明暗对照，深青冷暗部对撞暖琥珀主光与克制霓虹点缀",
+      "palette": "deep obsidian teal, weathered ochre, warm amber key, restrained crimson or emerald accent / 深曜石青、风化赭石、暖琥珀主光，克制绯红或祖母绿点缀",
+      "negative": "uniform black comic outlines, glossy CGI plastic skin, uniform smeared oil-paint filter blurring eyes, flat even sitcom lighting / 均一黑漫画描边、油亮塑料CGI皮肤、全屏糊脸油画滤镜、平淡均匀布光",
+      "compatibility": "通用（Blender / Maya + Substance Painter 手绘贴图 / 生图概念帧）",
+      "tips": "关键在于“可见笔触方向服从面部与体块转折”，且绝不把笔触或模糊涂进眼球高光与关键微表情里",
+      "modular_tokens": {
+        "layout_tokens": [
+          "theatrical architectural cinema framing with shallow 85mm depth of field"
+        ],
+        "geometry_tokens": [
+          "sculpted angular facial planes",
+          "bold chiseled prop silhouettes"
+        ],
+        "palette_tokens": [
+          "deep obsidian teal shadows contrasted with warm amber key and single restrained accent"
+        ],
+        "material_tokens": [
+          "visible directional gouache and oil brushstroke hand-painted textures",
+          "matte sculpted skin"
+        ],
+        "treatment_tokens": [
+          "hand-painted 2D smoke and ember VFX integrated into 3D depth",
+          "no uniform black outlines"
+        ],
+        "lighting_tokens": [
+          "theatrical chiaroscuro light shafts with strong warm-cool separation"
+        ],
+        "identity_guard": "keep eyes sharp and expressive while preserving sculpted character likeness and costume silhouette"
+      }
+    },
+    {
+      "style_key": "comic_pop_3d2d",
+      "source_layer": "extended",
+      "subject_example": "美漫波普印刷感动作镜头 / 潮酷三渲二主视觉",
+      "style_en": "[subject], stylized graphic comic 3D-to-2D action frame inspired by Spider-Verse, bold diagonal dynamic composition, Ben-Day halftone dot highlights and pen cross-hatching shadow planes, subtle CMYK print misregistration in out-of-focus background only, expressive variable ink contour lines",
+      "style_zh": "[主体]，美漫波普印刷感三渲二动作静帧，大胆对角线动势构图，受光面 Ben-Day 半色调网点与暗部钢笔排线，仅背景失焦区带轻微 CMYK 印刷色差，富表现力可变粗细墨线轮廓",
+      "composition": "single bold diagonal action axis, exaggerated forced perspective, crisp graphic figure-ground separation / 单一对角线动作轴，夸张强制透视，利落图底分离",
+      "lighting": "high-contrast graphic color blocks with bold colored rim light and crisp shadow break / 高反差平面色块光影，强烈彩色边缘光与利落暗部切线",
+      "palette": "deep ink indigo, signal crimson, process cyan and electric yellow accent on warm comic paper tone / 深墨靛蓝、信号绯红、印刷青与电光黄点缀于暖纸底",
+      "negative": "halftone dots covering eyes, heavy chromatic aberration blurring face, realistic soft Gaussian motion blur mixed with smear lines, muddy desaturated grays / 网点糊住眼睛、重色差糊脸、写实高斯动态模糊与漫画残影混用、脏灰低饱和",
+      "compatibility": "通用（Blender Shader / 后期节点 / 生图概念帧）",
+      "tips": "网点放亮部或过渡区、排线放暗部、CMYK 偏移仅给景深失焦层——永远把眼睛与核心表情留在最干净的焦点层",
+      "modular_tokens": {
+        "layout_tokens": [
+          "single bold diagonal comic action axis",
+          "dynamic foreshortened perspective"
+        ],
+        "geometry_tokens": [
+          "expressive variable-weight ink outlines",
+          "sharp angular graphic color blocks"
+        ],
+        "palette_tokens": [
+          "deep ink indigo, signal crimson, process cyan and electric yellow accent"
+        ],
+        "material_tokens": [
+          "Ben-Day halftone dots in lit planes",
+          "hand-drawn pen cross-hatching in shadows",
+          "comic print paper grain"
+        ],
+        "treatment_tokens": [
+          "subtle CMYK chromatic offset on out-of-focus background only",
+          "graphic smear trails instead of soft motion blur"
+        ],
+        "lighting_tokens": [
+          "high-contrast graphic shadow break with vivid colored rim light"
+        ],
+        "identity_guard": "keep eyes, facial expression and key costume emblems completely clean and free of halftone or RGB split noise"
+      }
+    },
+    {
+      "style_key": "expressive_flat_sakuga",
+      "source_layer": "extended",
+      "subject_example": "无影表现派作画关键帧 / 潮酷动画 MV 主视觉",
+      "style_en": "[subject], expressive flat sakuga anime illustration, shadowless bold graphic color blocks, elastic dynamic ink linework with lively motion arcs, generous stark negative space, restricted 4-color spot palette, crisp unmistakable silhouette, zero 3D shading",
+      "style_zh": "[主体]，平面表现派作画（Web系/无影动画）主视觉，无影大胆平面色块，富弹性动势墨线与流畅动作弧线，大面积利落负空间，克制 4 专色色板，一眼可辨强剪影，零 3D 写实光影",
+      "composition": "graphic poster silhouette with dynamic diagonal arc and stark negative space / 平面海报级强剪影，动势斜弧与大面积纯净负空间",
+      "lighting": "flat shadowless graphic illumination or single graphic silhouette rim cut / 平面无影图形光照或单一平面剪影切光",
+      "palette": "restricted 3-4 flat spot colors (warm off-white, deep ink navy, vermilion red, acid yellow accent) / 克制 3–4 平面专色（暖白、深墨蓝、朱红、酸黄点缀）",
+      "negative": "realistic 3D shading, glossy specular highlights, heavy airbrush gradients, busy photoreal textures, stiff robotic posture / 写实3D光影、高光塑料反光、厚重喷枪渐变、繁杂写实纹理、僵硬木偶姿态",
+      "compatibility": "通用（2D 动画 / AE 矢量动效 / Blender Flat NPR / 生图概念帧）",
+      "tips": "无影风格把全部成败压在剪影设计、动作弧线与留白比例上；色块越少，越要确保大中小形轮廓一眼立住",
+      "modular_tokens": {
+        "layout_tokens": [
+          "bold graphic poster composition with stark negative space"
+        ],
+        "geometry_tokens": [
+          "elastic expressive silhouette with dynamic squash-and-stretch arcs"
+        ],
+        "palette_tokens": [
+          "restricted 4-color flat spot palette of off-white, ink navy, vermilion and acid yellow"
+        ],
+        "material_tokens": [
+          "pure flat matte color fills",
+          "crisp expressive digital ink/pencil linework"
+        ],
+        "treatment_tokens": [
+          "shadowless graphic simplification",
+          "high-contrast impact-frame accent option"
+        ],
+        "lighting_tokens": [
+          "flat graphic illumination with zero glossy 3D shading"
+        ],
+        "identity_guard": "preserve recognizable character silhouette, hair outline and costume colors even under strong graphic simplification"
       }
     }
   ]

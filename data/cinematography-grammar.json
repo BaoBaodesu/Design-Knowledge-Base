@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-13",
+  "description": "电影构图、机位决策、焦段心理、动机化运镜闸门与二次元动画调度语法（配套 14-cinematography-and-anime-staging.md）",
+  "decision_steps": [
+    {"step": 1, "id": "narrative_intent", "name": "定导演意图与情绪距离", "question": "本镜头要让观众感到什么、先看到什么、站在谁的视角？"},
+    {"step": 2, "id": "blocking_and_axis", "name": "定场面调度与 180° 轴线", "question": "角色/主体与道具在空间中的相对位置、行动轨迹与屏幕方向是什么？"},
+    {"step": 3, "id": "shot_scale", "name": "选景别（EWS–ECU）", "question": "需要多少环境信息 vs 情绪密度？"},
+    {"step": 4, "id": "focal_length_perspective", "name": "选焦段与透视", "question": "需要广角纵深张力、自然人眼还是长焦压缩剥离？严禁拿焦段代替机位前后移动。"},
+    {"step": 5, "id": "elevation_and_framing", "name": "定机位高度、前景框景与留白", "question": "权力关系（仰/平/俯）、前景遮挡占比（10–25%）、Lead Room 还是 Short-Siding？"},
+    {"step": 6, "id": "motivation_gate", "name": "过动机化运镜闸门", "question": "若固定机位情绪是否减弱？未命中合法动机则保持锁定固定机位。"}
+  ],
+  "focal_length_bands_35mm_eq": [
+    {"band": "wide", "mm_range": "18-28mm", "spatial_effect": "夸大近大远小与纵深张力", "emotions": ["冲击力", "宏大", "焦虑", "失衡"], "avoid": "近距离直拍人脸肖像造成五官畸变"},
+    {"band": "standard", "mm_range": "35-50mm", "spatial_effect": "自然人眼透视，主体与环境融洽", "emotions": ["日常", "临场感", "客观陪伴"], "avoid": "全片默认 50mm 无变化造成软件视口呆板感"},
+    {"band": "telephoto", "mm_range": "75-135mm", "spatial_effect": "压缩前中后景距离、拉近远景并剥离背景", "emotions": ["孤独", "聚焦", "抒情", "远景压迫"], "avoid": "背景散景过大喧宾夺主或高频抖动"},
+    {"band": "super_telephoto", "mm_range": "150mm+", "spatial_effect": "高度扁平化图案构图与巨型远景剪影", "emotions": ["窥视", "史诗剪影", "极度疏离"], "avoid": "任何未稳定的手持抖动"}
+  ],
+  "camera_motivation_gate": {
+    "default_when_unmotivated": "locked_off_tripod",
+    "valid_motivations": [
+      {"id": "subject_motivated", "name": "跟随主体动作或视线", "typical_moves": ["pan", "tilt", "tracking"]},
+      {"id": "reveal_motivated", "name": "越过前景遮挡揭示空间/信息", "typical_moves": ["truck_parallax_reveal", "pedestal", "crane"]},
+      {"id": "emotion_motivated", "name": "随情绪凝聚推进或随孤独抽离拉远", "typical_moves": ["slow_push_in", "slow_pull_back"]},
+      {"id": "kinetic_match", "name": "高速动势冲击或动作匹配衔接", "typical_moves": ["whip_pan", "dolly_sprint", "arc_30_90deg"]}
+    ],
+    "anti_patterns": ["unmotivated_continuous_wiggle", "endless_360_orbit", "linear_robotic_pan", "zoom_replacing_dolly"]
+  },
+  "anime_staging_rules": [
+    {"id": "split_cadence", "rule": "角色动作 on-2s/on-3s 保留手绘脆度，相机运镜 on-1s 保持电影顺滑"},
+    {"id": "forced_perspective", "rule": "极端动态镜头优先采用面向相机的局部比例夸张，而非用超广角毁掉角色脸型"},
+    {"id": "graphic_silhouette", "rule": "缩略图灰阶测试下必须一眼成立：2-3 档明度块面 + 清晰人物大轮廓剪影"},
+    {"id": "multiplane_bg_decouple", "rule": "背景降对比/降饱和并分层做视差，严禁高噪点全3D背景抢夺赛璐珞主角焦点"},
+    {"id": "ma_hold_beats", "rule": "情绪转折或动作重音前后插入 0.5-1.5s 呼吸停顿（間），避免满屏持续运动"}
+  ],
+  "verified_sources": [
+    {"id": "EXT-CINE-FRAMED-INK", "name": "Framed Ink (Marcos Mateu-Mestre / Design Studio Press)", "url": "https://designstudiopress.com/products/framed-ink", "tier": "T2", "checked": "2026-12-13"},
+    {"id": "S22", "name": "Team Deakins", "url": "https://www.rogerdeakins.com/", "tier": "T2", "checked": "2026-12-13"},
+    {"id": "S23", "name": "Observations on Film Art (David Bordwell)", "url": "https://www.davidbordwell.net/blog/", "tier": "T1", "checked": "2026-12-13"},
+    {"id": "S19", "name": "Sakuga Blog", "url": "https://blog.sakugabooru.com/", "tier": "T2", "checked": "2026-12-13"},
+    {"id": "36", "name": "ShotDeck", "url": "https://shotdeck.com/", "tier": "T3", "checked": "2026-11-15"},
+    {"id": "40", "name": "EyeCannndy", "url": "https://eyecannndy.com/", "tier": "T3", "checked": "2026-11-15"},
+    {"id": "41", "name": "StudioBinder", "url": "https://www.studiobinder.com/", "tier": "T2", "checked": "2026-11-15"}
+  ]
+}

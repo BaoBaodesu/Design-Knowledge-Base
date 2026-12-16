@@ -1,8 +1,8 @@
 ---
 title: "Agent 可调用的视觉设计知识系统"
 description: "将风格知识转化为可检索、可组合、可执行、可评估的视觉设计工作流"
-updated: 2026-12-05
-tags: [agent, visual-design, workflow, retrieval]
+updated: 2026-12-16
+tags: [agent, visual-design, workflow, retrieval, cinematography, anime, lighting, cmf]
 ---
 
 # Agent 可调用的视觉设计知识系统
@@ -15,13 +15,14 @@ Agent 从用户目标出发，检索视觉语言、判断风格适配性、生�
 
 有个人记忆时，识别本次交付物和约束后可查询系列、点名参考和情境偏好，按[个性化设计记忆协议](13-personal-taste-memory-and-decision-tree.md)合并采用范围。
 
-1. **识别交付物**：角色立绘、角色海报、品牌海报、封面、UI、包装、动态视觉、3D 场景等。
+1. **识别交付物**：角色立绘、角色海报、品牌海报、封面、UI、包装、动态视觉、3D 场景、二次元/三渲二动画镜头（`anime-shot` / `3d-to-2d-sequence`）等。
+1.5 **有参考画面时先做七维反向拆解**：只要用户提供了参考静帧、电影截图或动画片段，先按 `15-reference-deconstruction-and-transfer.md` 与 `data/deconstruction-schema.json` 拆解 D1–D7 视觉机制并填写「保留机制 / 改写形式 / 禁止照搬」三栏，再进入风格与参数决策。
 2. **提取约束**：主体身份与一致性、受众、平台、画幅、文字准确性、可读性、制作工具、版权与文化边界。
-3. **确定主视觉目标**：信息传达、角色表现、情绪氛围、商业转化、艺术实验。一次只选一个主目标，其他目标作为次级目标。
+3. **确定主视觉目标与镜头调度**：信息传达、角色表现、情绪氛围、商业转化、艺术实验。一次只选一个主目标；涉及影视/动画/3D 镜头时，同步走 `14-cinematography-and-anime-staging.md` 的 6 步机位与动机化运镜决策。
 4. **检索风格**：先按 style_type 检索，再按视觉维度、场景、情绪和制作技法过滤。不要只按名称匹配。
 5. **选择主风格与辅助风格**：通常 1 个主风格 + 1 个辅助风格；第三种仅作为局部技法，不应平均混合。
-6. **构建视觉方案**：确定版式、层级、色彩、形状、材质、字体、光照、图像处理与留白。
-7. **生成提示词**：主体与身份约束优先，风格语言其次，镜头/构图/材质/光照随后，负面约束最后。
+6. **构建视觉方案（含打光与材质修饰层）**：确定版式、层级、色彩、形状、材质、字体、光照、图像处理与留白。涉及产品摄影、人像、3D 渲染或电影/动画镜头时，须先查 `16-lighting-and-optical-grammar.md` 与 `data/lighting-grammar.json` 走完 **5 步布光决策** 并核对 `style_lighting_compatibility`（严禁对 `flat_locked` 风格误加物理光效）；需要明确工业/棚拍材质或去塑料化时，从 `17-material-cmf-and-craft-tokens.md` / `data/craft-tokens.json` 抽取成对材质对撞词与色彩机制词。
+7. **生成提示词**：主体与身份约束优先，风格语言其次，镜头/构图/材质/光照随后，最后从 `17` 叠加必要的 AI 工程防瑕疵控制词（如零画布角标、去塑料化、主体占比与文字后期留白）与负面约束。
 8. **验收与迭代**：检查主体一致性、构图、层级、可读性、风格纯度、伪文字、手部/结构错误和输出规格。
 
 ## 设计决策输出格式
@@ -81,12 +82,16 @@ Agent 从用户目标出发，检索视觉语言、判断风格适配性、生�
 
 ## 检索策略
 
-- 精确风格：查 `data/kb.json` 的 `styles`（29 种主库风格）。
-- 风格类型、扩展档案与可组合关系：查 `data/style-relations.json`（含主库 29 种 `core_style_classifications` 与 10 个扩展 `entries[]`）。
+- 精确风格：查 `data/kb.json` 的 `styles`（29 种主库风格）与 `sites`（100 原文 + 24 补充，含 `S17`–`S24` 动画/三渲二/电影摄影一手站）。
+- 风格类型、扩展档案与可组合关系：查 `data/style-relations.json`（含主库 29 种 `core_style_classifications` 与 15 个扩展 `entries[]`，含 5 个动画/NPR 风格）。
 - 自主组合兼容判断与维度所有权：查 `data/compatibility-matrix.json` 与 `12-style-compatibility-and-composition.md`。
-- 可直接复用的组合配方：查 `data/visual-recipes.json`（R01–R16）。
-- 具体任务的流程与验收：查本文件与 `11-design-evaluation.md`。
-- 需要图像提示词或跨风格模块化拼装时：查 `07-prompts.md`、`data/kb.json`（15 种主库模板）与 `data/extended-prompts.json`（16 种扩展/高频风格的模块化 `modular_tokens`），先确认目标模型与版本，再通过试生成校准提示词和参数。
+- 可直接复用的组合配方：查 `data/visual-recipes.json`（R01–R21）。
+- 电影构图、焦段与动画调度：查 `14-cinematography-and-anime-staging.md` 与 `data/cinematography-grammar.json`。
+- 参考画面反向拆解与审美迁移：查 `15-reference-deconstruction-and-transfer.md` 与 `data/deconstruction-schema.json`。
+- 打光、影调与光学物理语法：查 `16-lighting-and-optical-grammar.md` 与 `data/lighting-grammar.json`（含 5 步布光决策、12 种阵型、10 种光学门控、三媒介转译与 44 种风格光照隔离）。
+- 跨流派 CMF 材质、色彩机制与 AI 防瑕疵控制词：查 `17-material-cmf-and-craft-tokens.md` 与 `data/craft-tokens.json`。
+- 具体任务的流程与验收：查本文件与 `11-design-evaluation.md`（含动画/三渲二 A1–A6 与光影质感 L1–L5 专项验收）。
+- 需要图像提示词或跨风格模块化拼装时：查 `07-prompts.md`、`data/kb.json`（15 种主库模板）与 `data/extended-prompts.json`（21 种扩展/高频风格的模块化 `modular_tokens`），先确认目标模型与版本，再通过试生成校准提示词和参数。
 
 ## 参考依据与置信度
 

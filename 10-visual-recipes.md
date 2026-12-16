@@ -1,7 +1,7 @@
 ---
 title: "可复用视觉设计配方"
 description: "扩展风格完整档案、分级来源、作品级参考图，以及任务导向的视觉配方、提示词骨架和风险"
-updated: 2026-11-26
+updated: 2026-12-13
 tags: [recipes, posters, character-design, prompt-engineering]
 ---
 
@@ -25,6 +25,11 @@ tags: [recipes, posters, character-design, prompt-engineering]
 | surrealist_collage | 超现实主义拼贴 | visual_art_style | Tate、V&A | 2 |
 | cutout_collage | 剪纸拼贴 | image_technique | Tate、Tate Modern | 2 |
 | brutalist_graphic | 野兽派平面设计 | graphic_design_system | AIGA Eye on Design、Klim、Fonts In Use | 3 |
+| anime_cel_film | 日系赛璐珞剧场版动画 | visual_art_style | Sakuga Blog、ufotable、Framed Ink | 1 |
+| nextgen_anime_3d2d | 次时代三渲二（NPR 3D-to-2D） | image_technique | GDC Vault（Guilty Gear Xrd）、Blender Studio（Wing It!）、Orange | 1 |
+| painterly_3d_arcane | 绘本笔触 3D 混合（Arcane 风格） | visual_art_style | Fortiche Production、Character Design References | 1 |
+| comic_pop_3d2d | 美漫/波普印刷感三渲二（Spider-Verse 风格） | image_technique | fxguide（Spider-Verse 技术解析） | 1 |
+| expressive_flat_sakuga | 平面表现派作画（Web系/无影平面动画） | visual_art_style | Sakuga Blog、Living Lines Library | 1 |
 
 ### A01. 俄罗斯构成主义｜Russian Constructivism
 
@@ -381,6 +386,56 @@ tags: [recipes, posters, character-design, prompt-engineering]
 - 风险：锁定单一手绘画材避免画风割裂；用和纸纹理与自然窗光避免极简显得冰冷。
 - Prompt skeleton: `Japanese minimalist editorial cover, generous serene Ma negative space on warm handmade washi paper, single expressive hand-drawn ink and gouache botanical illustration, muted sage green and terracotta tones, soft diffused natural daylight`.
 - 档案参考：[Wikipedia：Ma (negative space)](https://en.wikipedia.org/wiki/Ma_(negative_space))；[Wikipedia：Wabi-sabi](https://en.wikipedia.org/wiki/Wabi-sabi)。
+
+### R17 — Japanese Cel Anime Film × Cinematic Staging
+
+- 主目标：具备剧场版电影感、空气纵深与清晰视觉重心的二次元动画镜头或关键帧。
+- 构图：85mm 中长焦电影压缩、15%–20% 暗前景框景、三分线清透角色剪影与充裕“間”留白。
+- 色彩：60% 冷调空气靛蓝/青灰 + 30% 中性建筑环境 + 10% 暖橙/金逆光分离。
+- 材质：2 档干净赛璐珞平涂、受光消隐的彩色线稿（色トレス）、手绘水粉美术背景与克制动画撮影（Light Wrap + Z-Depth 空气雾）。
+- 风险：严禁默认 3D 塑料高光或全屏泛白糊雾；保留角色身份与干净面部明暗。
+- Prompt skeleton: `theatrical Japanese cel anime film still, 85mm telephoto cinematic staging with dark foreground framing and generous Ma negative space, 2-band clean cel-shaded character with tinted colored linework, warm sunset rim light with subtle Light Wrap against cool twilight painterly background, crisp silhouette, high-craft anime compositing`.
+- 档案参考：[Sakuga Blog](https://blog.sakugabooru.com/)；[Framed Ink](https://designstudiopress.com/products/framed-ink)；[ufotable](https://www.ufotable.com/)。
+
+### R18 — Next-Gen Cel 3D-to-2D × Cinematic Camera Staging
+
+- 主目标：兼顾 3D 空间运镜自由度与 2D 原画脆劲的次时代三渲二（NPR）动画或游戏过场。
+- 构图：动机化 3D 运镜（前景揭示/缓推）服从 2D 剪影可读性；角色 on-2s、相机 on-1s 分拍。
+- 色彩：清透 Standard/受控二次元色域，暗部色相偏移（非乘黑）配明确边缘光分离。
+- 材质：平滑自定义面部法线、1D 阶梯赛璐珞阴影、按距衰减稳定彩色 Line Art、硬边发丝高光，零 PBR 塑料反光。
+- 风险：必须做连续帧线稿防闪烁（Anti-Flicker）与无动机相机抖动审计。
+- Prompt skeleton: `next-gen anime 3D-to-2D NPR render in the craft of Guilty Gear Xrd and modern cel animation, smoothed facial normals with crisp 2-band hue-shifted cel shadow ramp, stable distance-tapered tinted line art, dramatic telephoto cinematic framing with dark foreground occlusion and warm rim light, zero plastic PBR specular`.
+- 档案参考：[GDC Vault：Guilty Gear Xrd](https://www.gdcvault.com/play/1022031/GuiltyGearXrd-s-Art-Style-The)；[Blender Studio：Wing It!](https://studio.blender.org/projects/wing-it/)；[Studio Orange](https://www.orange-cg.com/)。
+
+### R19 — Painterly 3D Hybrid × Theatrical Chiaroscuro
+
+- 主目标：兼顾雕塑感立体演技与手绘油画/水粉温度的次世代绘本 3D 动画剧照与角色特写。
+- 构图：舞台建筑框景、85mm 电影浅景深与强明暗对照（Chiaroscuro）。
+- 色彩：深曜石青与冷影对撞暖琥珀主光，辅以单一克制霓虹/绯红点缀。
+- 材质：方向性手绘油画/水粉笔触贴图、哑光雕塑感皮肤与 2D 手绘烟雾光效，无均一粗黑描边。
+- 风险：严禁全屏油画滤镜糊掉眼球高光与微表情；笔触尺度随景别适配。
+- Prompt skeleton: `painterly 3D animated film still inspired by Fortiche craft, 3D sculpted character forms wrapped in visible directional gouache and oil brushstroke textures, dramatic theatrical chiaroscuro lighting with volumetric dust shaft, cool deep teal shadow versus warm amber rim, hand-painted 2D smoke wisps, shallow 85mm cinema depth of field, no uniform black outlines`.
+- 档案参考：[Fortiche Production](https://forticheprod.com/)；[Character Design References](https://characterdesignreferences.com/)；[Team Deakins](https://www.rogerdeakins.com/)。
+
+### R20 — Graphic Comic Pop 3D-to-2D × Constructivist Diagonal
+
+- 主目标：高潮酷感、强动势与印刷质感并存的美漫波普三渲二动作镜头或主视觉。
+- 构图：单一构成主义主导对角线动作轴配夸张强制透视与利落图底分离。
+- 色彩：深墨靛蓝、信号绯红、印刷青与电光黄点缀于暖纸底。
+- 材质：受光区 Ben-Day 半色调网点、暗部手工钢笔排线、仅失焦背景带轻微 CMYK 错位、可变粗细墨线轮廓。
+- 风险：眼睛与面部核心区严禁覆盖网点或 RGB 色差；不与重度高斯动态模糊混用。
+- Prompt skeleton: `stylized graphic comic 3D-to-2D action frame inspired by Spider-Verse, single bold diagonal action composition, crisp Ben-Day halftone highlights and pen cross-hatching shadows, subtle CMYK chromatic offset on out-of-focus background only, expressive variable ink outlines, clean legible eyes and face, vivid print-ink contrast`.
+- 档案参考：[fxguide：Spider-Verse](https://www.fxguide.com/fxfeatured/why-spider-verse-has-the-most-inventive-visuals-youll-see-this-year/)；[Tate：Pop Art](https://www.tate.org.uk/art/art-terms/pop-art)。
+
+### R21 — Expressive Flat Sakuga × Kinetic Graphic
+
+- 主目标：极致剪影张力、弹性动势与潮流平面感兼备的无影作画 MV 或角色主视觉。
+- 构图：大胆几何留白与单一动势弧线，融合大字动态排版。
+- 色彩：严格锁定 3–4 平面专色（如暖白、深墨蓝、朱红、酸黄点缀）。
+- 材质：纯平哑光色块与富弹性数字墨线，零写实 3D 光影，可配冲击帧节奏。
+- 风险：省去立体阴影后剪影与时间间距必须过硬；控制冲击帧闪烁频率。
+- Prompt skeleton: `expressive flat sakuga anime key visual, shadowless graphic color blocks with elastic expressive ink linework, dynamic kinetic typography integrated into generous negative space, limited 4-color palette of off-white ink-navy vermilion and acid yellow, crisp silhouette design, zero 3D plastic shading`.
+- 档案参考：[Sakuga Blog](https://blog.sakugabooru.com/)；[Living Lines Library](https://livlily.blogspot.com/)。
 
 ## C. 角色海报配方通用约束
 

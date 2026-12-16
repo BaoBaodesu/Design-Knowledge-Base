@@ -1,7 +1,7 @@
 ---
 title: "网站资源总表"
-description: "原文 100 个设计网站 + 16 个文章之外补充站点：内容、资源类型、作品风格、适用场景、推荐用途与逐站核验状态（表一）"
-updated: 2026-12-05
+description: "原文 100 个设计网站 + 24 个文章之外补充站点：内容、资源类型、作品风格、适用场景、推荐用途与逐站核验状态（表一）"
+updated: 2026-12-13
 tags: [sites, resources, verification, design-kb]
 ---
 
@@ -9,7 +9,7 @@ tags: [sites, resources, verification, design-kb]
 
 > 核验日期：2026-11-15（Asia/Shanghai）。方法：curl（桌面 UA）→ 失败则 WebFetch → 再用无头 Chrome 截图。各站点收录数量等简介信息整理自公开介绍。
 
-**核验统计（文章 100 个）**：✅ 已核验 97｜🟡 部分核验 2｜❌ 访问失败 1　**扩展 16 个**：✅ 14｜🟡 1｜❌ 1
+**核验统计（文章 100 个）**：✅ 已核验 97｜🟡 部分核验 2｜❌ 访问失败 1　**扩展 24 个**：✅ 22｜🟡 1｜❌ 1
 
 ## 表一 网站资源总表
 
@@ -936,9 +936,9 @@ tags: [sites, resources, verification, design-kb]
 - 使用场景与价值：品牌设计判断力；看新旧对比
 - 核验：✅ 已核验（2026-11-15）curl HTTP 200，页面标题「Brand New」
 
-## 文章之外补充（扩展 16 个，不计入 100）
+## 文章之外补充（扩展 24 个，不计入 100）
 
-> 以下为补充收录的中文站与常用站，统一归类为「文章之外补充」。
+> 以下为补充收录的中文站、常用站与动画/三渲二/电影摄影专业一手站，统一归类为「文章之外补充」。
 
 | # | 网站名称 | 链接 | 主要内容 | 资源类型 | 设计特点 | 推荐用途 | 信息核验情况 |
 |---|---|---|---|---|---|---|---|
@@ -958,3 +958,11 @@ tags: [sites, resources, verification, design-kb]
 | S14 | Logo Design Love（文章之外补充） | https://www.logodesignlove.com/ | Logo 与品牌识别博客 | 媒体/品牌 | 经典标志设计 | Logo 设计参考 | ✅ 已核验：curl HTTP 200，页面标题「Logo Design Love ／ on logos, symbols, icons, and m」 |
 | S15 | styles.refero.design（文章之外补充） | https://styles.refero.design/ | Refero 免费子站：真实网站的 DESIGN.md 风格库（原文提及） | AI设计规范 | 真实网站配色/字体/间距 | 喂给AI的风格规范 | ✅ 已核验：curl HTTP 200，页面标题「Website Styles & DESIGN.md Library ／ Refero Styles」 |
 | S16 | Contra Labs: Frontier Design Benchmark（文章之外补充） | https://contralabs.com/frontierdesign/rubric | 真实商业 Brief 的 AI 网页设计基准：3 领域 × 11 维度 Rubric、AI Slop 检测、Human Golden 对照画廊（/gallery）及 CC-BY-4.0 开源样本集（HF） | AI设计评估/基准 | 商业落地页与产品 UI（Human Golden vs 前沿模型对照） | 网页/UI 验收自查、去 AI 味、同题人机对照 | ✅ 已核验（2026-12-05）：rubric/gallery/research/HF 均 HTTP 200，已拉取 49 条设计师评语与 191 条 Rubric 评分 |
+| S17 | GDC Vault（文章之外补充） | https://gdcvault.com/ | 游戏开发者大会官方演讲与技术档案库，含《Guilty Gear Xrd》三渲二管线、法线编辑与实时 NPR 一手讲座 | 技术档案/视频讲座 | 次时代三渲二、实时 NPR 渲染、游戏美术管线拆解 | 查三渲二与风格化渲染一手技术演讲 | ✅ 已核验（2026-12-13）：HTTP 200（重定向至 https://gdcvault.com/），Guilty Gear Xrd 演讲页亦 200 |
+| S18 | CGWORLD.jp（文章之外补充） | https://cgworld.jp/ | 日本 CG 与 3DCG 动画制作权威媒体，覆盖日系三渲二与动画撮影（Compositing）幕后拆解 | 专业媒体/制作拆解 | 日系 3DCG 动画、三渲二角色、动画摄影后期 | 查日系动画工作室三渲二与合成工作流访谈 | ✅ 已核验（2026-12-13）：HTTP 200 |
+| S19 | Sakuga Blog（文章之外补充） | https://blog.sakugabooru.com/ | 深度解析日本动画作画、演出、分镜、摄影处理与制作管线的专业评论站 | 专业评论/制作分析 | 2D 手绘作画、Web系作画、动画演出与摄影美学 | 配合 Sakugabooru(20) 读演出与作画方法论 | ✅ 已核验（2026-12-13）：HTTP 200 |
+| S20 | Character Design References（文章之外补充） | https://characterdesignreferences.com/ | 全球动画电影设定集、角色造型表、色彩脚本（Color Script）与 Art of 归档站 | 设定集/视觉档案 | 动画电影角色设计、剪影层级、色彩脚本与概念艺术 | 查动画电影设定、色彩脚本与造型规律 | ✅ 已核验（2026-12-13）：HTTP 200 |
+| S21 | Living Lines Library（文章之外补充） | https://livlily.blogspot.com/ | 传统与现代动画角色设定图、Model Sheet、表情表与分镜线稿归档博客 | 设定归档/线稿库 | 经典与当代动画 Model Sheet、动态速写与造型结构 | 学习角色剪影、体块归纳与动态线稿控制 | ✅ 已核验（2026-12-13）：HTTP 200 |
+| S22 | Team Deakins（文章之外补充） | https://www.rogerdeakins.com/ | 摄影指导 Roger Deakins 与 James Deakins 维护的一手电影摄影、布光与机位动机社区及播客入口 | 电影摄影/大师社区 | 叙事驱动电影摄影、自然动机布光与克制机位调度 | 核对动机化运镜与布光原则的一手摄影指导经验 | ✅ 已核验（2026-12-13）：HTTP 200 |
+| S23 | Observations on Film Art (David Bordwell)（文章之外补充） | https://www.davidbordwell.net/blog/ | 电影学者 David Bordwell 与 Kristin Thompson 的电影叙事、场面调度、剪辑连续性与构图分析博客 | 学术博客/电影语法 | 深度场面调度、轴线、景深构图与剪辑逐帧拉片 | 学习有学术依据的电影镜头组织与场面调度方法 | ✅ 已核验（2026-12-13）：HTTP 200 |
+| S24 | Fortiche Production（文章之外补充） | https://forticheprod.com/ | 法国动画工作室官网（《双城之战 Arcane》制作方），代表 3D 骨架+手绘 2D 笔触贴图与电影运镜标杆 | 工作室官网/标杆作品 | 3D 骨架 + 手绘 2D 笔触贴图、雕塑感脸部块面与戏剧布光 | 参考次世代绘本感三渲二与电影化镜头调度标杆 | ✅ 已核验（2026-12-13）：HTTP 200（重定向至 https://forticheprod.com/） |

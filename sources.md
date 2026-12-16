@@ -1,7 +1,7 @@
 ---
 title: "来源与访问状态"
 description: "初始学习资料与所有风格/受众引用来源及其访问状态"
-updated: 2026-12-05
+updated: 2026-12-16
 tags: [sources, citations, design-kb]
 ---
 
@@ -134,5 +134,29 @@ tags: [sources, citations, design-kb]
 | Contra Labs：Frontier Design Benchmark 研究报告 | https://contralabs.com/research/frontier-design-benchmark | 评测方法论、专业设计师盲测相关性与 AI 弱点分析 | ✅ HTTP 200（2026-12-05，标题「Frontier Design Benchmark: Evaluating AI Design · Contra Labs」） |
 | Hugging Face：`contralabs/Frontier-Design-Benchmark` | https://huggingface.co/datasets/contra-labs/Frontier-Design-Benchmark | CC-BY-4.0 开源样本集（12 完整 Brief / 191 站点 / 49 条设计师评语 / Rubric 评分） | ✅ 2026-12-05 已通过 HF API 与 Datasets Server 拉取 README、`rationale`（49 条）与 `rubric_scores`（191 条） |
 
+## 动画、三渲二（NPR）与电影摄影一手来源（2026-12-13）
+
+| 主题/风格 | 来源 | 等级 | 访问与核验状态 |
+|---|---|---|---|
+| 次时代三渲二（NPR） | [GDC Vault：Guilty Gear Xrd's Art Style](https://www.gdcvault.com/play/1022031/GuiltyGearXrd-s-Art-Style-The) | T2 | ✅ HTTP 200（2026-12-13，Arc System Works / 本村纯也一手技术演讲页） |
+| 漫画/波普三渲二 | [fxguide：Why Spider-Verse Has the Most Inventive Visuals](https://www.fxguide.com/fxfeatured/why-spider-verse-has-the-most-inventive-visuals-youll-see-this-year/) | T2 | ✅ HTTP 200（2026-12-13，Sony Pictures Imageworks 幕后技术解析） |
+| 开源 Blender 三渲二 | [Blender Studio：Wing It!](https://studio.blender.org/projects/wing-it/) | T2 | ✅ HTTP 200（2026-12-13，开源 NPR / Grease Pencil 风格化短片项目页） |
+| 日系 3DCG / 三渲二 | [Studio Orange](https://www.orange-cg.com/) / [CGWORLD.jp](https://cgworld.jp/) | T2 | ✅ HTTP 200（2026-12-13，日系 3DCG 动画官网与 CGWORLD 制作媒体） |
+| 动画摄影（撮影） | [ufotable](https://www.ufotable.com/) / [Sakuga Blog](https://blog.sakugabooru.com/) | T2 | ✅ HTTP 200（2026-12-13，动画工作室官网与演出/作画/摄影深度评论站） |
+| 绘本笔触三渲二 | [Fortiche Production](https://forticheprod.com/) | T2 | ✅ HTTP 200（2026-12-13，重定向至 https://forticheprod.com/） |
+| 动画角色造型与设定 | [Character Design References](https://characterdesignreferences.com/) / [Living Lines Library](https://livlily.blogspot.com/) | T3 | ✅ HTTP 200（2026-12-13，设定集、色彩脚本与 Model Sheet 归档） |
+| 视觉叙事与构图 | [Design Studio Press：Framed Ink](https://designstudiopress.com/products/framed-ink) | T2 | ✅ HTTP 200（2026-12-13，Marcos Mateu-Mestre 视觉叙事与明度构图官方出版页） |
+| 电影摄影与场面调度 | [Team Deakins](https://www.rogerdeakins.com/) / [David Bordwell：Observations on Film Art](https://www.davidbordwell.net/blog/) | T1/T2 | ✅ HTTP 200（2026-12-13，摄影指导一手社区与电影叙事学术博客） |
+
+## 打光、光学物理与 CMF 材质权威来源（2026-12-16）
+
+| 主题 | 来源 | 等级 | 访问与核验状态 |
+|---|---|---|---|
+| CG / 影视布光与色彩管理 | [Chris Brejon：CG Cinematography](https://chrisbrejon.com/cg-cinematography/introduction/) | T2 | ✅ HTTP 200（2026-12-16，开源 CG 影视布光与摄影指导系统教程） |
+| 3D 灯光物理模型与参数 | [Blender Manual：Light Objects](https://docs.blender.org/manual/en/latest/render/lights/light_object.html) | T1 | ✅ HTTP 200（2026-12-16，Blender 官方文档灯光类型与物理参数） |
+| 经典肖像与戏剧布光定义 | [Wikipedia：Rembrandt lighting](https://en.wikipedia.org/wiki/Rembrandt_lighting) / [Chiaroscuro](https://en.wikipedia.org/wiki/Chiaroscuro) | T2 | ✅ HTTP 200（2026-12-16，伦勃朗光与明暗对照法经典定义与历史条目） |
+| PBR 物理材质与表面光学 | [Physically Based](https://physicallybased.info/) | T2 | ✅ HTTP 200（2026-12-16，金属/玻璃/陶瓷/折射率与粗糙度物理参数数据库） |
+| 3D 表面着色器（粗糙度/清漆/SSS/各向异性） | [Blender Manual：Principled BSDF](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html) | T1 | ✅ HTTP 200（2026-12-16，Principled BSDF 物理着色器官方文档） |
+
 ## 网站核验明细
-见 `data/verification.tsv`（116 个站点及 10 个扩展风格档案的方法、HTTP 状态、最终地址、结论）与 `01-sites.md` 表一最后一列。
+见 `data/verification.tsv`（124 个站点、15 个扩展风格档案、动画/电影一手深链及打光/材质权威源的方法、HTTP 状态、最终地址、结论）与 `01-sites.md` 表一最后一列。

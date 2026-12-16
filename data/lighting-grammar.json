@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-16",
+  "description": "打光、影调与光学物理语法（配套 16-lighting-and-optical-grammar.md）",
+  "decision_steps": [
+    {
+      "step": 1,
+      "id": "key_and_contrast_ratio",
+      "name": "定影调键与光比",
+      "question": "画面应落在高调（1:1-2:1）、中调（3:1-4:1）还是低调（8:1+）？对应的暗/中/亮三档明度占比是多少？"
+    },
+    {
+      "step": 2,
+      "id": "motivated_key_direction",
+      "name": "锁单一主光动机与方向",
+      "question": "唯一主导光源的物理载体与方位/高度角是什么？是否避免出现多个冲突投影方向？"
+    },
+    {
+      "step": 3,
+      "id": "lighting_setup_pattern",
+      "name": "选布光阵型与负补光",
+      "question": "主体适配哪种经典布光阵型？是否通过负补光（Negative Fill）而非盲目加灯拉出立体黑位？"
+    },
+    {
+      "step": 4,
+      "id": "quality_and_color_temp",
+      "name": "定光质软硬与色温分离",
+      "question": "需要大光源柔光漫射还是小光源硬投影？主光与暗部环境色温如何分离并避免死黑脏灰？"
+    },
+    {
+      "step": 5,
+      "id": "optical_phenomena_gate",
+      "name": "过光学现象克制闸门",
+      "question": "最多只选 1-2 项与当前材质/空间强相关的物理光学现象；是否核对过主风格的平光锁定禁区？"
+    }
+  ],
+  "key_value_modes": [
+    {
+      "id": "high_key",
+      "name": "高调明度键（High-key）",
+      "contrast_ratio": "1:1 - 2:1",
+      "value_distribution_hint": "dark 10% / mid 35% / light 55%",
+      "mood": ["通透", "轻盈", "洁净", "科技医疗", "有机治愈"],
+      "prompt_tokens_en": ["high-key bright diffused lighting", "airy soft shadows", "clean luminous tone"],
+      "negative_tokens_en": ["heavy dark shadows", "muddy gloomy contrast"]
+    },
+    {
+      "id": "mid_key",
+      "name": "中调明度键（Mid-key）",
+      "contrast_ratio": "3:1 - 4:1",
+      "value_distribution_hint": "dark 25% / mid 50% / light 25%",
+      "mood": ["自然立体", "真实可信", "商业平衡"],
+      "prompt_tokens_en": ["balanced mid-key directional lighting", "natural 3:1 contrast ratio", "sculpted soft falloff"],
+      "negative_tokens_en": ["flat shadowless light", "crushed black shadows"]
+    },
+    {
+      "id": "low_key",
+      "name": "低调明度键（Low-key / Chiaroscuro）",
+      "contrast_ratio": "8:1+",
+      "value_distribution_hint": "dark 60% / mid 25% / light 15%",
+      "mood": ["深邃", "克制", "奢华", "戏剧悬疑", "史诗"],
+      "prompt_tokens_en": ["low-key chiaroscuro lighting", "deep dramatic shadows", "pinpoint precision highlights", "strong negative fill"],
+      "negative_tokens_en": ["overexposed flat lighting", "washed out shadows", "bright white background"]
+    }
+  ],
+  "lighting_setups": [
+    {
+      "id": "rembrandt",
+      "category": "portrait_character",
+      "name_zh": "伦勃朗光",
+      "name_en": "Rembrandt Lighting",
+      "mechanism": "主光置于侧上方 45°，暗侧颧骨眼下形成倒三角高光区，兼具戏剧张力与雕塑立体感",
+      "prompt_tokens_en": ["Rembrandt lighting", "45-degree directional key light", "subtle illuminated triangle on shadow cheek", "deep negative fill"],
+      "negative_tokens_en": ["flat front flash", "even shadowless face"],
+      "blender_params": "Small-to-medium Area Light at 45deg side/elevation, Spread 45-60deg, opposite black negative fill plane",
+      "npr_translation": "动漫面部禁用写实鼻下软灰影；改用 Face Normal Smoothing / SDF 阴影贴图转译为 2 档硬边侧光体块",
+      "best_for": ["肖像", "戏剧角色", "电影剧照"],
+      "avoid_styles": ["de_stijl", "swiss", "expressive_flat_sakuga", "riso"]
+    },
+    {
+      "id": "butterfly",
+      "category": "portrait_character",
+      "name_zh": "蝴蝶光 / 派拉蒙光",
+      "name_en": "Butterfly Lighting",
+      "mechanism": "主光位于相机正上方高角度，在鼻下投出对称小蝶形阴影，修饰五官并凸显颧骨下颌线",
+      "prompt_tokens_en": ["butterfly paramount portrait lighting", "elevated front-top key light", "soft symmetrical shadow beneath nose", "subtle chin bounce fill"],
+      "negative_tokens_en": ["harsh side cross shadows", "heavy under-eye raccoon shadows"],
+      "blender_params": "Elevated front-center Area Light angled down + subtle white bounce reflector below chin (clamshell)",
+      "npr_translation": "适合正面偶像特写或海报，保留极简下巴/刘海硬阴影并弱化鼻梁杂影",
+      "best_for": ["时尚人像", "美妆", "正面角色海报"],
+      "avoid_styles": ["de_stijl", "swiss", "expressive_flat_sakuga"]
+    },
+    {
+      "id": "loop",
+      "category": "portrait_character",
+      "name_zh": "环形光",
+      "name_en": "Loop Lighting",
+      "mechanism": "主光偏轴 25°-35° 略高于视线，鼻影轻斜向嘴角外侧而不连颊影，兼具自然亲和与立体感",
+      "prompt_tokens_en": ["soft loop portrait lighting", "slightly off-axis overhead key light", "gentle natural facial contouring"],
+      "negative_tokens_en": ["flat on-camera flash", "harsh split black shadows"],
+      "blender_params": "Medium softbox Area Light offset 30deg horizontally and slightly elevated",
+      "npr_translation": "最稳妥的通用三渲二角色主光角度，配合 2 档 ColorRamp 保立体且不毁五官",
+      "best_for": ["商业人像", "角色立绘", "日常叙事"],
+      "avoid_styles": ["de_stijl", "expressive_flat_sakuga"]
+    },
+    {
+      "id": "split",
+      "category": "portrait_character",
+      "name_zh": "分割光",
+      "name_en": "Split Lighting",
+      "mechanism": "主光置于侧面 90°，将主体精确切分为半明半暗，强烈传达对立、冷峻、悬疑或内心冲突",
+      "prompt_tokens_en": ["split lighting", "90-degree hard side key light", "half-lit half-shadow dramatic face", "strong chiaroscuro"],
+      "negative_tokens_en": ["even frontal lighting", "low contrast washed out light"],
+      "blender_params": "Side 90deg Spot or narrow-spread Area Light + strong negative fill blocking room bounce",
+      "npr_translation": "适合漫画/高反差三渲二（comic_pop_3d2d / painterly_3d_arcane），暗半面偏冷靛蓝而非纯黑",
+      "best_for": ["悬疑角色", "漫画感海报", "高反差戏剧镜头"],
+      "avoid_styles": ["de_stijl", "swiss", "expressive_flat_sakuga", "japanese"]
+    },
+    {
+      "id": "short_lighting",
+      "category": "portrait_character",
+      "name_zh": "窄光",
+      "name_en": "Short Lighting",
+      "mechanism": "主光照亮远离镜头的一侧，面向镜头的大面积侧面落在暗部，电影立体纵深感最强且视觉显瘦",
+      "prompt_tokens_en": ["short lighting", "key light illuminating far side of subject", "shadow side facing camera", "cinematic sculptural depth"],
+      "negative_tokens_en": ["flat frontal illumination", "overlit camera-facing side"],
+      "blender_params": "Key light placed opposite camera across subject's look axis + camera-side black negative fill flag",
+      "npr_translation": "二次元电影镜头默认首选：远侧亮边缘 + 面向镜头的大面积冷灰调，极耐看",
+      "best_for": ["电影肖像", "动画特写", "情绪叙事"],
+      "avoid_styles": ["de_stijl", "swiss", "expressive_flat_sakuga"]
+    },
+    {
+      "id": "broad_lighting",
+      "category": "portrait_character",
+      "name_zh": "宽光",
+      "name_en": "Broad Lighting",
+      "mechanism": "主光直接照亮面向镜头的大面积侧面，暗部退到远侧，显饱满、坦率或厚重体量感",
+      "prompt_tokens_en": ["broad lighting", "key light illuminating camera-facing side of subject", "clean bright front plane"],
+      "negative_tokens_en": ["obscured dark foreground face"],
+      "blender_params": "Key light placed on the same side as the camera relative to subject orientation",
+      "npr_translation": "用于开朗直白或厚重体量角色；追求电影立体高级感时优先用窄光替代",
+      "best_for": ["开朗人物", "商业展示", "正面体量感"],
+      "avoid_styles": ["de_stijl", "expressive_flat_sakuga"]
+    },
+    {
+      "id": "three_point",
+      "category": "space_product_drama",
+      "name_zh": "经典三点布光",
+      "name_en": "Three-Point Lighting",
+      "mechanism": "主光定调 + 受控弱补光保留暗部细节 + 轮廓逆光剥离背景，是最稳健的可控立体框架",
+      "prompt_tokens_en": ["three-point studio lighting", "clear directional key light", "subtle controlled fill", "crisp separation rim light"],
+      "negative_tokens_en": ["multiple competing key shadows", "flat ambient light"],
+      "blender_params": "Key 100%, large soft Fill 20-35%, high rear Rim 60-90%; use Light Linking to isolate subject from backdrop",
+      "npr_translation": "用 Light Linking 为角色单独配置 3 点光，背景单独照明防止投影脏污赛璐珞脸部",
+      "best_for": ["商业产品", "访谈与角色展示", "通用 3D 资产"],
+      "avoid_styles": ["de_stijl", "swiss", "expressive_flat_sakuga"]
+    },
+    {
+      "id": "backlight_rim",
+      "category": "space_product_drama",
+      "name_zh": "轮廓逆光 / 边缘光",
+      "name_en": "Backlight / Rim / Kicker",
+      "mechanism": "光源位于主体后上方，用一圈精准亮边把主体从暗背景中彻底剥离，瞬间拉出层次与空气感",
+      "prompt_tokens_en": ["strong motivated backlight", "crisp rim light separating subject from dark background", "glowing edge contour"],
+      "negative_tokens_en": ["subject blending into dark background", "flat even front light"],
+      "blender_params": "Rear-high narrow Area/Spot Light aimed at subject silhouette + Fresnel/Light Linking control",
+      "npr_translation": "二次元动画摄影核心：受光边缘线稿消隐或染色（色トレス），并叠加克制 Light Wrap",
+      "best_for": ["电影剧照", "动画逆光镜头", "暗调产品轮廓"],
+      "avoid_styles": ["de_stijl", "swiss", "riso"]
+    },
+    {
+      "id": "chiaroscuro",
+      "category": "space_product_drama",
+      "name_zh": "明暗对照法",
+      "name_en": "Chiaroscuro",
+      "mechanism": "大片深沉暗部（>=55%）衬托极小、极精准的高光焦点，建立古典油画与现代黑金的强戏剧性",
+      "prompt_tokens_en": ["theatrical chiaroscuro lighting", "vast deep cool shadows contrasting a single precise warm light pool"],
+      "negative_tokens_en": ["bright even studio light", "low contrast flat image"],
+      "blender_params": "Single tight Spot Light (small radius, narrow beam) + near-zero world ambient + faint cool shadow bounce",
+      "npr_translation": "对应 painterly_3d_arcane：硬朗块面明暗切分，暗部偏移至深青/靛蓝绝不死黑",
+      "best_for": ["黑金奢华", "戏剧电影", "风格化暗调插画"],
+      "avoid_styles": ["de_stijl", "swiss", "flat", "frutiger_aero", "japanese"]
+    },
+    {
+      "id": "hard_silhouette",
+      "category": "space_product_drama",
+      "name_zh": "硬光剪影",
+      "name_en": "Hard Silhouette",
+      "mechanism": "极小点光源或强背光产生刀切般锐利阴影边缘与纯暗剪影，适合视觉冲击力极强的平面与动作帧",
+      "prompt_tokens_en": ["hard directional silhouette lighting", "razor-sharp crisp shadow edges", "high-contrast graphic form"],
+      "negative_tokens_en": ["soft blurred shadows", "low contrast gray tones"],
+      "blender_params": "Small high-power Spot or Sun Light (angle < 1 deg), disable soft HDRI ambient fill",
+      "npr_translation": "高度契合 expressive_flat_sakuga 与构成主义海报：靠大轮廓剪影和切光几何传递全部信息",
+      "best_for": ["动作关键帧", "潮流海报", "工业轮廓预告"],
+      "avoid_styles": ["clay", "japanese", "organic"]
+    },
+    {
+      "id": "diffused_skylight",
+      "category": "space_product_drama",
+      "name_zh": "漫射天光 / 顶置柔光箱",
+      "name_en": "Diffused Skylight / Overhead Softbox",
+      "mechanism": "模拟美术馆顶部或超大棚拍柔光箱的均匀过渡光，在金属与哑光曲面上形成顺滑高级的亮度梯度",
+      "prompt_tokens_en": ["soft diffused museum skylight", "large overhead softbox gradient", "smooth gentle tonal transition", "no harsh shadows"],
+      "negative_tokens_en": ["harsh specular hotspots", "hard messy shadows"],
+      "blender_params": "Large overhead Area Light with soft gradient texture (strip light) over seamless cyclorama sweep",
+      "npr_translation": "适配日式清新与有机产品图，保留轻微柔和的底部接触阴影即可",
+      "best_for": ["苹果级硬件棚拍", "极简建筑空间", "护肤品/陶瓷静物"],
+      "avoid_styles": ["cyber", "acid", "comic_pop_3d2d"]
+    },
+    {
+      "id": "negative_fill",
+      "category": "space_product_drama",
+      "name_zh": "负补光塑造",
+      "name_en": "Negative Fill Sculpting",
+      "mechanism": "不增加光源，而在主体暗侧放置黑色吸光板吸收环境漫反射，收紧暗部阶梯、彻底消除廉价灰平感",
+      "prompt_tokens_en": ["sculpted dark side with strong negative fill", "rich deep blacks on shadow contour", "refined tonal falloff"],
+      "negative_tokens_en": ["overlit gray shadows", "flat shadowless studio"],
+      "blender_params": "Matte black plane (Roughness=1.0, Base Color=0.01) placed on shadow side; disable Camera Ray visibility",
+      "npr_translation": "主动压实背光面明度阶梯，留足干净深暗面托起高光，拒绝全屏泛白灰雾",
+      "best_for": ["高端工业产品", "电影肖像", "金属/玻璃立体轮廓"],
+      "avoid_styles": ["de_stijl", "swiss", "flat"]
+    }
+  ],
+  "optical_phenomena": [
+    {
+      "id": "volumetric_god_rays",
+      "category": "atmospheric_medium",
+      "name_zh": "丁达尔体积光",
+      "name_en": "Volumetric God Rays / Tyndall Effect",
+      "max_stack_limit": 2,
+      "mechanism": "光束穿透空气微尘或水汽产生可见光柱，建立空间尺度与空气纵深感",
+      "prompt_tokens_en": ["subtle volumetric god rays piercing dusty air", "motivated Tyndall light beams"],
+      "negative_tokens_en": ["muddy milky fog", "overblown blinding haze"],
+      "blender_params": "Localized box Principled Volume (Density 0.002-0.015, Anisotropy 0.5-0.7); avoid global scene fog washing out foreground",
+      "best_for": ["窗光室内", "森林", "雨夜街景", "建筑天井", "动画空镜"]
+    },
+    {
+      "id": "atmospheric_haze",
+      "category": "atmospheric_medium",
+      "name_zh": "空气透视雾",
+      "name_en": "Atmospheric Depth Haze",
+      "max_stack_limit": 2,
+      "mechanism": "随距离递增降低远景对比度并向环境色偏移，清晰拉开前/中/后三层空间纵深",
+      "prompt_tokens_en": ["subtle atmospheric perspective haze separating foreground and distant background"],
+      "negative_tokens_en": ["washed-out foreground", "milky low-contrast subject"],
+      "blender_params": "Compositor Mist / Z-Depth pass blended gently into background tint only",
+      "best_for": ["建筑远景", "城市风光", "动画多层视差背景"]
+    },
+    {
+      "id": "caustics",
+      "category": "surface_optics",
+      "name_zh": "焦散光斑",
+      "name_en": "Caustics",
+      "max_stack_limit": 2,
+      "mechanism": "光线穿过水体或透明玻璃曲面折射后，在承接面汇聚出锐利丝状亮纹",
+      "prompt_tokens_en": ["delicate refractive caustic light patterns cast on surface through clear glass"],
+      "negative_tokens_en": ["opaque plastic glass", "noisy firefly artifacts"],
+      "blender_params": "Cycles Shadow Caustics (Caster on glass, Receiver on table) or controlled Gobo light projection",
+      "best_for": ["玻璃香水瓶", "饮品", "长虹玻璃", "水面反射"]
+    },
+    {
+      "id": "fresnel_reflection",
+      "category": "surface_optics",
+      "name_zh": "菲涅尔边缘反射",
+      "name_en": "Fresnel Rim Reflection",
+      "max_stack_limit": 2,
+      "mechanism": "掠射角处表面反射率急剧提升，为玻璃、陶瓷或曲面金属勾出克制精准的高光边线",
+      "prompt_tokens_en": ["subtle Fresnel rim reflection along curved edges", "grazing-angle specular edge highlight"],
+      "negative_tokens_en": ["flat chalky edges", "cheap uniform plastic gloss"],
+      "blender_params": "Physical Principled BSDF Fresnel or Layer Weight (Fresnel/Facing) lightly driving Coat edge accent",
+      "best_for": ["玻璃", "陶瓷釉面", "阳极氧化铝", "暗调科技硬件"]
+    },
+    {
+      "id": "subsurface_scattering",
+      "category": "surface_optics",
+      "name_zh": "次表面散射",
+      "name_en": "Subsurface Scattering (SSS)",
+      "max_stack_limit": 2,
+      "mechanism": "光线进入半透明表层内部散射再透出（皮肤耳廓/玉石/黏土边缘透暖光），彻底消除硬塑料感",
+      "prompt_tokens_en": ["soft natural subsurface scattering glow on translucent edges", "warm organic translucency"],
+      "negative_tokens_en": ["hard opaque plastic skin", "overdone gummy wax look"],
+      "blender_params": "Principled BSDF Subsurface Weight 0.1-0.4 with realistic Radius scale (R>G>B for skin)",
+      "best_for": ["人像皮肤", "3D 黏土", "玉石陶瓷", "磨砂树脂", "植物花瓣"]
+    },
+    {
+      "id": "ambient_occlusion",
+      "category": "surface_optics",
+      "name_zh": "环境光遮蔽 / 接触阴影",
+      "name_en": "Ambient Occlusion / Contact Shadow",
+      "max_stack_limit": 2,
+      "mechanism": "物体与桌面接缝、零件拼缝与衣褶夹角处自然压暗，消除物体“悬浮贴图感”",
+      "prompt_tokens_en": ["crisp grounded contact shadows", "subtle ambient occlusion in crevices and surface joints"],
+      "negative_tokens_en": ["floating object", "missing contact shadow", "pasted-on look"],
+      "blender_params": "Ensure true surface contact; subtle AO pass or shader AO node darkening tight crevices without crushing black",
+      "best_for": ["所有产品棚拍", "建筑渲染", "角色落地场景"]
+    },
+    {
+      "id": "gobo_pattern",
+      "category": "surface_optics",
+      "name_zh": "格栅 / 树影投射",
+      "name_en": "Gobo / Cucoloris Shadow Pattern",
+      "max_stack_limit": 2,
+      "mechanism": "借百叶窗、建筑格栅或枝叶遮光将大面积平光切出节奏明暗条纹，丰富极简平面层次",
+      "prompt_tokens_en": ["patterned dappled leaf shadows across surface", "architectural slatted louver light stripes"],
+      "negative_tokens_en": ["cluttered messy shadows across face or text"],
+      "blender_params": "Spot Light node tree using Image/Wave Texture on Emission with small light radius for readable pattern",
+      "best_for": ["有机护肤品", "清水混凝土空间", "复古电影室内"]
+    },
+    {
+      "id": "anamorphic_flare",
+      "category": "lens_optics",
+      "name_zh": "变形宽银幕横向眩光",
+      "name_en": "Anamorphic Horizontal Flare",
+      "max_stack_limit": 2,
+      "mechanism": "变形宽银幕镜头遇强点光源产生横向拉长的冷蓝或琥珀光带，带有明确电影院线质感",
+      "prompt_tokens_en": ["restrained anamorphic horizontal lens flare from practical highlight", "cinematic optical glass"],
+      "negative_tokens_en": ["fake heavy rainbow flares", "blinding glare obscuring subject"],
+      "blender_params": "Compositor Glare (Streaks=2, Angle=0deg, high threshold) triggered only by strong practical highlights",
+      "best_for": ["电影剧照", "赛博雨夜", "汽车与硬核科技大片"]
+    },
+    {
+      "id": "chromatic_dispersion",
+      "category": "lens_optics",
+      "name_zh": "克制光学色散",
+      "name_en": "Subtle Chromatic Dispersion",
+      "max_stack_limit": 2,
+      "mechanism": "镜头边缘或高折玻璃棱边极微弱的红蓝彩边，暗示精密光学玻璃材质（区别于故障艺术 RGB 分离）",
+      "prompt_tokens_en": ["ultra-subtle optical chromatic dispersion on high-curvature glass edges"],
+      "negative_tokens_en": ["heavy glitch RGB split", "blurry rainbow fringes on text or faces"],
+      "blender_params": "Compositor Lens Distortion Dispersion <= 0.008 or shader glass dispersion on crystal edges only",
+      "best_for": ["光学镜头特写", "水晶与长虹玻璃", "胶片摄影"]
+    },
+    {
+      "id": "natural_vignette",
+      "category": "lens_optics",
+      "name_zh": "自然暗角压边",
+      "name_en": "Natural Optical Vignette",
+      "max_stack_limit": 2,
+      "mechanism": "画面四角亮度微降 10%-20%，自然收拢中心视线并强化主体仪式感",
+      "prompt_tokens_en": ["subtle natural optical vignette drawing eye gently to center focal point"],
+      "negative_tokens_en": ["harsh black circular border", "heavy muddy corners"],
+      "blender_params": "Large feathered elliptical exposure drop of 0.2-0.4 EV in compositor",
+      "best_for": ["肖像特写", "黑金奢华静物", "产品微距", "电影镜头"]
+    }
+  ],
+  "style_lighting_compatibility": {
+    "flat_locked": [
+      "bauhaus", "brutal", "brutalist_graphic", "constructivism", "de_stijl",
+      "expressive_flat_sakuga", "flat", "neobrutal", "pop_art", "retroweb",
+      "riso", "swiss"
+    ],
+    "stylized_npr": [
+      "anime_cel_film", "art_nouveau", "comic_pop_3d2d", "cutout_collage", "glitch_art",
+      "gradient", "guochao", "handdrawn", "japanese", "kinetic",
+      "memphis", "nextgen_anime_3d2d", "painterly_3d_arcane", "surrealist_collage", "vapor"
+    ],
+    "full_physical": [
+      "acid", "art_deco", "bento", "cinematic", "clay",
+      "cyber", "darkmode", "editorial", "frutiger_aero", "glass",
+      "luxury", "minimal", "neumorph", "organic", "skeuo",
+      "webgl", "y2k"
+    ]
+  },
+  "lighting_recipes": [
+    {
+      "id": "L-R01",
+      "name": "消费电子 / 工业品极简棚拍",
+      "key_mode": "high_key",
+      "setups": ["diffused_skylight", "negative_fill"],
+      "optics": ["ambient_occlusion", "fresnel_reflection"],
+      "prompt_en": "soft overhead diffused strip softbox, subtle gradient reflection on matte metal, strong side negative fill, crisp chamfer catchlight, grounded ambient occlusion contact shadow"
+    },
+    {
+      "id": "L-R02",
+      "name": "黑金奢华静物 / 腕表 / 暗黑硬件",
+      "key_mode": "low_key",
+      "setups": ["chiaroscuro", "backlight_rim"],
+      "optics": ["fresnel_reflection", "natural_vignette"],
+      "prompt_en": "low-key chiaroscuro studio lighting, tight pinpoint spotlight on focal face, razor-thin Fresnel rim light sculpting dark silhouette, deep clean blacks, subtle vignette"
+    },
+    {
+      "id": "L-R03",
+      "name": "电影级情绪肖像 / 戏剧角色",
+      "key_mode": "mid_key",
+      "setups": ["rembrandt", "short_lighting", "negative_fill"],
+      "optics": ["natural_vignette", "subsurface_scattering"],
+      "prompt_en": "cinematic portrait with Rembrandt short lighting, warm 3200K directional key from upper-left 45 degrees, cool teal ambient shadow fill, strong negative fill, soft skin subsurface scattering"
+    },
+    {
+      "id": "L-R04",
+      "name": "玻璃 / 香水 / 饮品通透感静物",
+      "key_mode": "high_key",
+      "setups": ["backlight_rim", "short_lighting"],
+      "optics": ["caustics", "fresnel_reflection"],
+      "prompt_en": "clean luminous backlit studio setup, crisp Fresnel specular rim on glass contour, delicate refractive caustics projected onto matte stone surface, clean grounded contact shadow"
+    },
+    {
+      "id": "L-R05",
+      "name": "有机护肤 / 自然生活产品摄影",
+      "key_mode": "high_key",
+      "setups": ["diffused_skylight"],
+      "optics": ["gobo_pattern", "subsurface_scattering"],
+      "prompt_en": "soft warm morning window sunlight, organic dappled leaf gobo shadows across warm linen and ceramic surface, gentle translucent edge glow, airy natural falloff"
+    },
+    {
+      "id": "L-R06",
+      "name": "二次元 / 三渲二黄昏或雨夜主镜头",
+      "key_mode": "mid_key",
+      "setups": ["backlight_rim", "short_lighting"],
+      "optics": ["atmospheric_haze"],
+      "prompt_en": "motivated warm backlight rim separating anime subject from cool atmospheric dusk background, clean 2-band hue-shifted cel shadow on face, subtle warm light wrap along hair edges, zero muddy 3D shadows"
+    }
+  ],
+  "anti_patterns": [
+    {"id": "conflicting_dual_keys", "name": "双主光影向打架", "fix": "锁定唯一主光方向，降级其余光源为弱补光或轮廓光", "negative_en": ["multiple conflicting shadows", "cross shadows", "inconsistent light direction"]},
+    {"id": "flat_front_flash", "name": "平光闪光灯塑料脸", "fix": "改用窄光/环形光/伦勃朗光配暗侧负补光", "negative_en": ["flat front flash", "washed out face", "harsh direct on-camera flash"]},
+    {"id": "missing_contact_ao", "name": "缺接触阴影导致物体漂浮", "fix": "强化底面接触阴影与缝隙 AO，降低无方向全局环境光", "negative_en": ["floating object", "missing contact shadow", "pasted-on look"]},
+    {"id": "overblown_volumetric_haze", "name": "过度体积雾冲灰暗部", "fix": "体积光限定在背景局部，保留前景干净黑位", "negative_en": ["muddy milky haze", "washed-out low contrast fog", "overblown glare"]},
+    {"id": "muddy_black_shadows", "name": "暗部直接乘黑发脏", "fix": "暗部叠加冷靛或暖褐环境色相偏移，与主光冷暖呼应", "negative_en": ["muddy gray shadows", "crushed pitch black shadows without detail"]},
+    {"id": "overlit_no_negative_fill", "name": "一味加灯丢了负补光立体感", "fix": "删减多余补光，用暗侧 Negative Fill 拉开光比", "negative_en": ["overlit studio", "flat shadowless illumination"]},
+    {"id": "realistic_nose_shadow_on_anime", "name": "动漫脸直打写实鼻影黑斑", "fix": "切换 stylized_npr 转译，用平滑法线/SDF 与 2 档干净色块暗部", "negative_en": ["muddy realistic face shadows", "harsh nose shadow on anime face"]},
+    {"id": "physical_optics_on_flat_style", "name": "写实光效误污染平光风格", "fix": "严守 flat_locked 隔离；摄影主体与排版区做空间分区", "negative_en": ["3D glossy render", "photorealistic lens flare", "volumetric rays"]}
+  ],
+  "verified_sources": [
+    {"id": "EXT-LIGHT-CG-CINE", "name": "CG Cinematography (Chris Brejon)", "url": "https://chrisbrejon.com/cg-cinematography/introduction/", "tier": "T2", "checked": "2026-12-16"},
+    {"id": "EXT-LIGHT-BLENDER", "name": "Blender Manual — Light Objects", "url": "https://docs.blender.org/manual/en/latest/render/lights/light_object.html", "tier": "T1", "checked": "2026-12-16"},
+    {"id": "EXT-LIGHT-WIKI-REMBRANDT", "name": "Wikipedia — Rembrandt lighting", "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting", "tier": "T2", "checked": "2026-12-16"},
+    {"id": "EXT-LIGHT-WIKI-CHIAROSCURO", "name": "Wikipedia — Chiaroscuro", "url": "https://en.wikipedia.org/wiki/Chiaroscuro", "tier": "T2", "checked": "2026-12-16"},
+    {"id": "S22", "name": "Team Deakins", "url": "https://www.rogerdeakins.com/", "tier": "T2", "checked": "2026-12-13"},
+    {"id": "36", "name": "ShotDeck", "url": "https://shotdeck.com/", "tier": "T3", "checked": "2026-11-15"},
+    {"id": "41", "name": "StudioBinder", "url": "https://www.studiobinder.com/", "tier": "T2", "checked": "2026-11-15"}
+  ]
+}

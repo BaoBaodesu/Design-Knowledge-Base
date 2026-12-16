@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-13",
+  "description": "第一层参考画面反向拆解与审美迁移的机器可读 Schema（配套 15-reference-deconstruction-and-transfer.md）",
+  "dimensions": [
+    {
+      "id": "D1",
+      "key": "composition_and_eye_flow",
+      "name": "构图与视线路径",
+      "required_for": ["still", "clip"],
+      "fields": ["primary_focal_point", "secondary_focal_point", "eye_flow_path", "framing_foreground", "negative_space_ratio"],
+      "downstream_targets": ["camera_shift", "foreground_blocker", "focus_roi"]
+    },
+    {
+      "id": "D2",
+      "key": "space_camera_perspective",
+      "name": "空间、机位与透视",
+      "required_for": ["still", "clip"],
+      "fields": ["shot_scale", "camera_height", "focal_length_feel", "depth_layers_fg_mg_bg", "axis_and_screen_direction"],
+      "downstream_targets": ["focal_length_mm", "camera_elevation", "dof_fstop", "parallax_layers"]
+    },
+    {
+      "id": "D3",
+      "key": "value_blocking_and_lighting",
+      "name": "明度结构与布光",
+      "required_for": ["still", "clip"],
+      "fields": ["value_tiers_count", "dark_mid_light_ratio", "key_light_direction", "rim_or_separation_light", "face_shadow_design"],
+      "downstream_targets": ["cel_ramp_stops", "rim_light_angle", "face_normal_smoothing", "value_range_min"]
+    },
+    {
+      "id": "D4",
+      "key": "color_strategy_and_temperature",
+      "name": "色彩策略与冷暖关系",
+      "required_for": ["still", "clip"],
+      "fields": ["dominant_60", "secondary_30", "accent_10", "shadow_hue_shift", "subject_bg_saturation_delta"],
+      "downstream_targets": ["color_management_view", "shadow_tint", "air_haze_tint", "palette_lock"]
+    },
+    {
+      "id": "D5",
+      "key": "shape_line_and_material",
+      "name": "造型、线稿与材质简化",
+      "required_for": ["still", "clip"],
+      "fields": ["silhouette_readability", "big_medium_small_hierarchy", "line_strategy", "shading_model", "texture_simplification"],
+      "downstream_targets": ["line_art_settings", "line_color_tint", "npr_shader_type", "detail_suppression"]
+    },
+    {
+      "id": "D6",
+      "key": "motion_cadence_and_timing",
+      "name": "动态、节拍与时间控制",
+      "required_for": ["clip"],
+      "fields": ["character_cadence", "camera_cadence", "camera_motivation", "holds_and_ma", "smear_or_hitstop"],
+      "downstream_targets": ["stepped_fcurve_interval", "camera_curve_mode", "hold_duration_sec", "jitter_threshold"]
+    },
+    {
+      "id": "D7",
+      "key": "director_intent_and_narrative",
+      "name": "导演意图与叙事功能",
+      "required_for": ["still", "clip"],
+      "fields": ["core_emotion", "character_relation_or_state", "counterfactual_test"],
+      "downstream_targets": ["greybox_blocking_gate", "color_script_beat", "vlm_intent_check"]
+    }
+  ],
+  "transfer_matrix_fields": {
+    "keep_mechanism": "必须原样保留的底层视觉机制（焦段策略、明度占比、冷暖分工、景深层次、简化层级、分拍逻辑）",
+    "rewrite_form": "必须按新题材/角色/场景重新设计的具体载体（光源载体、遮挡物、色相映射、材质符号）",
+    "do_not_copy": "明确禁止照搬的表层元素（原图道具、硬搬HEX、原角色特征、无动机滤镜）"
+  },
+  "example_transfer": {
+    "reference_summary": "16:9 黄昏天台逆光二次元静帧：右侧 1/3 少女背对落日，左侧暗护栏框景，2 档赛璐珞面部暗部 + 暖橙轮廓光",
+    "target_brief": "雨夜地铁站孤独上班族，16:9 三渲二镜头",
+    "deconstruction": {
+      "D1": {"primary_focal_point": "右侧 1/3 人物头部与肩部轮廓", "framing_foreground": "左侧 22% 暗护栏剪影", "negative_space_ratio": 0.45},
+      "D2": {"shot_scale": "MS", "camera_height": "eye-level_slightly_low", "focal_length_feel": "75-85mm telephoto compression"},
+      "D3": {"value_tiers_count": 3, "dark_mid_light_ratio": "45:40:15", "rim_or_separation_light": "warm orange backlight rim"},
+      "D4": {"dominant_60": "cool twilight indigo", "secondary_30": "muted slate architecture", "accent_10": "warm amber rim", "shadow_hue_shift": "cool_violet_blue"},
+      "D5": {"line_strategy": "tinted deep purple-brown, tapered/vanishing on lit rim", "shading_model": "2-band cel on face, 3-band on fabric"},
+      "D6": {"character_cadence": "on-2s recommended for clip", "camera_cadence": "on-1s slow push", "holds_and_ma": "0.8s ending hold"},
+      "D7": {"core_emotion": "克制而带微光的孤独感", "counterfactual_test": "改广角均光会立刻丢失疏离与聚焦张力"}
+    },
+    "transfer": {
+      "keep_mechanism": ["右侧 1/3 落位 + 左侧 20% 暗前景框景", "85mm 长焦空间压缩", "45:40:15 三档明度", "冷环境 + 暖逆光剥离主体", "2 档面部赛璐珞阴影 + 受光消隐彩色线稿"],
+      "rewrite_form": ["护栏 → 站台立柱与雨帘玻璃", "晚霞逆光 → 进站列车暖黄车头灯 + 湿地反射", "黄昏冷蓝 → 站台冷青荧光与深蓝隧道暗雾"],
+      "do_not_copy": ["不照搬晚霞云层与紫粉天空", "不复制原角色校服与发饰", "不叠加无理由全屏白雾"]
+    },
+    "executable_params": {
+      "focal_length_mm": 85,
+      "value_blocking": "45/40/15",
+      "cel_bands_face": 2,
+      "line_tint": "deep_indigo",
+      "character_cadence": "on-2s",
+      "camera_cadence": "on-1s"
+    }
+  }
+}

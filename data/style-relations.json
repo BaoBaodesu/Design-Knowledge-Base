@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.2.0",
-  "updated": "2026-11-26",
+  "schema_version": "1.3.0",
+  "updated": "2026-12-13",
   "source_tiers": {
     "T1": "博物馆、档案馆、学术机构与艺术研究机构；用于历史、定义、作品 metadata 和藏品图像",
     "T2": "专业设计机构、设计出版物与一手设计规范；用于专业语境、制作方法和原始设计资料",
@@ -34,21 +34,71 @@
       "key": "constructivism",
       "name": "俄罗斯构成主义",
       "name_en": "Russian Constructivism",
-      "aliases": ["Constructivism", "构成主义"],
+      "aliases": [
+        "Constructivism",
+        "构成主义"
+      ],
       "style_type": "historical_movement",
-      "secondary_types": ["graphic_design_system"],
+      "secondary_types": [
+        "graphic_design_system"
+      ],
       "historical_period": "约 1915 年兴起于俄罗斯；1920 年代扩展至平面设计、摄影、出版与实用设计",
       "origin": "Tate 将其追溯至 Vladimir Tatlin 与 Alexander Rodchenko，强调工业材料、技术组织与社会用途。MoMA 的 Rodchenko 藏品资料说明其标准化抽象设计被应用于书籍、海报、纺织品和展览等实用对象。",
-      "visual_signature": ["diagonal", "radial", "red-black-cream", "monumental-type", "photomontage"],
-      "layout": ["单一主导对角线或放射轴线", "不对称构图与明确阅读方向", "文字、摄影和几何块面共同建立视觉动作"],
-      "geometry": ["斜线", "楔形", "圆环", "矩形模块", "强尺度对比"],
-      "palette": ["红、黑、米白为常见平面设计组合，但不是所有构成主义作品的必要条件", "限制强调色数量"],
-      "typography": ["粗重无衬线或构成化字母", "大字标题", "沿主要方向轴组织文字"],
-      "materials": ["纸张与油墨", "照片拼贴", "套色印刷", "工业材料的视觉隐喻"],
-      "image_treatment": ["摄影蒙太奇", "几何裁切", "平面化色块", "图像与字体一体化"],
-      "lighting": ["平面高反差为主；写实光照不是必要特征"],
-      "use_cases": ["poster", "campaign", "editorial", "character-battle-poster", "game-key-art"],
-      "avoid_or_risks": ["不要用多条竞争斜线破坏阅读方向", "不要把红黑配色当作唯一识别条件", "使用历史宣传符号时保留其政治与历史语境"],
+      "visual_signature": [
+        "diagonal",
+        "radial",
+        "red-black-cream",
+        "monumental-type",
+        "photomontage"
+      ],
+      "layout": [
+        "单一主导对角线或放射轴线",
+        "不对称构图与明确阅读方向",
+        "文字、摄影和几何块面共同建立视觉动作"
+      ],
+      "geometry": [
+        "斜线",
+        "楔形",
+        "圆环",
+        "矩形模块",
+        "强尺度对比"
+      ],
+      "palette": [
+        "红、黑、米白为常见平面设计组合，但不是所有构成主义作品的必要条件",
+        "限制强调色数量"
+      ],
+      "typography": [
+        "粗重无衬线或构成化字母",
+        "大字标题",
+        "沿主要方向轴组织文字"
+      ],
+      "materials": [
+        "纸张与油墨",
+        "照片拼贴",
+        "套色印刷",
+        "工业材料的视觉隐喻"
+      ],
+      "image_treatment": [
+        "摄影蒙太奇",
+        "几何裁切",
+        "平面化色块",
+        "图像与字体一体化"
+      ],
+      "lighting": [
+        "平面高反差为主；写实光照不是必要特征"
+      ],
+      "use_cases": [
+        "poster",
+        "campaign",
+        "editorial",
+        "character-battle-poster",
+        "game-key-art"
+      ],
+      "avoid_or_risks": [
+        "不要用多条竞争斜线破坏阅读方向",
+        "不要把红黑配色当作唯一识别条件",
+        "使用历史宣传符号时保留其政治与历史语境"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "历史、媒介与作品特征参考 Tate、MoMA 和芝加哥艺术博物馆资料；角色海报与游戏视觉为现代设计转译。",
       "references": [
@@ -57,7 +107,10 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/constructivism",
-          "supports": ["historical_period", "origin"],
+          "supports": [
+            "historical_period",
+            "origin"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -65,7 +118,11 @@
           "publisher": "The Museum of Modern Art",
           "tier": "T1",
           "url": "https://www.moma.org/collection/works/16455",
-          "supports": ["origin", "image_treatment", "materials"],
+          "supports": [
+            "origin",
+            "image_treatment",
+            "materials"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -73,7 +130,11 @@
           "publisher": "Art Institute of Chicago",
           "tier": "T1",
           "url": "https://www.artic.edu/artworks/199109/for-voice-dlia-golosa",
-          "supports": ["palette", "typography", "materials"],
+          "supports": [
+            "palette",
+            "typography",
+            "materials"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -100,30 +161,86 @@
         }
       ],
       "relations": [
-        {"type": "shares_visual_language_with", "target": "bauhaus", "note": "共享几何化与现代工业语境，但不据此推断单线历史因果"},
-        {"type": "often_combined_with", "target": "brutalist_graphic", "note": "以构成主义方向轴为主，野兽派平面负责字体和粗粝结构"},
-        {"type": "has_prompt_recipe", "target": "R04", "note": "Constructivism × Brutalist Graphic"}
+        {
+          "type": "shares_visual_language_with",
+          "target": "bauhaus",
+          "note": "共享几何化与现代工业语境，但不据此推断单线历史因果"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "brutalist_graphic",
+          "note": "以构成主义方向轴为主，野兽派平面负责字体和粗粝结构"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R04",
+          "note": "Constructivism × Brutalist Graphic"
+        }
       ]
     },
     {
       "key": "de_stijl",
       "name": "风格派",
       "name_en": "De Stijl",
-      "aliases": ["The Style", "Neoplasticism", "新造型主义"],
+      "aliases": [
+        "The Style",
+        "Neoplasticism",
+        "新造型主义"
+      ],
       "style_type": "historical_movement",
-      "secondary_types": ["composition_method"],
+      "secondary_types": [
+        "composition_method"
+      ],
       "historical_period": "1917 年由 Piet Mondrian 与 Theo van Doesburg 创办同名刊物并形成艺术圈；刊物持续至 1931 年",
       "origin": "风格派从荷兰抽象艺术圈与《De Stijl》刊物发展而来，以新造型主义和严格的水平、垂直几何关系为核心，并影响建筑与设计。",
-      "visual_signature": ["horizontal-vertical", "rectangular-modules", "primary-colors", "asymmetric-balance"],
-      "layout": ["水平线与垂直线建立正交结构", "矩形比例与非对称平衡", "以空白和边界关系形成节奏"],
-      "geometry": ["水平线", "垂直线", "矩形", "有限方向的模块组合"],
-      "palette": ["红、黄、蓝与黑、白、灰", "颜色用于区分平面与结构，而非装饰性渐变"],
-      "typography": ["几何化、块状或简洁无衬线作为当代转译", "标题与网格边线对齐"],
-      "materials": ["平面色块", "纸张、木材或工业板材", "不依赖拟物纹理"],
-      "image_treatment": ["将人物或物体抽象为矩形与线性结构", "减少自然主义细节"],
-      "lighting": ["平面化表现；避免用写实光影破坏几何关系"],
-      "use_cases": ["abstract-poster", "identity", "character-card", "modular-ui"],
-      "avoid_or_risks": ["不要把任意三原色网格都称为风格派", "Mondrian 的正交体系与 Van Doesburg 后期对角线实验应区分", "角色转译优先保留轮廓和关键身份特征"],
+      "visual_signature": [
+        "horizontal-vertical",
+        "rectangular-modules",
+        "primary-colors",
+        "asymmetric-balance"
+      ],
+      "layout": [
+        "水平线与垂直线建立正交结构",
+        "矩形比例与非对称平衡",
+        "以空白和边界关系形成节奏"
+      ],
+      "geometry": [
+        "水平线",
+        "垂直线",
+        "矩形",
+        "有限方向的模块组合"
+      ],
+      "palette": [
+        "红、黄、蓝与黑、白、灰",
+        "颜色用于区分平面与结构，而非装饰性渐变"
+      ],
+      "typography": [
+        "几何化、块状或简洁无衬线作为当代转译",
+        "标题与网格边线对齐"
+      ],
+      "materials": [
+        "平面色块",
+        "纸张、木材或工业板材",
+        "不依赖拟物纹理"
+      ],
+      "image_treatment": [
+        "将人物或物体抽象为矩形与线性结构",
+        "减少自然主义细节"
+      ],
+      "lighting": [
+        "平面化表现；避免用写实光影破坏几何关系"
+      ],
+      "use_cases": [
+        "abstract-poster",
+        "identity",
+        "character-card",
+        "modular-ui"
+      ],
+      "avoid_or_risks": [
+        "不要把任意三原色网格都称为风格派",
+        "Mondrian 的正交体系与 Van Doesburg 后期对角线实验应区分",
+        "角色转译优先保留轮廓和关键身份特征"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "历史、正交几何与藏品信息参考 Tate、芝加哥艺术博物馆和 V&A 资料；UI 与角色卡为现代设计转译。",
       "references": [
@@ -132,7 +249,11 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/de-stijl",
-          "supports": ["historical_period", "origin", "geometry"],
+          "supports": [
+            "historical_period",
+            "origin",
+            "geometry"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -140,7 +261,11 @@
           "publisher": "Art Institute of Chicago",
           "tier": "T1",
           "url": "https://www.artic.edu/artworks/109819/lozenge-composition-with-yellow-black-blue-red-and-gray",
-          "supports": ["layout", "geometry", "palette"],
+          "supports": [
+            "layout",
+            "geometry",
+            "palette"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -148,7 +273,11 @@
           "publisher": "Victoria and Albert Museum",
           "tier": "T1",
           "url": "https://collections.vam.ac.uk/item/O142927/",
-          "supports": ["geometry", "palette", "materials"],
+          "supports": [
+            "geometry",
+            "palette",
+            "materials"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -175,31 +304,93 @@
         }
       ],
       "relations": [
-        {"type": "shares_visual_language_with", "target": "bauhaus", "note": "共享几何抽象和现代设计语境"},
-        {"type": "contrasts_with", "target": "art_nouveau", "note": "正交几何与有机曲线形成对比，可按信息区与装饰区分区"},
-        {"type": "has_prompt_recipe", "target": "R09", "note": "De Stijl × Swiss Grid"},
-        {"type": "has_prompt_recipe", "target": "R01", "note": "可作为 Swiss Grid × Bauhaus Geometry 配方的几何参考，不替代原配方中的 Bauhaus"}
+        {
+          "type": "shares_visual_language_with",
+          "target": "bauhaus",
+          "note": "共享几何抽象和现代设计语境"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "art_nouveau",
+          "note": "正交几何与有机曲线形成对比，可按信息区与装饰区分区"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R09",
+          "note": "De Stijl × Swiss Grid"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R01",
+          "note": "可作为 Swiss Grid × Bauhaus Geometry 配方的几何参考，不替代原配方中的 Bauhaus"
+        }
       ]
     },
     {
       "key": "art_nouveau",
       "name": "新艺术运动",
       "name_en": "Art Nouveau",
-      "aliases": ["Modern Style", "新艺术"],
+      "aliases": [
+        "Modern Style",
+        "新艺术"
+      ],
       "style_type": "historical_movement",
-      "secondary_types": ["visual_art_style"],
+      "secondary_types": [
+        "visual_art_style"
+      ],
       "historical_period": "1890 年代发展，1900 年巴黎世界博览会扩大影响；第一次世界大战前达到高峰",
       "origin": "新艺术运动是建筑、设计与视觉艺术中的国际性风格，以植物形态、流动线条和整体化装饰为特征，并与象征主义并行发展。",
-      "visual_signature": ["organic-curves", "botanical-ornament", "integrated-frame", "sinuous-line"],
-      "layout": ["人物、文字与装饰边框形成整体", "有机曲线引导视线", "边框与主体相互嵌合而非简单外挂"],
-      "geometry": ["藤蔓与花卉曲线", "长弧线", "不对称轮廓", "局部对称的装饰框"],
-      "palette": ["柔和绿、古金、米色、棕、酒红", "以历史和印刷条件决定具体色板"],
-      "typography": ["定制装饰字母", "字形与边框和植物纹样一体化", "标题避免使用无关的现代默认字体"],
-      "materials": ["彩色石版印刷", "纸张", "金属、玻璃与珐琅作为跨媒介参考"],
-      "image_treatment": ["平面化人物轮廓", "自然形态图案化", "装饰与叙事融合"],
-      "lighting": ["柔和、平面化明暗", "避免与整体线条无关的强烈写实光效"],
-      "use_cases": ["fantasy-portrait", "character-illustration", "poster", "book-cover"],
-      "avoid_or_risks": ["不要只叠加通用藤蔓笔刷", "边框不得压迫人物面部与身份特征", "不要把新艺术运动与 Art Deco 的阶梯几何混为一谈"],
+      "visual_signature": [
+        "organic-curves",
+        "botanical-ornament",
+        "integrated-frame",
+        "sinuous-line"
+      ],
+      "layout": [
+        "人物、文字与装饰边框形成整体",
+        "有机曲线引导视线",
+        "边框与主体相互嵌合而非简单外挂"
+      ],
+      "geometry": [
+        "藤蔓与花卉曲线",
+        "长弧线",
+        "不对称轮廓",
+        "局部对称的装饰框"
+      ],
+      "palette": [
+        "柔和绿、古金、米色、棕、酒红",
+        "以历史和印刷条件决定具体色板"
+      ],
+      "typography": [
+        "定制装饰字母",
+        "字形与边框和植物纹样一体化",
+        "标题避免使用无关的现代默认字体"
+      ],
+      "materials": [
+        "彩色石版印刷",
+        "纸张",
+        "金属、玻璃与珐琅作为跨媒介参考"
+      ],
+      "image_treatment": [
+        "平面化人物轮廓",
+        "自然形态图案化",
+        "装饰与叙事融合"
+      ],
+      "lighting": [
+        "柔和、平面化明暗",
+        "避免与整体线条无关的强烈写实光效"
+      ],
+      "use_cases": [
+        "fantasy-portrait",
+        "character-illustration",
+        "poster",
+        "book-cover"
+      ],
+      "avoid_or_risks": [
+        "不要只叠加通用藤蔓笔刷",
+        "边框不得压迫人物面部与身份特征",
+        "不要把新艺术运动与 Art Deco 的阶梯几何混为一谈"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "历史、植物曲线与跨媒介特征参考 Tate 和芝加哥艺术博物馆资料；幻想角色为现代设计转译。",
       "references": [
@@ -208,7 +399,11 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/art-nouveau",
-          "supports": ["historical_period", "origin", "visual_signature"],
+          "supports": [
+            "historical_period",
+            "origin",
+            "visual_signature"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -216,7 +411,11 @@
           "publisher": "Art Institute of Chicago",
           "tier": "T1",
           "url": "https://www.artic.edu/artworks/111986/zodiaque-la-plume",
-          "supports": ["layout", "typography", "materials"],
+          "supports": [
+            "layout",
+            "typography",
+            "materials"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -224,7 +423,11 @@
           "publisher": "Art Institute of Chicago",
           "tier": "T1",
           "url": "https://www.artic.edu/artworks/97439/the-seasons",
-          "supports": ["palette", "geometry", "image_treatment"],
+          "supports": [
+            "palette",
+            "geometry",
+            "image_treatment"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -251,30 +454,91 @@
         }
       ],
       "relations": [
-        {"type": "often_combined_with", "target": "art_deco", "note": "有机边框与几何边界可分层组合"},
-        {"type": "contrasts_with", "target": "de_stijl", "note": "有机曲线与正交抽象具有不同结构逻辑"},
-        {"type": "has_prompt_recipe", "target": "R02", "note": "Art Nouveau × Art Deco × Fantasy Portrait"}
+        {
+          "type": "often_combined_with",
+          "target": "art_deco",
+          "note": "有机边框与几何边界可分层组合"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "de_stijl",
+          "note": "有机曲线与正交抽象具有不同结构逻辑"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R02",
+          "note": "Art Nouveau × Art Deco × Fantasy Portrait"
+        }
       ]
     },
     {
       "key": "art_deco",
       "name": "装饰艺术",
       "name_en": "Art Deco",
-      "aliases": ["Style Moderne", "装饰艺术运动"],
+      "aliases": [
+        "Style Moderne",
+        "装饰艺术运动"
+      ],
       "style_type": "historical_movement",
-      "secondary_types": ["graphic_design_system"],
+      "secondary_types": [
+        "graphic_design_system"
+      ],
       "historical_period": "名称来自 1925 年巴黎国际现代装饰与工业艺术博览会；主要发展于 1920–1930 年代",
       "origin": "Art Deco 涉及家具、陶瓷、纺织、珠宝、玻璃、建筑与平面设计。Tate 指出它既继承又反拨新艺术运动，并吸收立体主义、古代艺术和现代交通工具等多样影响。",
-      "visual_signature": ["stepped-geometry", "fan-motifs", "radial-symmetry", "ornamental-lines", "streamlined-form"],
-      "layout": ["对称或放射构图", "阶梯式边界", "中心主体与几何框架", "正面、纪念性与仪式感"],
-      "geometry": ["扇形", "阶梯纹", "折线与人字纹", "放射线", "流线型轮廓"],
-      "palette": ["黑、金、象牙白以及浓绿、酒红、钴蓝", "黑金只是常见商业配色之一"],
-      "typography": ["几何化大写字母", "高对比或装饰性字怀", "宽字距标题与对称排版"],
-      "materials": ["金属、漆器、玻璃、大理石、木饰面", "彩色平版印刷"],
-      "image_treatment": ["人物与物体流线型化", "几何简化", "正面或侧影式轮廓"],
-      "lighting": ["金属高光与戏剧性明暗可作为当代转译", "保持几何边缘清晰"],
-      "use_cases": ["luxury-poster", "cover", "editorial", "collector-character-card", "product-visual"],
-      "avoid_or_risks": ["不要把 Art Deco 缩减为黑金滤镜", "避免扇形、阶梯、放射线同时争夺主体", "角色海报中装饰框不能遮蔽脸部和服装标志"],
+      "visual_signature": [
+        "stepped-geometry",
+        "fan-motifs",
+        "radial-symmetry",
+        "ornamental-lines",
+        "streamlined-form"
+      ],
+      "layout": [
+        "对称或放射构图",
+        "阶梯式边界",
+        "中心主体与几何框架",
+        "正面、纪念性与仪式感"
+      ],
+      "geometry": [
+        "扇形",
+        "阶梯纹",
+        "折线与人字纹",
+        "放射线",
+        "流线型轮廓"
+      ],
+      "palette": [
+        "黑、金、象牙白以及浓绿、酒红、钴蓝",
+        "黑金只是常见商业配色之一"
+      ],
+      "typography": [
+        "几何化大写字母",
+        "高对比或装饰性字怀",
+        "宽字距标题与对称排版"
+      ],
+      "materials": [
+        "金属、漆器、玻璃、大理石、木饰面",
+        "彩色平版印刷"
+      ],
+      "image_treatment": [
+        "人物与物体流线型化",
+        "几何简化",
+        "正面或侧影式轮廓"
+      ],
+      "lighting": [
+        "金属高光与戏剧性明暗可作为当代转译",
+        "保持几何边缘清晰"
+      ],
+      "use_cases": [
+        "luxury-poster",
+        "cover",
+        "editorial",
+        "collector-character-card",
+        "product-visual"
+      ],
+      "avoid_or_risks": [
+        "不要把 Art Deco 缩减为黑金滤镜",
+        "避免扇形、阶梯、放射线同时争夺主体",
+        "角色海报中装饰框不能遮蔽脸部和服装标志"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "历史与跨媒介特征参考 Tate 和 V&A 资料；收藏级角色卡等应用为现代设计转译。",
       "references": [
@@ -283,7 +547,11 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/art-deco",
-          "supports": ["historical_period", "origin", "geometry"],
+          "supports": [
+            "historical_period",
+            "origin",
+            "geometry"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -291,7 +559,11 @@
           "publisher": "Victoria and Albert Museum",
           "tier": "T1",
           "url": "https://collections.vam.ac.uk/item/O1405126/",
-          "supports": ["layout", "image_treatment", "materials"],
+          "supports": [
+            "layout",
+            "image_treatment",
+            "materials"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -299,7 +571,11 @@
           "publisher": "Victoria and Albert Museum",
           "tier": "T1",
           "url": "https://collections.vam.ac.uk/item/O371995/",
-          "supports": ["geometry", "materials", "historical_period"],
+          "supports": [
+            "geometry",
+            "materials",
+            "historical_period"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -326,32 +602,103 @@
         }
       ],
       "relations": [
-        {"type": "influenced_by", "target": "art_nouveau", "note": "Tate 条目指出 Art Deco 既继承又反拨 Art Nouveau，同时吸收立体主义与现代工业影响"},
-        {"type": "often_combined_with", "target": "art_nouveau", "note": "Art Nouveau 负责有机边框，Art Deco 负责几何边界"},
-        {"type": "shares_visual_language_with", "target": "luxury", "note": "奢华黑金是 Art Deco 的商业视觉演绎之一，不是同义词"},
-        {"type": "has_prompt_recipe", "target": "R02", "note": "Art Nouveau × Art Deco × Fantasy Portrait"},
-        {"type": "has_prompt_recipe", "target": "R14", "note": "Art Deco × Cinematic Photorealism × Luxury"}
+        {
+          "type": "influenced_by",
+          "target": "art_nouveau",
+          "note": "Tate 条目指出 Art Deco 既继承又反拨 Art Nouveau，同时吸收立体主义与现代工业影响"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "art_nouveau",
+          "note": "Art Nouveau 负责有机边框，Art Deco 负责几何边界"
+        },
+        {
+          "type": "shares_visual_language_with",
+          "target": "luxury",
+          "note": "奢华黑金是 Art Deco 的商业视觉演绎之一，不是同义词"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R02",
+          "note": "Art Nouveau × Art Deco × Fantasy Portrait"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R14",
+          "note": "Art Deco × Cinematic Photorealism × Luxury"
+        }
       ]
     },
     {
       "key": "pop_art",
       "name": "波普艺术",
       "name_en": "Pop Art",
-      "aliases": ["Popular Art", "波普"],
+      "aliases": [
+        "Popular Art",
+        "波普"
+      ],
       "style_type": "historical_movement",
-      "secondary_types": ["visual_art_style"],
+      "secondary_types": [
+        "visual_art_style"
+      ],
       "historical_period": "1950 年代在英国与美国出现，1960 年代达到高峰",
       "origin": "波普艺术从电影、广告、包装、流行音乐和漫画等大众与商业文化中取材，以可复制、可识别和大众传播的图像挑战传统艺术题材。",
-      "visual_signature": ["halftone", "bold-outline", "repetition", "high-contrast-color", "mass-media-appropriation"],
-      "layout": ["漫画分格", "重复人物或商品图像", "主体与对话气泡分区", "广告式中心构图"],
-      "geometry": ["粗轮廓", "对话气泡", "规则重复模块", "平涂色块"],
-      "palette": ["高饱和红、黄、蓝", "荧光色与强对比组合", "有限专色可用于印刷转译"],
-      "typography": ["漫画与广告式标题", "粗体、拟声词和对话文字", "文字作为大众媒介图像的一部分"],
-      "materials": ["丝网印刷", "半色调网点", "油墨与纸张", "商业包装和媒介图像"],
-      "image_treatment": ["现成图像挪用", "重复", "网点化", "套色偏移与色彩替换"],
-      "lighting": ["平面高反差；保留商业印刷感而非写实立体光"],
-      "use_cases": ["character-poster", "comic", "merchandise", "social-campaign", "album-cover"],
-      "avoid_or_risks": ["不要只加网点而缺少大众媒介或消费文化参照", "使用名人、漫画和品牌图像时检查版权与肖像权", "网点不能损害眼睛和表情识别"],
+      "visual_signature": [
+        "halftone",
+        "bold-outline",
+        "repetition",
+        "high-contrast-color",
+        "mass-media-appropriation"
+      ],
+      "layout": [
+        "漫画分格",
+        "重复人物或商品图像",
+        "主体与对话气泡分区",
+        "广告式中心构图"
+      ],
+      "geometry": [
+        "粗轮廓",
+        "对话气泡",
+        "规则重复模块",
+        "平涂色块"
+      ],
+      "palette": [
+        "高饱和红、黄、蓝",
+        "荧光色与强对比组合",
+        "有限专色可用于印刷转译"
+      ],
+      "typography": [
+        "漫画与广告式标题",
+        "粗体、拟声词和对话文字",
+        "文字作为大众媒介图像的一部分"
+      ],
+      "materials": [
+        "丝网印刷",
+        "半色调网点",
+        "油墨与纸张",
+        "商业包装和媒介图像"
+      ],
+      "image_treatment": [
+        "现成图像挪用",
+        "重复",
+        "网点化",
+        "套色偏移与色彩替换"
+      ],
+      "lighting": [
+        "平面高反差；保留商业印刷感而非写实立体光"
+      ],
+      "use_cases": [
+        "character-poster",
+        "comic",
+        "merchandise",
+        "social-campaign",
+        "album-cover"
+      ],
+      "avoid_or_risks": [
+        "不要只加网点而缺少大众媒介或消费文化参照",
+        "使用名人、漫画和品牌图像时检查版权与肖像权",
+        "网点不能损害眼睛和表情识别"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "历史、商业文化来源、重复与丝网印刷特征参考 Tate 和芝加哥艺术博物馆资料；角色周边为现代设计转译。",
       "references": [
@@ -360,7 +707,11 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/pop-art",
-          "supports": ["historical_period", "origin", "visual_signature"],
+          "supports": [
+            "historical_period",
+            "origin",
+            "visual_signature"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -368,7 +719,11 @@
           "publisher": "Art Institute of Chicago",
           "tier": "T1",
           "url": "https://www.artic.edu/artworks/150044/marilyn-monroe-marilyn",
-          "supports": ["palette", "materials", "image_treatment"],
+          "supports": [
+            "palette",
+            "materials",
+            "image_treatment"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -376,7 +731,11 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/artworks/lichtenstein-whaam-t00897",
-          "supports": ["layout", "typography", "geometry"],
+          "supports": [
+            "layout",
+            "typography",
+            "geometry"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -403,30 +762,92 @@
         }
       ],
       "relations": [
-        {"type": "uses_technique", "target": "riso", "note": "有限专色与套印可用于当代印刷转译，但 Riso 不是波普艺术的起源媒介"},
-        {"type": "uses_technique", "target": "cutout_collage", "note": "漫画素材和大众图像可通过拼贴重组"},
-        {"type": "has_prompt_recipe", "target": "R03", "note": "Pop Art × Risograph × Comic Collage"}
+        {
+          "type": "uses_technique",
+          "target": "riso",
+          "note": "有限专色与套印可用于当代印刷转译，但 Riso 不是波普艺术的起源媒介"
+        },
+        {
+          "type": "uses_technique",
+          "target": "cutout_collage",
+          "note": "漫画素材和大众图像可通过拼贴重组"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R03",
+          "note": "Pop Art × Risograph × Comic Collage"
+        }
       ]
     },
     {
       "key": "frutiger_aero",
       "name": "Frutiger Aero",
       "name_en": "Frutiger Aero",
-      "aliases": ["Aero", "弗鲁提格航空美学"],
+      "aliases": [
+        "Aero",
+        "弗鲁提格航空美学"
+      ],
       "style_type": "visual_aesthetic",
-      "secondary_types": ["material_language"],
+      "secondary_types": [
+        "material_language"
+      ],
       "historical_period": "CARI 条目将主要关联期划分为 2000–2009；这是后来的回溯性数字美学分类，而不是当时统一的风格名称",
       "origin": "CARI 将名称解释为 Windows Vista 的 Aero 设计指南与 Adrian Frutiger 字体的组合，并以消费科技、界面和视觉传播案例建立专题档案。Microsoft 的一手设计文档用于核对 Aero 与 Windows Vista 的关系。",
-      "visual_signature": ["aqua-blue-green", "glass-bubbles", "water-droplets", "optimistic-tech", "nature-technology"],
-      "layout": ["开放背景与充足留白", "少量漂浮玻璃物体或面板", "主体、自然元素与科技界面分层"],
-      "geometry": ["圆润图标", "气泡与水滴", "流线型轮廓", "柔和圆角面板"],
-      "palette": ["天空蓝、青绿、白色、青色", "限制彩虹渐变面积"],
-      "typography": ["人文主义无衬线", "Segoe UI 与 Frutiger 类字形作为历史参照", "保持正文清晰和足够对比"],
-      "materials": ["透明玻璃", "水滴与液体", "半透明塑料", "柔和高光"],
-      "image_treatment": ["自然与科技并置", "清澈摄影或数字渲染", "轻量光晕与透明叠层"],
-      "lighting": ["明亮日光", "柔和镜面高光", "避免过曝导致文字与界面边界消失"],
-      "use_cases": ["ai-character", "technology-poster", "interface-concept", "digital-campaign"],
-      "avoid_or_risks": ["不要把任意蓝绿渐变都归类为 Frutiger Aero", "透明材质不能牺牲可读性", "与 Y2K 的铬金属、赛博时装和早期互联网拼贴区分", "术语史主要来自专题研究社区，暂不写成学术定论"],
+      "visual_signature": [
+        "aqua-blue-green",
+        "glass-bubbles",
+        "water-droplets",
+        "optimistic-tech",
+        "nature-technology"
+      ],
+      "layout": [
+        "开放背景与充足留白",
+        "少量漂浮玻璃物体或面板",
+        "主体、自然元素与科技界面分层"
+      ],
+      "geometry": [
+        "圆润图标",
+        "气泡与水滴",
+        "流线型轮廓",
+        "柔和圆角面板"
+      ],
+      "palette": [
+        "天空蓝、青绿、白色、青色",
+        "限制彩虹渐变面积"
+      ],
+      "typography": [
+        "人文主义无衬线",
+        "Segoe UI 与 Frutiger 类字形作为历史参照",
+        "保持正文清晰和足够对比"
+      ],
+      "materials": [
+        "透明玻璃",
+        "水滴与液体",
+        "半透明塑料",
+        "柔和高光"
+      ],
+      "image_treatment": [
+        "自然与科技并置",
+        "清澈摄影或数字渲染",
+        "轻量光晕与透明叠层"
+      ],
+      "lighting": [
+        "明亮日光",
+        "柔和镜面高光",
+        "避免过曝导致文字与界面边界消失"
+      ],
+      "use_cases": [
+        "ai-character",
+        "technology-poster",
+        "interface-concept",
+        "digital-campaign"
+      ],
+      "avoid_or_risks": [
+        "不要把任意蓝绿渐变都归类为 Frutiger Aero",
+        "透明材质不能牺牲可读性",
+        "与 Y2K 的铬金属、赛博时装和早期互联网拼贴区分",
+        "术语史主要来自专题研究社区，暂不写成学术定论"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "术语与案例参考 CARI 专题档案，Aero 一手背景参考 Microsoft 文档；视觉维度结合代表案例归纳。",
       "references": [
@@ -435,7 +856,12 @@
           "publisher": "Consumer Aesthetics Research Institute (CARI)",
           "tier": "T3",
           "url": "https://cari.institute/aesthetics/frutiger-aero",
-          "supports": ["historical_period", "origin", "visual_signature", "reference_images"],
+          "supports": [
+            "historical_period",
+            "origin",
+            "visual_signature",
+            "reference_images"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -443,7 +869,11 @@
           "publisher": "Microsoft Learn",
           "tier": "T2",
           "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/vis-icons",
-          "supports": ["origin", "typography", "materials"],
+          "supports": [
+            "origin",
+            "typography",
+            "materials"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -470,30 +900,93 @@
         }
       ],
       "relations": [
-        {"type": "shares_visual_language_with", "target": "y2k", "note": "有时代交集，但 Frutiger Aero 更强调蓝绿、水、玻璃与清澈科技"},
-        {"type": "has_material", "target": "glass", "note": "玻璃材质只作为局部层次，不替代整体数字美学"},
-        {"type": "has_prompt_recipe", "target": "R05", "note": "Frutiger Aero × Glassmorphism"}
+        {
+          "type": "shares_visual_language_with",
+          "target": "y2k",
+          "note": "有时代交集，但 Frutiger Aero 更强调蓝绿、水、玻璃与清澈科技"
+        },
+        {
+          "type": "has_material",
+          "target": "glass",
+          "note": "玻璃材质只作为局部层次，不替代整体数字美学"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R05",
+          "note": "Frutiger Aero × Glassmorphism"
+        }
       ]
     },
     {
       "key": "glitch_art",
       "name": "故障艺术",
       "name_en": "Glitch Art",
-      "aliases": ["Glitch", "故障美学"],
+      "aliases": [
+        "Glitch",
+        "故障美学"
+      ],
       "style_type": "visual_art_style",
-      "secondary_types": ["image_technique"],
+      "secondary_types": [
+        "image_technique"
+      ],
       "historical_period": "当代模拟与数字媒体艺术实践；本库不指定单一起源年份",
       "origin": "V2_ 对 Rosa Menkman 的研究介绍将故障、编码与反馈等噪声 artifact 视为理解媒介标准化和分辨率机制的途径。该条目关注错误、信号与文件格式如何转化为视觉语言，而不把故障艺术等同于赛博朋克装饰。",
-      "visual_signature": ["rgb-split", "scanlines", "pixel-shift", "data-corruption", "encoding-artifact"],
-      "layout": ["切片与错位", "连续性中断", "局部重复或反馈", "保留一个可识别主体作为错误对照"],
-      "geometry": ["像素块", "水平切片", "断裂网格", "偏移轮廓"],
-      "palette": ["来源图像色或电光蓝、洋红、荧光绿", "RGB 分离应服务通道错位而非全画面染色"],
-      "typography": ["局部破碎、位移或编码化文字", "关键信息保留未故障的清晰层"],
-      "materials": ["压缩与编码", "文件格式", "模拟信号与数字反馈", "像素和扫描线"],
-      "image_treatment": ["数据弯折", "编码错误", "通道分离", "信号反馈", "格式转换造成的 artifact"],
-      "lighting": ["不依赖统一写实光照；避免闪烁效果造成不适"],
-      "use_cases": ["digital-poster", "music-visual", "sci-fi", "media-art", "motion-identity"],
-      "avoid_or_risks": ["不要把随机噪点当作完整故障逻辑", "动态故障需控制闪烁频率", "角色任务保留脸部与身份锚点", "故障艺术不等同于 Cyberpunk 或 Vaporwave"],
+      "visual_signature": [
+        "rgb-split",
+        "scanlines",
+        "pixel-shift",
+        "data-corruption",
+        "encoding-artifact"
+      ],
+      "layout": [
+        "切片与错位",
+        "连续性中断",
+        "局部重复或反馈",
+        "保留一个可识别主体作为错误对照"
+      ],
+      "geometry": [
+        "像素块",
+        "水平切片",
+        "断裂网格",
+        "偏移轮廓"
+      ],
+      "palette": [
+        "来源图像色或电光蓝、洋红、荧光绿",
+        "RGB 分离应服务通道错位而非全画面染色"
+      ],
+      "typography": [
+        "局部破碎、位移或编码化文字",
+        "关键信息保留未故障的清晰层"
+      ],
+      "materials": [
+        "压缩与编码",
+        "文件格式",
+        "模拟信号与数字反馈",
+        "像素和扫描线"
+      ],
+      "image_treatment": [
+        "数据弯折",
+        "编码错误",
+        "通道分离",
+        "信号反馈",
+        "格式转换造成的 artifact"
+      ],
+      "lighting": [
+        "不依赖统一写实光照；避免闪烁效果造成不适"
+      ],
+      "use_cases": [
+        "digital-poster",
+        "music-visual",
+        "sci-fi",
+        "media-art",
+        "motion-identity"
+      ],
+      "avoid_or_risks": [
+        "不要把随机噪点当作完整故障逻辑",
+        "动态故障需控制闪烁频率",
+        "角色任务保留脸部与身份锚点",
+        "故障艺术不等同于 Cyberpunk 或 Vaporwave"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "媒介机制与艺术家研究参考 V2_ 和 Stedelijk 资料；视觉分类与角色海报应用结合当代设计实践整理。",
       "references": [
@@ -502,7 +995,11 @@
           "publisher": "V2_ Lab for the Unstable Media",
           "tier": "T1",
           "url": "https://v2.nl/blog/alex-adriaansens-residency-2021-rosa-menkman/",
-          "supports": ["origin", "materials", "image_treatment"],
+          "supports": [
+            "origin",
+            "materials",
+            "image_treatment"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -510,7 +1007,11 @@
           "publisher": "Stedelijk Museum Amsterdam",
           "tier": "T1",
           "url": "https://www.stedelijk.nl/en/collection/100175-rosa-menkman-a-vernacular-of-file-formats",
-          "supports": ["materials", "image_treatment", "reference_images"],
+          "supports": [
+            "materials",
+            "image_treatment",
+            "reference_images"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -518,7 +1019,12 @@
           "publisher": "Art Institute of Chicago",
           "tier": "T1",
           "url": "https://www.artic.edu/digital-publications/36/perspectives-on-instability/16/stability-isnt-everything-its-glitched-up-to-be-an-interview-with-jamie-fenton",
-          "supports": ["historical_period", "origin", "materials", "reference_images"],
+          "supports": [
+            "historical_period",
+            "origin",
+            "materials",
+            "reference_images"
+          ],
           "checked": "2026-11-25"
         }
       ],
@@ -545,32 +1051,97 @@
         }
       ],
       "relations": [
-        {"type": "shares_visual_language_with", "target": "cyber", "note": "可服务赛博朋克主题，但不共享全部叙事或文化语义"},
-        {"type": "often_combined_with", "target": "vapor", "note": "可共同使用早期数字媒介与信号错误，需区分怀旧目标"},
-        {"type": "uses_technique", "target": "cutout_collage", "note": "数字切片可借用拼贴的分层与遮挡逻辑"},
-        {"type": "has_prompt_recipe", "target": "R08", "note": "Glitch Art × Swiss Typography"},
-        {"type": "has_prompt_recipe", "target": "R11", "note": "Cyberpunk × Glitch Art × Kinetic Typography"}
+        {
+          "type": "shares_visual_language_with",
+          "target": "cyber",
+          "note": "可服务赛博朋克主题，但不共享全部叙事或文化语义"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "vapor",
+          "note": "可共同使用早期数字媒介与信号错误，需区分怀旧目标"
+        },
+        {
+          "type": "uses_technique",
+          "target": "cutout_collage",
+          "note": "数字切片可借用拼贴的分层与遮挡逻辑"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R08",
+          "note": "Glitch Art × Swiss Typography"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R11",
+          "note": "Cyberpunk × Glitch Art × Kinetic Typography"
+        }
       ]
     },
     {
       "key": "surrealist_collage",
       "name": "超现实主义拼贴",
       "name_en": "Surrealist Collage",
-      "aliases": ["Surrealist Photomontage", "超现实拼贴"],
+      "aliases": [
+        "Surrealist Photomontage",
+        "超现实拼贴"
+      ],
       "style_type": "visual_art_style",
-      "secondary_types": ["image_technique"],
+      "secondary_types": [
+        "image_technique"
+      ],
       "historical_period": "超现实主义在 1924 年宣言中得到定义；1930 年代的 V&A 藏品提供了拼贴与摄影蒙太奇实践案例",
       "origin": "超现实主义关注梦、无意识、意外与怪异经验。Tate 的摄影蒙太奇条目说明超现实主义者利用自由联想把差异极大的图像组合起来；V&A 的 Roland Penrose 与 John Banting 藏品提供作品级证据。",
-      "visual_signature": ["impossible-scale", "spatial-dislocation", "visual-metaphor", "unexpected-juxtaposition"],
-      "layout": ["现实碎片构成不可能整体", "人物、建筑和物品跨越空间组合", "一个核心视觉隐喻主导画面"],
-      "geometry": ["真实素材轮廓与不合逻辑空间", "尺度错置", "局部遮挡与嵌套"],
-      "palette": ["由主题与来源素材决定", "通过有限调色统一异质图像"],
-      "typography": ["文字不是必要特征", "编辑设计中以清晰网格承载标题，避免与主体争夺隐喻"],
-      "materials": ["明信片、地图、印刷纸张、照片、绘画", "可选配 decalcomania 等超现实主义技法"],
-      "image_treatment": ["摄影蒙太奇", "自由联想", "现成图像挪用", "尺度与空间错位"],
-      "lighting": ["统一光源和颗粒可帮助异质素材融合", "也可保留断裂以强调怪异感"],
-      "use_cases": ["concept-poster", "album-cover", "editorial", "worldbuilding-visual", "fantasy-character"],
-      "avoid_or_risks": ["不要随机堆砌素材而没有可解释概念", "使用历史照片与文化符号时核对原始语境", "素材版权和人物肖像权需单独检查"],
+      "visual_signature": [
+        "impossible-scale",
+        "spatial-dislocation",
+        "visual-metaphor",
+        "unexpected-juxtaposition"
+      ],
+      "layout": [
+        "现实碎片构成不可能整体",
+        "人物、建筑和物品跨越空间组合",
+        "一个核心视觉隐喻主导画面"
+      ],
+      "geometry": [
+        "真实素材轮廓与不合逻辑空间",
+        "尺度错置",
+        "局部遮挡与嵌套"
+      ],
+      "palette": [
+        "由主题与来源素材决定",
+        "通过有限调色统一异质图像"
+      ],
+      "typography": [
+        "文字不是必要特征",
+        "编辑设计中以清晰网格承载标题，避免与主体争夺隐喻"
+      ],
+      "materials": [
+        "明信片、地图、印刷纸张、照片、绘画",
+        "可选配 decalcomania 等超现实主义技法"
+      ],
+      "image_treatment": [
+        "摄影蒙太奇",
+        "自由联想",
+        "现成图像挪用",
+        "尺度与空间错位"
+      ],
+      "lighting": [
+        "统一光源和颗粒可帮助异质素材融合",
+        "也可保留断裂以强调怪异感"
+      ],
+      "use_cases": [
+        "concept-poster",
+        "album-cover",
+        "editorial",
+        "worldbuilding-visual",
+        "fantasy-character"
+      ],
+      "avoid_or_risks": [
+        "不要随机堆砌素材而没有可解释概念",
+        "使用历史照片与文化符号时核对原始语境",
+        "素材版权和人物肖像权需单独检查"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "超现实主义、摄影蒙太奇与作品技法参考 Tate 和 V&A 资料；当代海报应用为现代设计转译。",
       "references": [
@@ -579,7 +1150,10 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/surrealism",
-          "supports": ["historical_period", "origin"],
+          "supports": [
+            "historical_period",
+            "origin"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -587,7 +1161,10 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/photomontage",
-          "supports": ["origin", "image_treatment"],
+          "supports": [
+            "origin",
+            "image_treatment"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -595,7 +1172,11 @@
           "publisher": "Victoria and Albert Museum",
           "tier": "T1",
           "url": "https://collections.vam.ac.uk/item/O127197/",
-          "supports": ["layout", "materials", "visual_signature"],
+          "supports": [
+            "layout",
+            "materials",
+            "visual_signature"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -603,7 +1184,11 @@
           "publisher": "Victoria and Albert Museum",
           "tier": "T1",
           "url": "https://collections.vam.ac.uk/item/O1069051/",
-          "supports": ["materials", "image_treatment", "use_cases"],
+          "supports": [
+            "materials",
+            "image_treatment",
+            "use_cases"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -630,30 +1215,94 @@
         }
       ],
       "relations": [
-        {"type": "uses_technique", "target": "cutout_collage", "note": "剪切与叠层服务超现实概念，不决定概念本身"},
-        {"type": "often_combined_with", "target": "editorial", "note": "杂志网格承载信息，超现实主体负责核心隐喻"},
-        {"type": "has_prompt_recipe", "target": "R06", "note": "Surrealist Collage × Editorial Design"}
+        {
+          "type": "uses_technique",
+          "target": "cutout_collage",
+          "note": "剪切与叠层服务超现实概念，不决定概念本身"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "editorial",
+          "note": "杂志网格承载信息，超现实主体负责核心隐喻"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R06",
+          "note": "Surrealist Collage × Editorial Design"
+        }
       ]
     },
     {
       "key": "cutout_collage",
       "name": "剪纸拼贴",
       "name_en": "Cut-out Collage",
-      "aliases": ["Cut Paper Collage", "Papier découpé", "剪纸与剪贴"],
+      "aliases": [
+        "Cut Paper Collage",
+        "Papier découpé",
+        "剪纸与剪贴"
+      ],
       "style_type": "image_technique",
-      "secondary_types": ["composition_method"],
+      "secondary_types": [
+        "composition_method"
+      ],
       "historical_period": "拼贴作为艺术技法形成于 20 世纪早期；Matisse 的剪纸作品集中于 1936–1954 年，是其中一种历史实践",
       "origin": "Tate 将 collage 定义为纸张、照片、织物与其他材料在支撑面上的排列和粘贴。Cut-out Collage 强调剪切、撕纸、叠层与轮廓；它不等同于超现实主义拼贴，后者还要求特定的观念与图像逻辑。",
-      "visual_signature": ["cut-paper", "torn-edge", "layering", "silhouette", "painted-paper"],
-      "layout": ["剪切轮廓分层", "素材遮挡与穿插", "主体轮廓优先", "可与网格或自由版式结合"],
-      "geometry": ["纸张剪影", "撕裂或剪切边缘", "有机形与几何碎片", "前后层级"],
-      "palette": ["平涂或手绘色纸", "有限色板加单一强调色", "保留素材原色也可形成纪实感"],
-      "typography": ["标题可独立按网格对齐", "文字可剪贴但关键信息保持清晰", "避免所有文字都使用随机拼字效果"],
-      "materials": ["纸张、照片、织物、胶带、胶水", "gouache 彩绘纸与扫描纹理"],
-      "image_treatment": ["切割", "撕裂", "叠层", "遮挡", "扫描与套印偏移"],
-      "lighting": ["轻微接触阴影可强化纸层", "避免过度立体化导致材质变成厚板"],
-      "use_cases": ["character-poster", "zine", "editorial", "character-card", "independent-game-visual"],
-      "avoid_or_risks": ["剪切边缘不能破坏头发、手指和服装轮廓", "不要把所有边缘都做成相同撕纸效果", "超现实含义不是该技法的必要条件"],
+      "visual_signature": [
+        "cut-paper",
+        "torn-edge",
+        "layering",
+        "silhouette",
+        "painted-paper"
+      ],
+      "layout": [
+        "剪切轮廓分层",
+        "素材遮挡与穿插",
+        "主体轮廓优先",
+        "可与网格或自由版式结合"
+      ],
+      "geometry": [
+        "纸张剪影",
+        "撕裂或剪切边缘",
+        "有机形与几何碎片",
+        "前后层级"
+      ],
+      "palette": [
+        "平涂或手绘色纸",
+        "有限色板加单一强调色",
+        "保留素材原色也可形成纪实感"
+      ],
+      "typography": [
+        "标题可独立按网格对齐",
+        "文字可剪贴但关键信息保持清晰",
+        "避免所有文字都使用随机拼字效果"
+      ],
+      "materials": [
+        "纸张、照片、织物、胶带、胶水",
+        "gouache 彩绘纸与扫描纹理"
+      ],
+      "image_treatment": [
+        "切割",
+        "撕裂",
+        "叠层",
+        "遮挡",
+        "扫描与套印偏移"
+      ],
+      "lighting": [
+        "轻微接触阴影可强化纸层",
+        "避免过度立体化导致材质变成厚板"
+      ],
+      "use_cases": [
+        "character-poster",
+        "zine",
+        "editorial",
+        "character-card",
+        "independent-game-visual"
+      ],
+      "avoid_or_risks": [
+        "剪切边缘不能破坏头发、手指和服装轮廓",
+        "不要把所有边缘都做成相同撕纸效果",
+        "超现实含义不是该技法的必要条件"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "拼贴定义与 Matisse 剪纸实践参考 Tate 资料；角色卡、独立游戏等应用为现代设计转译。",
       "references": [
@@ -662,7 +1311,11 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/art-terms/collage",
-          "supports": ["historical_period", "origin", "materials"],
+          "supports": [
+            "historical_period",
+            "origin",
+            "materials"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -670,7 +1323,11 @@
           "publisher": "Tate Modern",
           "tier": "T1",
           "url": "https://www.tate.org.uk/whats-on/tate-modern/exhibition/henri-matisse-cut-outs",
-          "supports": ["historical_period", "materials", "image_treatment"],
+          "supports": [
+            "historical_period",
+            "materials",
+            "image_treatment"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -678,7 +1335,11 @@
           "publisher": "Tate",
           "tier": "T1",
           "url": "https://www.tate.org.uk/art/artworks/matisse-the-snail-t00540",
-          "supports": ["layout", "geometry", "palette"],
+          "supports": [
+            "layout",
+            "geometry",
+            "palette"
+          ],
           "checked": "2026-11-22"
         }
       ],
@@ -705,31 +1366,99 @@
         }
       ],
       "relations": [
-        {"type": "often_combined_with", "target": "swiss", "note": "瑞士网格负责信息，剪纸层负责主体"},
-        {"type": "often_combined_with", "target": "pop_art", "note": "用于漫画分格和大众图像重组"},
-        {"type": "has_prompt_recipe", "target": "R07", "note": "Cut-out Collage × Swiss Typography"},
-        {"type": "has_prompt_recipe", "target": "R03", "note": "Pop Art × Risograph × Comic Collage"}
+        {
+          "type": "often_combined_with",
+          "target": "swiss",
+          "note": "瑞士网格负责信息，剪纸层负责主体"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "pop_art",
+          "note": "用于漫画分格和大众图像重组"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R07",
+          "note": "Cut-out Collage × Swiss Typography"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R03",
+          "note": "Pop Art × Risograph × Comic Collage"
+        }
       ]
     },
     {
       "key": "brutalist_graphic",
       "name": "野兽派平面设计",
       "name_en": "Brutalist Graphic Design",
-      "aliases": ["Graphic Brutalism", "平面野兽派"],
+      "aliases": [
+        "Graphic Brutalism",
+        "平面野兽派"
+      ],
       "style_type": "graphic_design_system",
-      "secondary_types": ["visual_art_style"],
+      "secondary_types": [
+        "visual_art_style"
+      ],
       "historical_period": "当代平面设计中的回溯性标签；本库不指定统一起源年份",
       "origin": "该条目记录当代平面设计对原始字形、硬裁切、粗重结构与数字制作逻辑的强调。AIGA Eye on Design 对 Klim Type Foundry 的 Signifier 报道提供了将 Brutalist ethos、机器逻辑和字体史结合的专业案例；它不是网页野兽派或建筑野兽派的同义词。",
-      "visual_signature": ["raw-type", "hard-crop", "coarse-grid", "high-contrast", "visible-construction"],
-      "layout": ["粗重网格或直接信息区", "极端裁切与局部重叠", "明确主阅读方向", "保留制作结构的可见性"],
-      "geometry": ["矩形块面", "突然截断的边缘", "粗线与硬性分隔", "不追求精致修饰"],
-      "palette": ["黑、白、灰与有限强调色", "可使用纯 RGB 蓝或荧光色", "色彩服务结构而非制造霓虹氛围"],
-      "typography": ["大字标题与原始或不规则字形", "暴露数字构造和机器逻辑", "正文保持独立可读层级"],
-      "materials": ["纸张与油墨磨损", "数字向量与 Bézier 构造", "印刷颗粒和套色偏移"],
-      "image_treatment": ["硬裁切", "直接缩放", "低修饰拼贴", "图像与文字冲突需有明确层级"],
-      "lighting": ["平面高反差为主", "材质和光效应服从字体与结构"],
-      "use_cases": ["experimental-poster", "independent-editorial", "music-cover", "type-specimen", "cultural-campaign"],
-      "avoid_or_risks": ["不要把难以阅读或随意丑陋当作风格定义", "不要把建筑混凝土图像当作必要元素", "与 brutal 网页风格和 neobrutal UI 分开", "角色海报先保留身份，再做裁切"],
+      "visual_signature": [
+        "raw-type",
+        "hard-crop",
+        "coarse-grid",
+        "high-contrast",
+        "visible-construction"
+      ],
+      "layout": [
+        "粗重网格或直接信息区",
+        "极端裁切与局部重叠",
+        "明确主阅读方向",
+        "保留制作结构的可见性"
+      ],
+      "geometry": [
+        "矩形块面",
+        "突然截断的边缘",
+        "粗线与硬性分隔",
+        "不追求精致修饰"
+      ],
+      "palette": [
+        "黑、白、灰与有限强调色",
+        "可使用纯 RGB 蓝或荧光色",
+        "色彩服务结构而非制造霓虹氛围"
+      ],
+      "typography": [
+        "大字标题与原始或不规则字形",
+        "暴露数字构造和机器逻辑",
+        "正文保持独立可读层级"
+      ],
+      "materials": [
+        "纸张与油墨磨损",
+        "数字向量与 Bézier 构造",
+        "印刷颗粒和套色偏移"
+      ],
+      "image_treatment": [
+        "硬裁切",
+        "直接缩放",
+        "低修饰拼贴",
+        "图像与文字冲突需有明确层级"
+      ],
+      "lighting": [
+        "平面高反差为主",
+        "材质和光效应服从字体与结构"
+      ],
+      "use_cases": [
+        "experimental-poster",
+        "independent-editorial",
+        "music-cover",
+        "type-specimen",
+        "cultural-campaign"
+      ],
+      "avoid_or_risks": [
+        "不要把难以阅读或随意丑陋当作风格定义",
+        "不要把建筑混凝土图像当作必要元素",
+        "与 brutal 网页风格和 neobrutal UI 分开",
+        "角色海报先保留身份，再做裁切"
+      ],
       "evidence_level": "部分有据",
       "evidence_notes": "参考 AIGA Eye on Design 与 Klim Type Foundry 等专业案例，结合当代平面设计实践归纳视觉维度与应用场景。",
       "references": [
@@ -738,7 +1467,12 @@
           "publisher": "AIGA Eye on Design",
           "tier": "T2",
           "url": "https://eyeondesign.aiga.org/a-typographic-cocktail-of-brutalism-and-early-computer-graphics-plus-a-dash-of-yves-klein/",
-          "supports": ["origin", "typography", "materials", "palette"],
+          "supports": [
+            "origin",
+            "typography",
+            "materials",
+            "palette"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -746,7 +1480,11 @@
           "publisher": "Klim Type Foundry",
           "tier": "T3",
           "url": "https://klim.co.nz/retail-fonts/signifier/",
-          "supports": ["origin", "typography", "reference_images"],
+          "supports": [
+            "origin",
+            "typography",
+            "reference_images"
+          ],
           "checked": "2026-11-22"
         },
         {
@@ -754,7 +1492,12 @@
           "publisher": "Fonts In Use",
           "tier": "T3",
           "url": "https://fontsinuse.com/uses/33869/wohnfuehl-immobilien-architects-wanted-poster",
-          "supports": ["layout", "typography", "use_cases", "reference_images"],
+          "supports": [
+            "layout",
+            "typography",
+            "use_cases",
+            "reference_images"
+          ],
           "checked": "2026-11-25"
         }
       ],
@@ -791,43 +1534,825 @@
         }
       ],
       "relations": [
-        {"type": "often_combined_with", "target": "constructivism", "note": "构成主义负责方向轴，野兽派平面负责字体与粗粝结构"},
-        {"type": "contrasts_with", "target": "swiss", "note": "两者可共享网格，但野兽派平面允许更激进的裁切与字形处理"},
-        {"type": "shares_visual_language_with", "target": "brutal", "note": "仅表示视觉相似；网页野兽派是不同条目"},
-        {"type": "has_prompt_recipe", "target": "R04", "note": "Constructivism × Brutalist Graphic"}
+        {
+          "type": "often_combined_with",
+          "target": "constructivism",
+          "note": "构成主义负责方向轴，野兽派平面负责字体与粗粝结构"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "swiss",
+          "note": "两者可共享网格，但野兽派平面允许更激进的裁切与字形处理"
+        },
+        {
+          "type": "shares_visual_language_with",
+          "target": "brutal",
+          "note": "仅表示视觉相似；网页野兽派是不同条目"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R04",
+          "note": "Constructivism × Brutalist Graphic"
+        }
+      ]
+    },
+    {
+      "key": "anime_cel_film",
+      "name": "日系赛璐珞剧场版动画",
+      "name_en": "Japanese Cel Anime Film",
+      "aliases": [
+        "剧场版动画",
+        "赛璐珞电影感",
+        "Anime Theatrical Cel",
+        "日式动画摄影"
+      ],
+      "style_type": "visual_art_style",
+      "secondary_types": [
+        "image_technique",
+        "visual_aesthetic"
+      ],
+      "historical_period": "1980 年代剧场版手绘赛璐珞成熟期延续至当代数字上色与动画撮影（Compositing）体系",
+      "origin": "源于日本剧场版动画的分层制作体系：清透 2–3 档赛璐珞明暗（角色层）叠加高精度手绘美术背景（BG 层），最后通过动画撮影（Light Wrap、空气雾、T-Para 局部渐变与克制辉光）完成人物与空间的融合。",
+      "visual_signature": [
+        "2-3-band-cel-shading",
+        "tinted-line-art",
+        "painted-bg-contrast",
+        "anime-satsuei-light-wrap",
+        "ma-negative-space"
+      ],
+      "layout": [
+        "大面积天空或环境留白（間）托举清晰人物剪影",
+        "前/中/后三层明度分离与前景框景",
+        "以视线与透视线锁定情绪焦点"
+      ],
+      "geometry": [
+        "大中小形（Big-Medium-Small）简洁轮廓",
+        "受控折线衣褶与利落发束分组",
+        "平面化 2D 阴影形状优先于写实碎影"
+      ],
+      "palette": [
+        "60% 环境基调色 + 30% 中性建筑/道具色 + 10% 高饱和情绪逆光",
+        "暗部做冷/暖色相偏移而非简单叠加纯黑",
+        "角色纯度略高于背景以稳定读图"
+      ],
+      "typography": [
+        "克制竖排或细无衬线/明朝体剧场标题，留足背景呼吸空间"
+      ],
+      "materials": [
+        "哑光赛璐珞平涂色块",
+        "手绘水彩/厚涂美术背景质感",
+        "受控边缘光与局部镜头辉光（撮影）"
+      ],
+      "image_treatment": [
+        "彩色线稿（色トレス）且受光边消隐",
+        "Light Wrap 边缘溢光融合角色与背景",
+        "空气透视（Z 深度退远降对比）",
+        "关键情绪停顿与 on-2s/on-3s 节奏"
+      ],
+      "lighting": [
+        "明确单主光 + 强逆光边缘轮廓光（Rim Light）",
+        "面部仅保留 1–2 档干净阴影，严禁写实脏灰鼻影"
+      ],
+      "use_cases": [
+        "anime-shot",
+        "character-poster",
+        "game-key-art",
+        "editorial-cover"
+      ],
+      "avoid_or_risks": [
+        "禁止用默认 3D PBR 高光或无节制全屏泛白 Bloom 冒充剧场感",
+        "禁止全黑粗死线破坏逆光通透度",
+        "禁止背景高频细节盖过角色面部焦点"
+      ],
+      "evidence_level": "部分有据",
+      "evidence_notes": "动画演出、作画与撮影流程参考 Sakuga Blog、CGWORLD.jp、ufotable 官方与 Marcos Mateu-Mestre《Framed Ink》构图原则。",
+      "references": [
+        {
+          "title": "Sakuga Blog",
+          "publisher": "Sakugabooru",
+          "tier": "T2",
+          "url": "https://blog.sakugabooru.com/",
+          "supports": [
+            "origin",
+            "image_treatment",
+            "lighting"
+          ],
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "ufotable Official",
+          "publisher": "ufotable",
+          "tier": "T2",
+          "url": "https://www.ufotable.com/",
+          "supports": [
+            "origin",
+            "image_treatment"
+          ],
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Framed Ink",
+          "publisher": "Design Studio Press",
+          "tier": "T2",
+          "url": "https://designstudiopress.com/products/framed-ink",
+          "supports": [
+            "layout",
+            "lighting"
+          ],
+          "checked": "2026-12-13"
+        }
+      ],
+      "reference_images": [
+        {
+          "title": "Sakuga Blog 动画演出与摄影解析归档",
+          "creator": "Sakuga Blog 编辑部",
+          "date": "持续更新",
+          "institution": "Sakuga Blog",
+          "page_url": "https://blog.sakugabooru.com/",
+          "image_url": null,
+          "rights": "作品剧照版权归各动画制作委员会，仅作研究引用",
+          "checked": "2026-12-13"
+        }
+      ],
+      "relations": [
+        {
+          "type": "shares_visual_language_with",
+          "target": "japanese",
+          "note": "共享“間”留白节奏与克制明度美学"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "cinematic",
+          "note": "cinematic 负责焦段、场面调度与光线动机，anime_cel_film 负责赛璐珞简化与撮影融合"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R17",
+          "note": "Japanese Cel Anime Film × Cinematic Staging"
+        }
+      ]
+    },
+    {
+      "key": "nextgen_anime_3d2d",
+      "name": "次时代三渲二（NPR 3D-to-2D）",
+      "name_en": "Next-Gen Cel 3D-to-2D (NPR)",
+      "aliases": [
+        "三渲二",
+        "次时代二次元",
+        "Guilty Gear NPR",
+        "Stylized Anime 3D"
+      ],
+      "style_type": "image_technique",
+      "secondary_types": [
+        "visual_art_style",
+        "material_language"
+      ],
+      "historical_period": "2014 年《Guilty Gear Xrd》确立人工法线/反物理阴影标杆，经 Studio Orange、Blender Studio 等拓展至剧集与实时渲染管线",
+      "origin": "Arc System Works 在 GDC 演讲中系统阐述了“让 3D 主动欺骗物理以逼近 2D 原画”的核心方法：自定义/平滑面部法线、逐部位 1D 阶梯着色（Shadow Ramp）、基于相机距离的可控描边、内线贴图以及角色 on-2s/on-3s 与相机 on-1s 分拍。",
+      "visual_signature": [
+        "edited-face-normals",
+        "1d-cel-shadow-ramp",
+        "camera-stable-line-art",
+        "split-cadence-2s-vs-1s",
+        "anti-plastic-specular"
+      ],
+      "layout": [
+        "3D 纵深机位结合 2D 平面图形剪影优先构图",
+        "必要时启用面向相机的局部强制透视"
+      ],
+      "geometry": [
+        "专门为轮廓剪影和内线服务的拓扑布线",
+        "面部法线球面化/平滑化以消除写实阴影割裂",
+        "硬边块面化高光形状（如天使环发丝高光）"
+      ],
+      "palette": [
+        "Standard 或受控 View Transform 防止高饱和二次元色偏灰",
+        "阴影采用色相偏移 Ramp（非乘法变黑）",
+        "受光面明快通透、暗部干净统一"
+      ],
+      "typography": [
+        "配合游戏 UI 或动画片头采用干净无衬线/锐利几何字体"
+      ],
+      "materials": [
+        "1D 阶梯 Toon/Cel 着色器",
+        "关闭写实细碎法线贴图与塑料感各向同性高光",
+        "按区域手控阴影阈值（SDF / 顶点色遮罩）"
+      ],
+      "image_treatment": [
+        "Grease Pencil Line Art / 反转法线描边且按距与受光调线宽",
+        "彩色线稿（色トレス）降低轮廓生硬感",
+        "严格控制帧间线条稳定性防闪烁（Anti-Flicker）",
+        "角色抽帧 on-2s + 相机顺滑 on-1s"
+      ],
+      "lighting": [
+        "逐角色或逐镜头定向补光与边缘轮廓光",
+        "优先保证剪影与表情可读性而非物理全局光照正确"
+      ],
+      "use_cases": [
+        "3d-to-2d-sequence",
+        "anime-shot",
+        "game-key-art",
+        "character-poster"
+      ],
+      "avoid_or_risks": [
+        "严禁默认 Principled BSDF 塑料球感直接套边缘滤镜冒充三渲二",
+        "严禁面部不做法线/SDF 修正导致鼻下/颧骨黑斑",
+        "严禁帧间线稿跳闪（A-B-A flicker）与机械等速线性运动"
+      ],
+      "evidence_level": "有据",
+      "evidence_notes": "直接依据 GDC Vault《Guilty Gear Xrd》一手演讲、Blender Studio《Wing It!》开源短片与 CGWORLD.jp / Studio Orange 制作实录。",
+      "references": [
+        {
+          "title": "GuiltyGearXrd's Art Style: The X Factor Between 2D and 3D",
+          "publisher": "GDC Vault / Arc System Works",
+          "tier": "T2",
+          "url": "https://www.gdcvault.com/play/1022031/GuiltyGearXrd-s-Art-Style-The",
+          "supports": [
+            "origin",
+            "geometry",
+            "materials",
+            "image_treatment"
+          ],
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Wing It! Open Movie Project",
+          "publisher": "Blender Studio",
+          "tier": "T2",
+          "url": "https://studio.blender.org/projects/wing-it/",
+          "supports": [
+            "origin",
+            "image_treatment",
+            "materials"
+          ],
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Studio Orange / CGWORLD.jp",
+          "publisher": "Orange / CGWORLD",
+          "tier": "T2",
+          "url": "https://www.orange-cg.com/",
+          "supports": [
+            "origin",
+            "image_treatment"
+          ],
+          "checked": "2026-12-13"
+        }
+      ],
+      "reference_images": [
+        {
+          "title": "Blender Studio《Wing It!》开源 NPR 项目页",
+          "creator": "Blender Studio",
+          "date": "2023",
+          "institution": "Blender Studio",
+          "page_url": "https://studio.blender.org/projects/wing-it/",
+          "image_url": null,
+          "rights": "CC-BY 4.0（详见 Blender Studio 项目页）",
+          "checked": "2026-12-13"
+        }
+      ],
+      "relations": [
+        {
+          "type": "shares_visual_language_with",
+          "target": "anime_cel_film",
+          "note": "以 3D 管线复现 2D 赛璐珞剧场版的明暗、彩色线与节奏美感"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "cinematic",
+          "note": "3D 空间机位、焦段与场面调度由 cinematic 接管，表面与描边由 nextgen_anime_3d2d 接管"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R18",
+          "note": "Next-Gen Cel 3D-to-2D × Cinematic Camera Staging"
+        }
+      ]
+    },
+    {
+      "key": "painterly_3d_arcane",
+      "name": "绘本笔触 3D 混合（Arcane 风格）",
+      "name_en": "Painterly 3D Hybrid (Arcane-inspired)",
+      "aliases": [
+        "双城之战风",
+        "厚涂三渲二",
+        "Painterly 3D",
+        "3D 骨架手绘贴图"
+      ],
+      "style_type": "visual_art_style",
+      "secondary_types": [
+        "image_technique",
+        "material_language"
+      ],
+      "historical_period": "2020 年代以 Fortiche Production《Arcane》等为代表成熟的 3D 骨架 + 2D 手绘笔触贴图与戏剧布光体系",
+      "origin": "保留 3D 电影级相机调度、精准体积透视与人物微表情，同时将几乎所有表面纹理、面部转折阴影与特效烟雾替换为有笔触方向感的手绘 2D 贴图与油画/水粉质感，避免纯赛璐珞平涂也避免写实照片皮肤。",
+      "visual_signature": [
+        "hand-painted-brushstroke-textures",
+        "sculpted-facial-planes",
+        "theatrical-chiaroscuro",
+        "2d-fx-over-3d",
+        "no-uniform-black-outline"
+      ],
+      "layout": [
+        "强电影感纵深构图与建筑框架压迫",
+        "高反差明暗舞台化调度"
+      ],
+      "geometry": [
+        "棱角分明的雕塑感面部体块与颧骨/鼻梁转折",
+        "大中小形对比鲜明的机械/建筑道具"
+      ],
+      "palette": [
+        "戏剧性互补冷暖对撞（如深靛/冷青配琥珀/锈橙/洋红点缀）",
+        "暗部含丰富手绘色温变化而非死黑"
+      ],
+      "typography": [
+        "粗粝手工衬线或蒸汽/工业金属字标"
+      ],
+      "materials": [
+        "手绘厚涂油画/水粉笔触贴图（显式可见刷痕方向）",
+        "低反光哑光皮肤叠加局部手绘高光笔触",
+        "金属/布料保留笔触磨痕而非程序化噪声"
+      ],
+      "image_treatment": [
+        "无统一粗黑外轮廓，依靠明暗块面与局部手绘折线塑造结构",
+        "2D 手绘烟雾/火花/光效合成进 3D 景深",
+        "克制电影颗粒与景深散景"
+      ],
+      "lighting": [
+        "强戏剧化舞台布光（Chiaroscuro）、体积光束与明确主/逆光冷暖分离"
+      ],
+      "use_cases": [
+        "anime-shot",
+        "3d-to-2d-sequence",
+        "game-key-art",
+        "character-poster"
+      ],
+      "avoid_or_risks": [
+        "禁止用廉价油画滤镜整屏涂抹导致面部五官糊掉",
+        "禁止叠加生硬均一黑描边破坏绘本厚涂质感",
+        "笔触尺度须与镜头景别匹配，近景面部笔触应细腻可控"
+      ],
+      "evidence_level": "部分有据",
+      "evidence_notes": "参考 Fortiche Production 官网案例与 Character Design References 动画电影设定/色彩脚本归档。",
+      "references": [
+        {
+          "title": "Fortiche Production Official",
+          "publisher": "Fortiche Production",
+          "tier": "T2",
+          "url": "https://forticheprod.com/",
+          "supports": [
+            "origin",
+            "visual_signature",
+            "materials",
+            "lighting"
+          ],
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Character Design References",
+          "publisher": "Character Design References",
+          "tier": "T3",
+          "url": "https://characterdesignreferences.com/",
+          "supports": [
+            "geometry",
+            "palette"
+          ],
+          "checked": "2026-12-13"
+        }
+      ],
+      "reference_images": [
+        {
+          "title": "Fortiche Production 官方作品集",
+          "creator": "Fortiche Production",
+          "date": "持续更新",
+          "institution": "Fortiche Production",
+          "page_url": "https://forticheprod.com/",
+          "image_url": null,
+          "rights": "版权归 Fortiche Production 及相关出品方，仅作研究参考",
+          "checked": "2026-12-13"
+        }
+      ],
+      "relations": [
+        {
+          "type": "often_combined_with",
+          "target": "cinematic",
+          "note": "高度依赖电影级焦段、景深与戏剧化明暗调度"
+        },
+        {
+          "type": "shares_visual_language_with",
+          "target": "handdrawn",
+          "note": "共享可见手工笔触与绘本材质温度"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R19",
+          "note": "Painterly 3D Hybrid × Theatrical Chiaroscuro"
+        }
+      ]
+    },
+    {
+      "key": "comic_pop_3d2d",
+      "name": "美漫/波普印刷感三渲二（Spider-Verse 风格）",
+      "name_en": "Graphic Comic Pop 3D-to-2D (Spider-Verse-inspired)",
+      "aliases": [
+        "蜘蛛宇宙风",
+        "漫画网点三渲二",
+        "Halftone 3D NPR",
+        "潮酷美漫三渲二"
+      ],
+      "style_type": "image_technique",
+      "secondary_types": [
+        "visual_art_style",
+        "material_language"
+      ],
+      "historical_period": "2018 年《Spider-Man: Into the Spider-Verse》确立的“动态漫画印刷语法 + 差异化帧率”次世代风格化 3D 体系",
+      "origin": "Sony Pictures Imageworks（见 fxguide 深度解析）将美漫胶印半色调网点、暗部排线（Hatching）、CMYK 景深色差替代传统高斯模糊、画面内拟声词与角色差异化抽帧（如新手 on-2s / 老手 on-1s）整合进 3D 渲染管线。",
+      "visual_signature": [
+        "halftone-light-dots",
+        "hatching-shadow-lines",
+        "chromatic-offset-dof",
+        "expressive-ink-lines",
+        "character-differentiated-cadence"
+      ],
+      "layout": [
+        "大胆非对称对角线动势、斜切漫画分格或破框构图"
+      ],
+      "geometry": [
+        "夸张透视压缩与动态剪影、锋利几何折面与手绘感不规则描边"
+      ],
+      "palette": [
+        "高对比度印刷专色感（靛蓝、霓虹品红、电光黄、纯黑油墨暗块）",
+        "明确保留 1–2 个主导情绪色，不让全屏花哨失控"
+      ],
+      "typography": [
+        "漫画拟声词、街头涂鸦或高冲击粗体标题（建议后期精准排版）"
+      ],
+      "materials": [
+        "亮部 Ben-Day 半色调网点（Halftone）",
+        "暗部手工钢笔排线（Cross-hatching）",
+        "印刷纸纹与局部油墨叠印错位"
+      ],
+      "image_treatment": [
+        "用轻微 CMYK 印刷错位替代部分景深模糊",
+        "去传统动态模糊，改用拖影（Smear）/残影/速度线表现高速动作",
+        "角色与场景按叙事采用 on-2s/on-1s 差异化帧率"
+      ],
+      "lighting": [
+        "高反差平面色块光影 + 强色彩轮廓光，亮暗交界线清晰利落"
+      ],
+      "use_cases": [
+        "3d-to-2d-sequence",
+        "anime-shot",
+        "character-poster",
+        "game-key-art"
+      ],
+      "avoid_or_risks": [
+        "严禁让半色调网点与色差糊住人物眼睛与核心表情",
+        "严禁同时开启重度物理动态模糊与漫画残影造成画面浑浊",
+        "印刷错位偏移量须克制，避免引发视觉疲劳"
+      ],
+      "evidence_level": "有据",
+      "evidence_notes": "核心技法直接依据 fxguide 对 Sony Pictures Imageworks《Spider-Verse》的一手技术解析，并与 Pop Art / Risograph 印刷语言区分层级。",
+      "references": [
+        {
+          "title": "Why Spider-Verse Has the Most Inventive Visuals You'll See This Year",
+          "publisher": "fxguide",
+          "tier": "T2",
+          "url": "https://www.fxguide.com/fxfeatured/why-spider-verse-has-the-most-inventive-visuals-youll-see-this-year/",
+          "supports": [
+            "origin",
+            "materials",
+            "image_treatment",
+            "visual_signature"
+          ],
+          "checked": "2026-12-13"
+        }
+      ],
+      "reference_images": [
+        {
+          "title": "fxguide《Spider-Verse》视觉技术拆解专题",
+          "creator": "Mike Seymour / fxguide",
+          "date": "2018",
+          "institution": "fxguide",
+          "page_url": "https://www.fxguide.com/fxfeatured/why-spider-verse-has-the-most-inventive-visuals-youll-see-this-year/",
+          "image_url": null,
+          "rights": "剧照版权归 Sony Pictures Animation，仅作技术研究引用",
+          "checked": "2026-12-13"
+        }
+      ],
+      "relations": [
+        {
+          "type": "shares_visual_language_with",
+          "target": "pop_art",
+          "note": "共享半色调网点与粗黑漫画轮廓语言，但 comic_pop_3d2d 面向 3D 动态镜头与景深错位"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "riso",
+          "note": "riso 提供专色叠印与纸纹质感，comic_pop_3d2d 负责 3D 动势与网点/排线着色"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R20",
+          "note": "Graphic Comic Pop 3D-to-2D × Constructivist Diagonal"
+        }
+      ]
+    },
+    {
+      "key": "expressive_flat_sakuga",
+      "name": "平面表现派作画（Web系/无影平面动画）",
+      "name_en": "Expressive Flat Sakuga (Shadowless / Graphic Anime)",
+      "aliases": [
+        "无影作画",
+        "Web系作画",
+        "扁平表现派动画",
+        "Graphic Anime"
+      ],
+      "style_type": "visual_art_style",
+      "secondary_types": [
+        "image_technique",
+        "composition_method"
+      ],
+      "historical_period": "2000 年代末至今日本当代数字原画（Web系作画）与高表现力 MV/动画电影分支",
+      "origin": "参考 Sakuga Blog 对当代数字作画演进的梳理：刻意省去或极大简化传统立体阴影，以极简平涂大色块、极具弹性与夸张形变的轮廓线条、冲击帧（Impact Frames）和大胆色彩反转把全部表现力集中在造型、动势与时间节奏上。",
+      "visual_signature": [
+        "minimal-or-no-shading",
+        "elastic-expressive-line",
+        "bold-color-blocks",
+        "impact-frames",
+        "graphic-shape-design"
+      ],
+      "layout": [
+        "极强几何块面构成、大面积纯色背景或瞬间反白/反黑留白"
+      ],
+      "geometry": [
+        "大胆夸张的比例形变与动态拉伸（Squash & Stretch）",
+        "纯靠剪影与负空间交待动作方向"
+      ],
+      "palette": [
+        "高度克制的 3–4 色平面色块，关键帧可瞬间反色（黑白/高饱和闪帧）制造冲击"
+      ],
+      "typography": [
+        "大字动态排版或手写笔刷冲击字，与画面图形一体化"
+      ],
+      "materials": [
+        "纯平哑光色块、利落数字笔刷线或粗铅笔质感线条，无写实光影材质"
+      ],
+      "image_treatment": [
+        "无影或 1 档极简平面影",
+        "高速动作采用夸张拖影（Smear）与 1–2 帧黑白冲击帧（Impact Frame）",
+        "严控动作间隔（Spacing）与节奏缓急（Timing）"
+      ],
+      "lighting": [
+        "完全服从平面图形反差而非物理光源；必要时仅用单色块象征高光或暗区"
+      ],
+      "use_cases": [
+        "anime-shot",
+        "character-poster",
+        "album-cover"
+      ],
+      "avoid_or_risks": [
+        "没有扎实造型剪影与节奏间距时，省去阴影只会显得简陋未完成",
+        "严禁混入写实 3D 光照或厚重渐变破坏平面锐利感",
+        "冲击帧闪屏须控制频率避免光敏不适"
+      ],
+      "evidence_level": "部分有据",
+      "evidence_notes": "作画脉络参考 Sakuga Blog 与 Sakugabooru 归档案例，设计规则归纳自当代高表现力动画与 MV 实践。",
+      "references": [
+        {
+          "title": "Sakuga Blog",
+          "publisher": "Sakugabooru",
+          "tier": "T2",
+          "url": "https://blog.sakugabooru.com/",
+          "supports": [
+            "origin",
+            "visual_signature",
+            "image_treatment"
+          ],
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Living Lines Library",
+          "publisher": "Living Lines Library",
+          "tier": "T3",
+          "url": "https://livlily.blogspot.com/",
+          "supports": [
+            "geometry",
+            "visual_signature"
+          ],
+          "checked": "2026-12-13"
+        }
+      ],
+      "reference_images": [
+        {
+          "title": "Sakuga Blog 当代数字作画专题",
+          "creator": "Sakuga Blog",
+          "date": "持续更新",
+          "institution": "Sakuga Blog",
+          "page_url": "https://blog.sakugabooru.com/",
+          "image_url": null,
+          "rights": "归各动画制作方所有，仅作研究引用",
+          "checked": "2026-12-13"
+        }
+      ],
+      "relations": [
+        {
+          "type": "often_combined_with",
+          "target": "kinetic",
+          "note": "kinetic 负责大字动势排版，expressive_flat_sakuga 负责角色动态与平面冲击"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "painterly_3d_arcane",
+          "note": "前者追求极简平涂与线条形变张力，后者追求雕塑感厚涂与戏剧光影"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R21",
+          "note": "Expressive Flat Sakuga × Kinetic Graphic"
+        }
       ]
     }
   ],
   "core_style_classifications": {
-    "swiss": {"style_type": "graphic_design_system", "secondary_types": ["composition_method", "typography_method"]},
-    "bauhaus": {"style_type": "historical_movement", "secondary_types": ["graphic_design_system"]},
-    "minimal": {"style_type": "visual_art_style", "secondary_types": ["graphic_design_system", "interface_style"]},
-    "brutal": {"style_type": "interface_style", "secondary_types": ["visual_aesthetic"]},
-    "neobrutal": {"style_type": "interface_style", "secondary_types": ["graphic_design_system"]},
-    "memphis": {"style_type": "historical_movement", "secondary_types": ["visual_art_style"]},
-    "y2k": {"style_type": "visual_aesthetic", "secondary_types": ["material_language"]},
-    "cyber": {"style_type": "visual_aesthetic", "secondary_types": ["visual_art_style"]},
-    "vapor": {"style_type": "visual_aesthetic", "secondary_types": ["visual_art_style"]},
-    "glass": {"style_type": "interface_style", "secondary_types": ["material_language"]},
-    "neumorph": {"style_type": "interface_style", "secondary_types": ["material_language"]},
-    "flat": {"style_type": "interface_style", "secondary_types": ["graphic_design_system"]},
-    "skeuo": {"style_type": "interface_style", "secondary_types": ["material_language"]},
-    "bento": {"style_type": "composition_method", "secondary_types": ["interface_style"]},
-    "riso": {"style_type": "image_technique", "secondary_types": ["material_language"]},
-    "handdrawn": {"style_type": "image_technique", "secondary_types": ["visual_art_style"]},
-    "clay": {"style_type": "material_language", "secondary_types": ["image_technique"]},
-    "gradient": {"style_type": "material_language", "secondary_types": ["interface_style"]},
-    "editorial": {"style_type": "graphic_design_system", "secondary_types": ["composition_method", "typography_method"]},
-    "japanese": {"style_type": "visual_aesthetic", "secondary_types": ["composition_method"]},
-    "guochao": {"style_type": "visual_aesthetic", "secondary_types": ["visual_art_style"]},
-    "luxury": {"style_type": "visual_aesthetic", "secondary_types": ["material_language"]},
-    "organic": {"style_type": "visual_aesthetic", "secondary_types": ["material_language"]},
-    "acid": {"style_type": "visual_aesthetic", "secondary_types": ["graphic_design_system", "typography_method"]},
-    "darkmode": {"style_type": "interface_style", "secondary_types": ["visual_aesthetic"]},
-    "webgl": {"style_type": "interface_style", "secondary_types": ["image_technique"]},
-    "kinetic": {"style_type": "typography_method", "secondary_types": ["image_technique"]},
-    "cinematic": {"style_type": "image_technique", "secondary_types": ["visual_aesthetic"]},
-    "retroweb": {"style_type": "visual_aesthetic", "secondary_types": ["interface_style"]}
+    "swiss": {
+      "style_type": "graphic_design_system",
+      "secondary_types": [
+        "composition_method",
+        "typography_method"
+      ]
+    },
+    "bauhaus": {
+      "style_type": "historical_movement",
+      "secondary_types": [
+        "graphic_design_system"
+      ]
+    },
+    "minimal": {
+      "style_type": "visual_art_style",
+      "secondary_types": [
+        "graphic_design_system",
+        "interface_style"
+      ]
+    },
+    "brutal": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "visual_aesthetic"
+      ]
+    },
+    "neobrutal": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "graphic_design_system"
+      ]
+    },
+    "memphis": {
+      "style_type": "historical_movement",
+      "secondary_types": [
+        "visual_art_style"
+      ]
+    },
+    "y2k": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "material_language"
+      ]
+    },
+    "cyber": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "visual_art_style"
+      ]
+    },
+    "vapor": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "visual_art_style"
+      ]
+    },
+    "glass": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "material_language"
+      ]
+    },
+    "neumorph": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "material_language"
+      ]
+    },
+    "flat": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "graphic_design_system"
+      ]
+    },
+    "skeuo": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "material_language"
+      ]
+    },
+    "bento": {
+      "style_type": "composition_method",
+      "secondary_types": [
+        "interface_style"
+      ]
+    },
+    "riso": {
+      "style_type": "image_technique",
+      "secondary_types": [
+        "material_language"
+      ]
+    },
+    "handdrawn": {
+      "style_type": "image_technique",
+      "secondary_types": [
+        "visual_art_style"
+      ]
+    },
+    "clay": {
+      "style_type": "material_language",
+      "secondary_types": [
+        "image_technique"
+      ]
+    },
+    "gradient": {
+      "style_type": "material_language",
+      "secondary_types": [
+        "interface_style"
+      ]
+    },
+    "editorial": {
+      "style_type": "graphic_design_system",
+      "secondary_types": [
+        "composition_method",
+        "typography_method"
+      ]
+    },
+    "japanese": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "composition_method"
+      ]
+    },
+    "guochao": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "visual_art_style"
+      ]
+    },
+    "luxury": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "material_language"
+      ]
+    },
+    "organic": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "material_language"
+      ]
+    },
+    "acid": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "graphic_design_system",
+        "typography_method"
+      ]
+    },
+    "darkmode": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "visual_aesthetic"
+      ]
+    },
+    "webgl": {
+      "style_type": "interface_style",
+      "secondary_types": [
+        "image_technique"
+      ]
+    },
+    "kinetic": {
+      "style_type": "typography_method",
+      "secondary_types": [
+        "image_technique"
+      ]
+    },
+    "cinematic": {
+      "style_type": "image_technique",
+      "secondary_types": [
+        "visual_aesthetic"
+      ]
+    },
+    "retroweb": {
+      "style_type": "visual_aesthetic",
+      "secondary_types": [
+        "interface_style"
+      ]
+    }
   },
   "relation_types": [
     "influenced_by",
@@ -846,7 +2371,11 @@
     "Surrealist Collage is a conceptual image-combination approach; Cut-out Collage is a material/image-making technique.",
     "Risograph refers to a specific duplicating print process and its visual characteristics, not merely a grain filter.",
     "Source tier describes the publisher or evidence channel, not automatic truth; claims must match the cited page.",
-    "A collection image link is a research reference, not a reuse licence."
+    "A collection image link is a research reference, not a reuse licence.",
+    "Anime theatrical cel (anime_cel_film) and Next-Gen 3D-to-2D (nextgen_anime_3d2d) rely on intentional 2-3 band shading, edited normals, and controlled compositing (satsuei), not raw 3D PBR + edge filter.",
+    "Painterly 3D (painterly_3d_arcane) avoids uniform black outlines in favor of hand-painted brushstroke planes and chiaroscuro lighting.",
+    "Comic Pop 3D-to-2D (comic_pop_3d2d) uses halftone/hatching/chromatic-offset DOF as structural shading rules, never letting dots or RGB split obscure character eyes.",
+    "Expressive Flat Sakuga (expressive_flat_sakuga) removes realistic shading intentionally to prioritize silhouette, elastic deformation, and timing/spacing."
   ],
   "agent_rules": [
     "Choose one primary style and at most two supporting styles.",

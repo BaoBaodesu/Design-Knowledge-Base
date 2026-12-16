@@ -345,13 +345,13 @@ tags: [prompts, ai-image, midjourney, stable-diffusion, design-kb]
 ```
 **SD 写法**：Positive = 英文模板；Negative = `oversaturated, flat lighting, cartoon, lowres, blurry, watermark`
 
-- 应用建议：用 StudioBinder/EyeCannndy 术语描述镜头（low angle、dolly in）
+- 应用建议：用 StudioBinder/EyeCannndy 术语描述镜头（low angle、dolly in）。**重要边界**：当目标为二次元动画电影或三渲二（NPR）时，禁止沿用上述实拍负面词里的 `cartoon`，应改查 `data/extended-prompts.json` 中 `anime_cel_film` / `nextgen_anime_3d2d` / `painterly_3d_arcane` / `comic_pop_3d2d` / `expressive_flat_sakuga` 的专用正负面词与 `modular_tokens`。
 
 ---
 
-## 扩展与模块化提示词库（+16 种，共 31 种）
+## 扩展与模块化提示词库（+21 种，共 36 种）
 
-为支持 Agent 自主组合多风格，新增 16 种风格（全部 10 个扩展风格 + 6 个高频主库风格）的完整中英文提示词与按视觉维度拆分的 `modular_tokens`（`layout_tokens` / `geometry_tokens` / `palette_tokens` / `material_tokens` / `treatment_tokens` / `lighting_tokens` / `identity_guard`），机器可读全量数据见 [`data/extended-prompts.json`](data/extended-prompts.json)。原始 15 种统计保持不变。
+为支持 Agent 自主组合多风格，新增 21 种风格（全部 15 个扩展风格，含 5 个动画/三渲二 NPR 风格 + 6 个高频主库风格）的完整中英文提示词与按视觉维度拆分的 `modular_tokens`（`layout_tokens` / `geometry_tokens` / `palette_tokens` / `material_tokens` / `treatment_tokens` / `lighting_tokens` / `identity_guard`），机器可读全量数据见 [`data/extended-prompts.json`](data/extended-prompts.json)。原始 15 种统计保持不变。
 
 | style_key | 层级 | 适用主体示例 | 核心英文风格词 | 自主组合推荐抽取维度 |
 |---|---|---|---|---|
@@ -371,5 +371,10 @@ tags: [prompts, ai-image, midjourney, stable-diffusion, design-kb]
 | `vapor` | 主库 | 复古电音封面 / 怀旧海报 | `Vaporwave retro-digital aesthetic, pastel pink and cyan sunset gradient, subtle VHS scanlines` | palette, lighting, treatment |
 | `japanese` | 主库 | 美术馆特展 / 器物主视觉 | `Japanese minimalist graphic design, serene Ma negative space, warm washi paper texture` | layout, material, lighting |
 | `handdrawn` | 主库 | 独立游戏宣传图 / 绘本海报 | `expressive hand-drawn editorial illustration, tactile ink linework, gouache washes` | material, treatment |
+| `anime_cel_film` | 扩展 | 剧场版动画静帧 / 逆光二次元海报 | `theatrical Japanese cel anime film still, 2-band cel character, tinted linework, painterly BG, Light Wrap` | layout, lighting, treatment |
+| `nextgen_anime_3d2d` | 扩展 | 次时代三渲二角色镜头 / 游戏过场 | `next-gen anime 3D-to-2D NPR render, smoothed face normals, 1D cel ramp, stable tinted Line Art` | geometry, material, treatment |
+| `painterly_3d_arcane` | 扩展 | 绘本厚涂 3D 剧照 / 戏剧光影特写 | `painterly 3D film still, sculpted facial planes, directional gouache/oil brushstrokes, chiaroscuro` | geometry, material, lighting |
+| `comic_pop_3d2d` | 扩展 | 美漫波普三渲二动作镜头 / 潮酷主视觉 | `graphic comic 3D-to-2D action frame, Ben-Day halftone highlights, pen cross-hatching shadows, CMYK BG DOF` | material, treatment, palette |
+| `expressive_flat_sakuga` | 扩展 | 无影表现派作画 / 潮酷动画 MV | `expressive flat sakuga anime, shadowless graphic color blocks, elastic ink linework, stark negative space` | geometry, palette, treatment |
 
 > 自主组合拼装规则见 `12-style-compatibility-and-composition.md` 与 `data/compatibility-matrix.json`。

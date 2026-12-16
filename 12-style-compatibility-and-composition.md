@@ -1,7 +1,7 @@
 ---
 title: "风格兼容矩阵与 Agent 自主组合指南"
 description: "定义 9×9 风格类型兼容规则、视觉维度所有权、风格对兼容表与 Agent 自主组合算法"
-updated: 2026-11-26
+updated: 2026-12-13
 tags: [compatibility, composition, agent, visual-design]
 ---
 
@@ -12,12 +12,12 @@ tags: [compatibility, composition, agent, visual-design]
 
 ## 1. 为什么需要兼容矩阵
 
-仅有预设配方（`R01–R16`）时，Agent 只能复用固定套路。引入**类型兼容矩阵 + 维度所有权 + 模块化提示词**后，Agent 可以面对任意用户需求，自主完成「选主风格 → 筛兼容辅助风格 → 分配视觉维度 → 抽取模块化提示词 → 冲突消解 → 验收」的完整闭环。
+仅有预设配方（`R01–R21`）时，Agent 只能复用固定套路。引入**类型兼容矩阵 + 维度所有权 + 模块化提示词**后，Agent 可以面对任意用户需求，自主完成「选主风格 → 筛兼容辅助风格 → 分配视觉维度 → 抽取模块化提示词 → 冲突消解 → 验收」的完整闭环。
 
 ## 2. 自主组合 6 步算法（Agent 执行流程）
 
-1. **解析交付物约束**：查 `data/compatibility-matrix.json` 的 `deliverable_constraints`，确定最大允许风格数（2–3 个）、视觉优先级和必选安全区（如角色海报先锁身份与安全区）。
-2. **锁定唯一主风格（Primary，权重 60%–75%）**：按 `style_type` 从 `data/style-relations.json`（涵盖主库 29 + 扩展 10 = 39 种）检索最符合主视觉目标的风格，默认由它接管 `layout`、`geometry`、`typography`。
+1. **解析交付物约束**：查 `data/compatibility-matrix.json` 的 `deliverable_constraints`（含 `anime-shot` 与 `3d-to-2d-sequence`），确定最大允许风格数（2–3 个）、视觉优先级和必选安全区（如角色海报先锁身份与安全区，动画镜头先锁机位与三档明度）。
+2. **锁定唯一主风格（Primary，权重 60%–75%）**：按 `style_type` 从 `data/style-relations.json`（涵盖主库 29 + 扩展 15 = 44 种）检索最符合主视觉目标的风格，默认由它接管 `layout`、`geometry`、`typography`。
 3. **查兼容矩阵筛辅助风格（Secondary，权重 20%–30%）**：
    - 先查 `style_pairs` 是否有明确条目（`recommended` / `conditional` / `conflict`）；
    - 若无显式条目，则按双方 `style_type` 查 `type_compatibility_matrix`（`synergy` / `zone_split` / `caution` / `avoid`）；
@@ -58,3 +58,5 @@ tags: [compatibility, composition, agent, visual-design]
 - `frutiger_aero` × `cyber`：清澈乐观日光水滴与暗黑反乌托邦霓虹直接对立。
 - `constructivism` × `art_nouveau`：工业锋利对角线与柔和有机藤蔓曲线在几何与理念上完全冲突。
 - `art_nouveau` × `de_stijl`：有机流动曲线与严格正交矩形网格直接对立（除非做极端内外分区实验）。
+- `expressive_flat_sakuga` × `painterly_3d_arcane`：极简无影平涂线条与厚重雕塑感油画明暗在体积与材质逻辑上直接冲突（除非刻意表现角色跨次元侵入）。
+- `anime_cel_film / nextgen_anime_3d2d` 与 `cinematic` 组合时：**必须剥离 `cinematic` 模板里的实拍 `--no cartoon` 负面词与写实皮肤毛孔要求**，只让 `cinematic` 接管焦段、场面调度、三档明度与光线动机。

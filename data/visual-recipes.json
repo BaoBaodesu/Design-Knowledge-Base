@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.2.0",
-  "updated": "2026-11-25",
+  "schema_version": "1.3.0",
+  "updated": "2026-12-13",
   "recipes": [
     {
       "id": "R01",
@@ -34,7 +34,9 @@
         "do not alter character identity"
       ],
       "prompt": "character editorial poster, Swiss grid typography, Bauhaus geometric decomposition, Y2K cyber fashion accents, asymmetric layout, restrained chrome and translucent materials, preserve original character identity",
-      "aliases": ["国际主义平面设计 × 包豪斯几何 × Y2K 赛博时装拼贴"],
+      "aliases": [
+        "国际主义平面设计 × 包豪斯几何 × Y2K 赛博时装拼贴"
+      ],
       "reference_pages": [
         "https://www.artic.edu/artworks/228746/silkscreen-portfolio",
         "https://www.artic.edu/artworks/229987/50-years-bauhaus-exhibition-poster"
@@ -592,6 +594,211 @@
       "reference_pages": [
         "https://en.wikipedia.org/wiki/Ma_(negative_space)",
         "https://en.wikipedia.org/wiki/Wabi-sabi"
+      ]
+    },
+    {
+      "id": "R17",
+      "name": "Japanese Cel Anime Film × Cinematic Staging",
+      "primary": "anime_cel_film",
+      "secondary": [
+        "cinematic",
+        "japanese"
+      ],
+      "deliverables": [
+        "anime-shot",
+        "character-poster",
+        "game-key-art"
+      ],
+      "layout": "Telephoto compressed 3-layer depth (dark foreground framing 15-20%, clear cel hero on 1/3 line, simplified painted background with generous Ma negative space).",
+      "geometry": [
+        "crisp Big-Medium-Small character silhouette",
+        "clean 2-band face shadow shapes",
+        "simplified painted architectural horizon"
+      ],
+      "palette": [
+        "60% cool atmospheric indigo/teal",
+        "30% muted environmental neutral",
+        "10% warm golden/amber backlight rim"
+      ],
+      "materials": [
+        "clean matte cel color blocks",
+        "tinted colored line art vanishing on lit rim",
+        "painterly gouache background",
+        "subtle anime satsuei Light Wrap and Z-depth air haze"
+      ],
+      "risks": [
+        "do not add glossy 3D plastic specular on face or hair",
+        "do not wash out contrast with full-screen white fog",
+        "preserve exact character identity"
+      ],
+      "prompt": "theatrical Japanese cel anime film still, 85mm telephoto cinematic staging with dark foreground framing and generous Ma negative space, 2-band clean cel-shaded character with tinted colored linework, warm sunset rim light with subtle Light Wrap against cool twilight painterly background, crisp silhouette, high-craft anime compositing",
+      "reference_pages": [
+        "https://blog.sakugabooru.com/",
+        "https://designstudiopress.com/products/framed-ink",
+        "https://www.ufotable.com/"
+      ]
+    },
+    {
+      "id": "R18",
+      "name": "Next-Gen Cel 3D-to-2D × Cinematic Camera Staging",
+      "primary": "nextgen_anime_3d2d",
+      "secondary": [
+        "cinematic"
+      ],
+      "deliverables": [
+        "3d-to-2d-sequence",
+        "anime-shot",
+        "game-key-art"
+      ],
+      "layout": "Dynamic 3D camera staging (motivated reveal or slow push-in) locked to 2D graphic silhouette readability; character on-2s, camera on-1s.",
+      "geometry": [
+        "silhouette-first 3D topology",
+        "smoothed custom face normals eliminating harsh nose/cheek shadows",
+        "controlled camera-distance-aware Line Art"
+      ],
+      "palette": [
+        "clean Standard/controlled anime color transform",
+        "hue-shifted cool shadows (no muddy black multiply)",
+        "vivid focal rim separation"
+      ],
+      "materials": [
+        "1D stepped toon shadow ramp",
+        "hard-edged stylized hair specular halo",
+        "tinted stable contour lines",
+        "matte simplified surfaces without realistic bump noise"
+      ],
+      "risks": [
+        "avoid default Principled BSDF plastic shading",
+        "audit consecutive frames for line flicker (A-B-A oscillation) and camera jitter",
+        "lock facial normal stability across head turns"
+      ],
+      "prompt": "next-gen anime 3D-to-2D NPR render in the craft of Guilty Gear Xrd and modern cel animation, smoothed facial normals with crisp 2-band hue-shifted cel shadow ramp, stable distance-tapered tinted line art, dramatic telephoto cinematic framing with dark foreground occlusion and warm rim light, zero plastic PBR specular",
+      "reference_pages": [
+        "https://www.gdcvault.com/play/1022031/GuiltyGearXrd-s-Art-Style-The",
+        "https://studio.blender.org/projects/wing-it/",
+        "https://www.orange-cg.com/"
+      ]
+    },
+    {
+      "id": "R19",
+      "name": "Painterly 3D Hybrid × Theatrical Chiaroscuro",
+      "primary": "painterly_3d_arcane",
+      "secondary": [
+        "cinematic",
+        "handdrawn"
+      ],
+      "deliverables": [
+        "anime-shot",
+        "3d-to-2d-sequence",
+        "character-poster",
+        "game-key-art"
+      ],
+      "layout": "Theatrical cinema blocking with strong architectural framing, shallow depth of field and dramatic light beams cutting across sculpted planes.",
+      "geometry": [
+        "chiseled sculpted facial planes",
+        "bold angular costume and prop silhouettes",
+        "no uniform black comic outline"
+      ],
+      "palette": [
+        "deep teal and obsidian shadow",
+        "warm amber/ochre key light",
+        "one restrained neon magenta or emerald accent"
+      ],
+      "materials": [
+        "visible directional oil/gouache brushstroke textures baked onto 3D forms",
+        "matte painted skin with subtle sculpted highlights",
+        "hand-painted 2D atmospheric smoke and embers"
+      ],
+      "risks": [
+        "do not smear facial eyes/expression with uniform oil-paint filter",
+        "keep brushstroke scale matched to shot scale",
+        "avoid generic glossy 3D metallic shaders"
+      ],
+      "prompt": "painterly 3D animated film still inspired by Fortiche craft, 3D sculpted character forms wrapped in visible directional gouache and oil brushstroke textures, dramatic theatrical chiaroscuro lighting with volumetric dust shaft, cool deep teal shadow versus warm amber rim, hand-painted 2D smoke wisps, shallow 85mm cinema depth of field, no uniform black outlines",
+      "reference_pages": [
+        "https://forticheprod.com/",
+        "https://characterdesignreferences.com/",
+        "https://www.rogerdeakins.com/"
+      ]
+    },
+    {
+      "id": "R20",
+      "name": "Graphic Comic Pop 3D-to-2D × Constructivist Diagonal",
+      "primary": "comic_pop_3d2d",
+      "secondary": [
+        "constructivism",
+        "riso"
+      ],
+      "deliverables": [
+        "3d-to-2d-sequence",
+        "character-poster",
+        "game-key-art",
+        "album-cover"
+      ],
+      "layout": "Single dominant constructivist diagonal action axis with dynamic foreshortening and graphic comic framing.",
+      "geometry": [
+        "exaggerated forced perspective limbs/props",
+        "expressive variable-weight ink contour lines",
+        "sharp angular color blocks"
+      ],
+      "palette": [
+        "deep comic ink indigo",
+        "signal crimson",
+        "process cyan",
+        "electric yellow accent on warm paper base"
+      ],
+      "materials": [
+        "Ben-Day halftone dots in lit midtones",
+        "hand-drawn pen cross-hatching in deep shadows",
+        "subtle CMYK misregistration in out-of-focus background",
+        "matte comic print paper grain"
+      ],
+      "risks": [
+        "keep eyes and core facial expression completely free of halftone dots and RGB split",
+        "do not mix heavy realistic motion blur with comic smear trails"
+      ],
+      "prompt": "stylized graphic comic 3D-to-2D action frame inspired by Spider-Verse, single bold diagonal action composition, crisp Ben-Day halftone highlights and pen cross-hatching shadows, subtle CMYK chromatic offset on out-of-focus background only, expressive variable ink outlines, clean legible eyes and face, vivid print-ink contrast",
+      "reference_pages": [
+        "https://www.fxguide.com/fxfeatured/why-spider-verse-has-the-most-inventive-visuals-youll-see-this-year/",
+        "https://www.tate.org.uk/art/art-terms/pop-art"
+      ]
+    },
+    {
+      "id": "R21",
+      "name": "Expressive Flat Sakuga × Kinetic Graphic",
+      "primary": "expressive_flat_sakuga",
+      "secondary": [
+        "kinetic",
+        "japanese"
+      ],
+      "deliverables": [
+        "anime-shot",
+        "character-poster",
+        "album-cover"
+      ],
+      "layout": "High-impact graphic poster framing with bold negative space, strong diagonal momentum and integrated kinetic typography.",
+      "geometry": [
+        "elastic expressive character silhouette",
+        "dynamic smear and exaggerated motion arcs",
+        "minimalist flat graphic shapes"
+      ],
+      "palette": [
+        "restricted 3-4 flat spot colors (e.g. off-white, deep ink navy, vermilion red, acid yellow accent)"
+      ],
+      "materials": [
+        "pure flat matte fills",
+        "crisp expressive digital ink/pencil linework",
+        "zero realistic 3D shading or heavy gradients"
+      ],
+      "risks": [
+        "silhouette and timing/spacing must carry the entire frame",
+        "never mix glossy 3D lighting into flat sakuga blocks",
+        "control impact-frame flicker rate in motion"
+      ],
+      "prompt": "expressive flat sakuga anime key visual, shadowless graphic color blocks with elastic expressive ink linework, dynamic kinetic typography integrated into generous negative space, limited 4-color palette of off-white ink-navy vermilion and acid yellow, crisp silhouette design, zero 3D plastic shading",
+      "reference_pages": [
+        "https://blog.sakugabooru.com/",
+        "https://livlily.blogspot.com/"
       ]
     }
   ]

@@ -2,12 +2,12 @@
   "meta": {
     "title": "设计师知识库 v1",
     "version": "1.0",
-    "updated": "2026-12-05",
+    "updated": "2026-12-13",
     "timezone": "Asia/Shanghai",
     "language": "zh-Hans",
     "counts": {
       "article_sites": 100,
-      "supplement_sites": 16,
+      "supplement_sites": 24,
       "styles": 29,
       "top10": 10,
       "mixes": 14,
@@ -3269,6 +3269,237 @@
         "status_code": "verified",
         "detail": "2026-12-05 Invoke-WebRequest HTTP 200，rubric/gallery/research/HF 均通过，已拉取 49 条设计师评语与 191 条 Rubric 评分",
         "checked": "2026-12-05"
+      }
+    },
+    {
+      "id": "S17",
+      "source": "supplement",
+      "name": "GDC Vault",
+      "url": "https://gdcvault.com/",
+      "category": "文章之外补充",
+      "main": "游戏开发者大会官方演讲与技术档案库，含《Guilty Gear Xrd》三渲二管线、角色法线编辑与实时 NPR 渲染等一手讲座",
+      "resource_type": "技术档案/视频讲座",
+      "works_style": "次时代三渲二、实时 NPR 渲染、游戏美术管线拆解",
+      "ui_style": "深蓝导航+检索列表与视频播放页",
+      "scene": "三渲二管线研究、法线与阴影控制原理学习",
+      "recommended_use": "查三渲二与风格化渲染一手技术演讲（如 Guilty Gear Xrd）",
+      "domains": [
+        "3D",
+        "动画",
+        "游戏",
+        "技术美术"
+      ],
+      "style_keys": [
+        "cinematic",
+        "handdrawn"
+      ],
+      "paid": null,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，重定向至 https://gdcvault.com/；Guilty Gear Xrd 演讲页（1022031）亦 HTTP 200",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "S18",
+      "source": "supplement",
+      "name": "CGWORLD.jp",
+      "url": "https://cgworld.jp/",
+      "category": "文章之外补充",
+      "main": "日本 CG 与 3DCG 动画制作权威媒体，持续发布 Studio Orange、ufotable、日系次时代三渲二与动画撮影（Compositing）幕后拆解",
+      "resource_type": "专业媒体/制作拆解",
+      "works_style": "日系 3DCG 动画、三渲二角色、动画摄影后期与特效合成",
+      "ui_style": "白底资讯网格+大图专题卡片",
+      "scene": "日系三渲二与动画摄影（撮影）流程参考",
+      "recommended_use": "查日系动画工作室最新三渲二与合成工作流访谈",
+      "domains": [
+        "3D",
+        "动画",
+        "VFX",
+        "影视"
+      ],
+      "style_keys": [
+        "cinematic",
+        "japanese",
+        "handdrawn"
+      ],
+      "paid": false,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，页面可正常访问",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "S19",
+      "source": "supplement",
+      "name": "Sakuga Blog",
+      "url": "https://blog.sakugabooru.com/",
+      "category": "文章之外补充",
+      "main": "深度解析日本动画作画、演出、分镜、摄影处理与制作管线的专业评论博客（Sakugabooru 配套长文站）",
+      "resource_type": "专业评论/制作分析",
+      "works_style": "2D 手绘作画、Web系作画、动画演出与摄影美学分析",
+      "ui_style": "浅色杂志式长文排版+动图内嵌",
+      "scene": "动画分镜、演出、作画节拍与摄影美学研究",
+      "recommended_use": "配合 Sakugabooru(20) 读深度演出与制作方法论",
+      "domains": [
+        "动画",
+        "影视"
+      ],
+      "style_keys": [
+        "japanese",
+        "handdrawn",
+        "cinematic"
+      ],
+      "paid": false,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，文章列表可正常访问",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "S20",
+      "source": "supplement",
+      "name": "Character Design References",
+      "url": "https://characterdesignreferences.com/",
+      "category": "文章之外补充",
+      "main": "全球动画电影设定集、角色造型表、色彩脚本（Color Script）与美术设定（Art of）归档站",
+      "resource_type": "设定集/视觉档案",
+      "works_style": "动画电影角色设计、大中小形剪影、色彩脚本与概念艺术",
+      "ui_style": "白底画廊网格+高分辨率设定图专题",
+      "scene": "角色造型剪影、动画美术设定与色彩脚本参考",
+      "recommended_use": "查动画电影 Art of 设定、色彩脚本与角色造型规律",
+      "domains": [
+        "动画",
+        "插画",
+        "概念设计"
+      ],
+      "style_keys": [
+        "handdrawn",
+        "cinematic"
+      ],
+      "paid": false,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，首页与专题可访问",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "S21",
+      "source": "supplement",
+      "name": "Living Lines Library",
+      "url": "https://livlily.blogspot.com/",
+      "category": "文章之外补充",
+      "main": "传统与现代动画角色设定图、Model Sheet、表情表与分镜线稿归档博客",
+      "resource_type": "设定归档/线稿库",
+      "works_style": "经典与当代动画角色 Model Sheet、动态速写与造型结构",
+      "ui_style": "简约单栏博客+高密设定图集",
+      "scene": "角色造型一致性、表情结构与线条经济性研究",
+      "recommended_use": "学习角色剪影、体块归纳与动态线稿控制",
+      "domains": [
+        "动画",
+        "插画"
+      ],
+      "style_keys": [
+        "handdrawn"
+      ],
+      "paid": false,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，归档页可访问",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "S22",
+      "source": "supplement",
+      "name": "Team Deakins",
+      "url": "https://www.rogerdeakins.com/",
+      "category": "文章之外补充",
+      "main": "摄影指导 Roger Deakins 与 James Deakins 维护的一手电影摄影、布光、机位动机与镜头选择社区及播客入口",
+      "resource_type": "电影摄影/大师社区",
+      "works_style": "叙事驱动电影摄影、自然动机布光与克制机位调度",
+      "ui_style": "深色沉稳影院风格+播客与论坛入口",
+      "scene": "电影机位决策、布光动机、焦段选择与摄影叙事",
+      "recommended_use": "核对动机化运镜与布光原则的一手摄影指导经验",
+      "domains": [
+        "影视",
+        "摄影",
+        "布光"
+      ],
+      "style_keys": [
+        "cinematic"
+      ],
+      "paid": false,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，主站正常访问",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "S23",
+      "source": "supplement",
+      "name": "Observations on Film Art (David Bordwell)",
+      "url": "https://www.davidbordwell.net/blog/",
+      "category": "文章之外补充",
+      "main": "电影学者 David Bordwell 与 Kristin Thompson 的权威电影叙事、场面调度（Staging）、剪辑连续性与镜头构图分析博客",
+      "resource_type": "学术博客/电影语法",
+      "works_style": "经典与当代电影深度场面调度、轴线、景深构图与剪辑逐帧拉片",
+      "ui_style": "经典学术双栏博客+逐帧拉片图解",
+      "scene": "场面调度、纵深构图、180° 轴线与剪辑连贯性研究",
+      "recommended_use": "学习有学术依据的电影镜头组织与场面调度方法",
+      "domains": [
+        "影视",
+        "理论"
+      ],
+      "style_keys": [
+        "cinematic",
+        "editorial"
+      ],
+      "paid": false,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，博客主页正常访问",
+        "checked": "2026-12-13"
+      }
+    },
+    {
+      "id": "S24",
+      "source": "supplement",
+      "name": "Fortiche Production",
+      "url": "https://forticheprod.com/",
+      "category": "文章之外补充",
+      "main": "法国动画工作室官网（《双城之战 Arcane》制作方），代表 3D 骨架结合手绘 2D 贴图、笔触光影与电影级运镜的次世代绘本三渲二标杆",
+      "resource_type": "工作室官网/标杆作品",
+      "works_style": "3D 骨架 + 手绘 2D 笔触贴图、强雕塑感脸部块面、电影级戏剧布光",
+      "ui_style": "深色沉浸作品集+全幅剧照与视频展示",
+      "scene": "次世代手绘感 3D 动画、风格化写实混合渲染参考",
+      "recommended_use": "参考 3D 结合 2D 手绘笔触与电影化镜头调度标杆",
+      "domains": [
+        "3D",
+        "动画",
+        "影视"
+      ],
+      "style_keys": [
+        "cinematic",
+        "handdrawn"
+      ],
+      "paid": false,
+      "verify": {
+        "status": "已核验",
+        "status_code": "verified",
+        "detail": "2026-12-13 Python urllib HTTP 200，重定向至 https://forticheprod.com/",
+        "checked": "2026-12-13"
       }
     }
   ],
