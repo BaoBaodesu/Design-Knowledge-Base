@@ -169,6 +169,8 @@ def main() -> int:
         "EXT-LIGHT-WIKI-CHIAROSCURO",
         "EXT-CRAFT-PHYSICALLYBASED",
         "EXT-CRAFT-BLENDER-BSDF",
+        "EXT-HYBRID-UE-LUMEN",
+        "EXT-HYBRID-ACES",
     ]
     for sid in required_verified:
         if ver_ids.get(sid) not in ("已核验", "verified"):

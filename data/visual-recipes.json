@@ -640,7 +640,7 @@
     },
     {
       "id": "R18",
-      "name": "Next-Gen Cel 3D-to-2D × Cinematic Camera Staging",
+      "name": "Stylized Hard-Cel 3D-to-2D × Cinematic Camera Staging",
       "primary": "nextgen_anime_3d2d",
       "secondary": [
         "cinematic"
@@ -799,6 +799,88 @@
       "reference_pages": [
         "https://blog.sakugabooru.com/",
         "https://livlily.blogspot.com/"
+      ]
+    },
+    {
+      "id": "R22",
+      "name": "Hybrid Anime PBR × Trendy Urban Graphic",
+      "primary": "hybrid_anime_pbr",
+      "secondary": [
+        "cinematic"
+      ],
+      "deliverables": [
+        "anime-shot",
+        "3d-to-2d-sequence",
+        "game-key-art",
+        "character-poster"
+      ],
+      "layout": "Bold orderly urban framing with strong architectural shapes, deliberate color blocking, clear foreground-midground-background separation, and breathing room around the anime character.",
+      "geometry": [
+        "clean modern anime facial planes and Big-Medium-Small hair clumps",
+        "inner/middle/outer layered garment construction with 1-2 strong design anchors",
+        "rhythmic urban architecture with curated graphic signage"
+      ],
+      "palette": [
+        "cool neutral cinematic midtones (ACES HDR roll-off)",
+        "limited urban base palette",
+        "localized vivid colored practical accents (never competing neon chaos)"
+      ],
+      "materials": [
+        "soft gradient anime skin with subtle SSS (no realistic pores, no plastic shine)",
+        "distinct PBR roughness across glass, metal, concrete, plastic, painted surfaces and fabric",
+        "optional localized wet ground patches only when post-rain is required"
+      ],
+      "risks": [
+        "forbid hard cel-shading blocks and thick black cartoon outlines",
+        "forbid photorealistic human faces, waxy skin, salt-and-pepper specular noise and overblown bloom",
+        "append video continuity constraints for AI video to prevent face drift and exposure pumping"
+      ],
+      "prompt": "UE5-inspired next-generation real-time anime cinematic rendering, contemporary Japanese anime character integrated into a physically grounded urban environment, fashionable street-inspired art direction and bold graphic color blocking, soft gradient anime shading with subtle subsurface scattering and clean readable eyes, Lumen-style global illumination with motivated cool-white practical fixtures and localized colored accent lights, distinct PBR roughness for glass metal concrete and clothing, ACES cinematic tone mapping with gentle highlight roll-off and restrained bloom, no hard cel-shading blocks, no thick black cartoon outlines, no photorealistic skin pores",
+      "reference_pages": [
+        "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
+        "https://acescentral.com/",
+        "https://physicallybased.info/"
+      ]
+    },
+    {
+      "id": "R23",
+      "name": "Hybrid Anime PBR × Clean Modern Architectural",
+      "primary": "hybrid_anime_pbr",
+      "secondary": [
+        "cinematic",
+        "minimal"
+      ],
+      "deliverables": [
+        "anime-shot",
+        "3d-to-2d-sequence",
+        "game-key-art",
+        "character-poster"
+      ],
+      "layout": "Spacious contemporary urban interior (station concourse or commercial transit hall) with unobstructed sightlines, crisp architectural perspective, and airy foreground-midground-background depth.",
+      "geometry": [
+        "refined modern anime character silhouette with smooth facial planes",
+        "orderly contemporary architectural geometry: glass walls, metal railings, stone/tile planes and restrained illuminated signage"
+      ],
+      "palette": [
+        "neutral-to-cool airy color balance",
+        "restrained architectural neutrals",
+        "clear preserved character skin and costume base tones"
+      ],
+      "materials": [
+        "translucent architectural glass with restrained reflections",
+        "brushed metal, textured stone/tile with subtle roughness variation",
+        "softer specular response on anime skin, hair and fabric than reflective architecture"
+      ],
+      "risks": [
+        "do not turn entire dry floor into a pure mirror",
+        "forbid hard cel-shading, thick black outlines, dense fog, crushed blacks and photorealistic pores",
+        "preserve coherent perspective and architectural lines during camera motion"
+      ],
+      "prompt": "UE5-inspired next-generation real-time anime cinematic rendering, refined modern Japanese anime character inside a spacious contemporary station concourse, clean modern aesthetics and airy spatial depth, soft gradient anime shading with smooth shadow transitions and clear readable facial planes, Lumen-style global illumination with cool-white practical fixtures and balanced ambient fill, distinct PBR glass metal stone and tile materials with controlled reflections, faint atmospheric haze, ACES cinematic tone mapping with gentle highlight compression and restrained bloom, no hard cel-shading blocks, no thick black outlines, no photorealistic skin pores",
+      "reference_pages": [
+        "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
+        "https://acescentral.com/",
+        "https://physicallybased.info/"
       ]
     }
   ]

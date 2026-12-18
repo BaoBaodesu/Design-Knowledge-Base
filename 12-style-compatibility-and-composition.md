@@ -59,4 +59,5 @@ tags: [compatibility, composition, agent, visual-design]
 - `constructivism` × `art_nouveau`：工业锋利对角线与柔和有机藤蔓曲线在几何与理念上完全冲突。
 - `art_nouveau` × `de_stijl`：有机流动曲线与严格正交矩形网格直接对立（除非做极端内外分区实验）。
 - `expressive_flat_sakuga` × `painterly_3d_arcane`：极简无影平涂线条与厚重雕塑感油画明暗在体积与材质逻辑上直接冲突（除非刻意表现角色跨次元侵入）。
-- `anime_cel_film / nextgen_anime_3d2d` 与 `cinematic` 组合时：**必须剥离 `cinematic` 模板里的实拍 `--no cartoon` 负面词与写实皮肤毛孔要求**，只让 `cinematic` 接管焦段、场面调度、三档明度与光线动机。
+- `anime_cel_film / nextgen_anime_3d2d / hybrid_anime_pbr` 与 `cinematic` 组合时：**必须剥离 `cinematic` 模板里的实拍 `--no cartoon` 负面词与写实皮肤毛孔要求**，只让 `cinematic` 接管焦段、场面调度、三档明度与光线动机。
+- **`hybrid_anime_pbr` 与 `nextgen_anime_3d2d` 默认互斥（`conflict`）**：前者是当代次世代二次元游戏/AI 视频主流（无描边柔渐变 + 真实 PBR 环境 GI + ACES + 流畅运动），后者是高风格化硬边赛璐璐 2D 还原分支（1D 阶梯阴影 + 彩色 Line Art + 拍二），严禁在同一镜头里混拼。

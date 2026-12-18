@@ -789,6 +789,48 @@
         ],
         "identity_guard": "preserve recognizable character silhouette, hair outline and costume colors even under strong graphic simplification"
       }
+    },
+    {
+      "style_key": "hybrid_anime_pbr",
+      "source_layer": "extended",
+      "subject_example": "次世代都市二次元角色过场镜头 / 现代建筑空间 AI 视频关键帧",
+      "style_en": "[subject], UE5-inspired next-generation real-time anime cinematic rendering, stylized modern Japanese anime character integrated into a physically grounded urban architectural environment, soft gradient anime shading with subtle subsurface scattering, Lumen-style global illumination and environment color bleeding, distinct PBR material roughness separation, ACES cinematic tone mapping with gentle highlight roll-off and restrained bloom",
+      "style_zh": "[主体]，UE5 风格次世代实时二次元电影渲染，现代日系二次元角色融入光照与材质可信的都市/建筑环境，柔和渐变着色与轻微次表面散射，Lumen 式全局光照与环境色溢出，清晰区分玻璃/金属/布料/皮肤 PBR 粗糙度，ACES 电影色调映射配柔和高光滚降与克制 Bloom",
+      "composition": "clear foreground-midground-background separation with breathing room around character, orderly bold architectural shapes or spacious transit hall perspective / 前中后三层分离与主体呼吸留白，有力都市建筑几何或通透现代交通空间透视",
+      "lighting": "motivated cool-white practical fixtures, Lumen-style indirect bounce, soft contact shadows, directional rim consistent with actual light source, subtle volumetric haze / 冷白实景主光源、柔和间接反弹光、柔和接触阴影、有光源依据的克制轮廓光与淡薄空气雾",
+      "palette": "cool neutral cinematic midtones, controlled overall saturation, clear primary-secondary-accent hierarchy with localized colored accents / 中性偏冷电影中间调、受控整体饱和度、主色-辅助色-强调色三层秩序配局部彩色点缀",
+      "negative": "hard cel-shading blocks, thick black cartoon outlines, flat character lighting, photorealistic human face, realistic skin pores, waxy skin, oily highlights, uniform plastic look, salt-and-pepper reflections, glitter-like specular noise, excessive bloom, dense fog, cluttered AI accessories, messy stray hairs, facial identity drift, exposure pumping / 硬边赛璐璐色块、粗黑卡通描边、平板光照、写实真人脸与毛孔、蜡质油腻皮肤、全身统一塑料感、盐胡椒微反射噪点、Bloom 过量、浓雾、AI 随机堆砌装饰与碎发、面部漂移、曝光跳变",
+      "compatibility": "通用（UE5/Blender 3D 实时渲染、AI 生图 Key Art / AI 视频关键帧）；角色立绘与三视图初期阶段请使用弱 Render Style 避免强环境光干扰设计判断",
+      "tips": "当代次世代二次元游戏与 AI 视频主流流派：按「Character Design + Render Style + Image Type + 清洁稳定性模块」解耦组装；UE5/Lumen/Nanite/ACES 在生图中仅作视觉语义锚点；与硬边赛璐璐（nextgen_anime_3d2d）互斥勿混拼",
+      "modular_tokens": {
+        "layout_tokens": [
+          "clear foreground-midground-background depth with breathing room around character",
+          "orderly architectural geometry and bold graphic color blocking"
+        ],
+        "geometry_tokens": [
+          "clean modern anime facial planes with small clear nose and mouth",
+          "Big-Medium-Small primary hair masses and inner-middle-outer garment logic"
+        ],
+        "palette_tokens": [
+          "cool neutral ACES cinematic midtones with localized high-contrast accents",
+          "clear primary-secondary-accent character palette preserving skin and costume base colors"
+        ],
+        "material_tokens": [
+          "smooth anime skin with subtle subsurface scattering and zero realistic pores",
+          "distinct PBR roughness separation across glass, metal, stone, leather and fabric",
+          "low-frequency clean material variation with zero salt-and-pepper reflections"
+        ],
+        "treatment_tokens": [
+          "no hard cel-shading blocks and no thick black cartoon outlines",
+          "ACES HDR gentle highlight roll-off and restrained bloom on luminous fixtures only",
+          "clean large and medium value groups with stable edge definition"
+        ],
+        "lighting_tokens": [
+          "Lumen-style dynamic global illumination and restrained environmental color bleeding",
+          "motivated cool-white practical lighting with soft contact shadows and subtle volumetric air"
+        ],
+        "identity_guard": "preserve stable anime facial structure, eye design, primary hair silhouette and costume construction across frames without photorealistic facial drift"
+      }
     }
   ]
 }

@@ -1,7 +1,7 @@
 ---
 title: "可复用视觉设计配方"
 description: "扩展风格完整档案、分级来源、作品级参考图，以及任务导向的视觉配方、提示词骨架和风险"
-updated: 2026-12-13
+updated: 2026-12-18
 tags: [recipes, posters, character-design, prompt-engineering]
 ---
 
@@ -26,10 +26,11 @@ tags: [recipes, posters, character-design, prompt-engineering]
 | cutout_collage | 剪纸拼贴 | image_technique | Tate、Tate Modern | 2 |
 | brutalist_graphic | 野兽派平面设计 | graphic_design_system | AIGA Eye on Design、Klim、Fonts In Use | 3 |
 | anime_cel_film | 日系赛璐珞剧场版动画 | visual_art_style | Sakuga Blog、ufotable、Framed Ink | 1 |
-| nextgen_anime_3d2d | 次时代三渲二（NPR 3D-to-2D） | image_technique | GDC Vault（Guilty Gear Xrd）、Blender Studio（Wing It!）、Orange | 1 |
+| nextgen_anime_3d2d | 强风格化硬边赛璐璐三渲二（2D 原画还原 NPR） | image_technique | GDC Vault（Guilty Gear Xrd）、Blender Studio（Wing It!）、Orange | 1 |
 | painterly_3d_arcane | 绘本笔触 3D 混合（Arcane 风格） | visual_art_style | Fortiche Production、Character Design References | 1 |
 | comic_pop_3d2d | 美漫/波普印刷感三渲二（Spider-Verse 风格） | image_technique | fxguide（Spider-Verse 技术解析） | 1 |
 | expressive_flat_sakuga | 平面表现派作画（Web系/无影平面动画） | visual_art_style | Sakuga Blog、Living Lines Library | 1 |
+| hybrid_anime_pbr | 次世代二次元 Hybrid NPR/PBR（UE5 现代电影派） | visual_art_style | Unreal Engine Lumen、ACES Central、Physically Based | 1 |
 
 ### A01. 俄罗斯构成主义｜Russian Constructivism
 
@@ -397,9 +398,9 @@ tags: [recipes, posters, character-design, prompt-engineering]
 - Prompt skeleton: `theatrical Japanese cel anime film still, 85mm telephoto cinematic staging with dark foreground framing and generous Ma negative space, 2-band clean cel-shaded character with tinted colored linework, warm sunset rim light with subtle Light Wrap against cool twilight painterly background, crisp silhouette, high-craft anime compositing`.
 - 档案参考：[Sakuga Blog](https://blog.sakugabooru.com/)；[Framed Ink](https://designstudiopress.com/products/framed-ink)；[ufotable](https://www.ufotable.com/)。
 
-### R18 — Next-Gen Cel 3D-to-2D × Cinematic Camera Staging
+### R18 — Stylized Hard-Cel 3D-to-2D × Cinematic Camera Staging
 
-- 主目标：兼顾 3D 空间运镜自由度与 2D 原画脆劲的次时代三渲二（NPR）动画或游戏过场。
+- 主目标：高风格化 2D 原画还原派三渲二（区别于主流无描边 Hybrid NPR/PBR），兼顾 3D 空间运镜自由度与 2D 赛璐璐脆劲。
 - 构图：动机化 3D 运镜（前景揭示/缓推）服从 2D 剪影可读性；角色 on-2s、相机 on-1s 分拍。
 - 色彩：清透 Standard/受控二次元色域，暗部色相偏移（非乘黑）配明确边缘光分离。
 - 材质：平滑自定义面部法线、1D 阶梯赛璐珞阴影、按距衰减稳定彩色 Line Art、硬边发丝高光，零 PBR 塑料反光。
@@ -436,6 +437,26 @@ tags: [recipes, posters, character-design, prompt-engineering]
 - 风险：省去立体阴影后剪影与时间间距必须过硬；控制冲击帧闪烁频率。
 - Prompt skeleton: `expressive flat sakuga anime key visual, shadowless graphic color blocks with elastic expressive ink linework, dynamic kinetic typography integrated into generous negative space, limited 4-color palette of off-white ink-navy vermilion and acid yellow, crisp silhouette design, zero 3D plastic shading`.
 - 档案参考：[Sakuga Blog](https://blog.sakugabooru.com/)；[Living Lines Library](https://livlily.blogspot.com/)。
+
+### R22 — Hybrid Anime PBR × Trendy Urban Graphic（潮流都市次世代二次元）
+
+- 主目标：当代次世代二次元游戏过场、都市潮流短片与 AI 视频主流质感（完整四段解耦与视频连续性模块见 `18-nextgen-anime-character-and-hybrid-pbr.md`）。
+- 构图：有力建筑形体、明确色块与有秩序的图形标识/广告面板，前中后三层纵深清晰，主体周围留有呼吸空间。
+- 色彩：ACES 电影中性偏冷中间调、整体饱和度受控，仅以局部彩色实景灯光建立焦点（避免多色霓虹互抢）。
+- 材质：二次元柔和渐变角色着色 + 轻微 SSS（**无硬边 cel-shading、无粗黑描边、无真人毛孔**）；环境精准区分玻璃、金属、混凝土、塑料、涂装与布料 PBR 粗糙度；雨后可选局部潮湿地面与光束浮尘。
+- 风险：严禁混入硬边赛璐璐或滑向油腻蜡质真人脸；视频生成必须追加防面部漂移、发束跳变与曝光跳变约束。
+- Prompt skeleton: `UE5-inspired next-generation real-time anime cinematic rendering, contemporary Japanese anime character integrated into a physically grounded urban environment, fashionable street-inspired art direction and bold graphic color blocking, soft gradient anime shading with subtle subsurface scattering and clean readable eyes, Lumen-style global illumination with motivated cool-white practical fixtures and localized colored accent lights, distinct PBR roughness for glass metal concrete and clothing, ACES cinematic tone mapping with gentle highlight roll-off and restrained bloom, no hard cel-shading blocks, no thick black cartoon outlines, no photorealistic skin pores`.
+- 档案参考：[Unreal Engine Lumen](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine)；[ACES Central](https://acescentral.com/)；[Physically Based](https://physicallybased.info/)。
+
+### R23 — Hybrid Anime PBR × Clean Modern Architectural（清透现代建筑次世代二次元）
+
+- 主目标：干净、通透、优雅且具沉浸感的现代建筑/交通空间次世代二次元短片、宣传图与 AI 视频关键帧。
+- 构图：车站大厅或商业交通空间的宽敞尺度、通畅视线、清晰建筑透视与前中后景纵深。
+- 色彩：中性偏冷的清透色彩平衡、克制点缀色与自然曝光，高光柔和压缩保留白色灯具与浅色表面层次。
+- 材质：玻璃兼具透明度与克制反射、金属栏杆/石材/瓷砖保留细微粗糙度纹理，角色皮肤/头发/布料高光比建筑反光表面更柔和；禁止整片干地面变纯镜面。
+- 风险：严禁硬边赛璐璐、粗黑描边、浓雾与过度锐化；镜头运动须保持建筑结构与透视连续不扭曲。
+- Prompt skeleton: `UE5-inspired next-generation real-time anime cinematic rendering, refined modern Japanese anime character inside a spacious contemporary station concourse, clean modern aesthetics and airy spatial depth, soft gradient anime shading with smooth shadow transitions and clear readable facial planes, Lumen-style global illumination with cool-white practical fixtures and balanced ambient fill, distinct PBR glass metal stone and tile materials with controlled reflections, faint atmospheric haze, ACES cinematic tone mapping with gentle highlight compression and restrained bloom, no hard cel-shading blocks, no thick black outlines, no photorealistic skin pores`.
+- 档案参考：[Unreal Engine Lumen](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine)；[ACES Central](https://acescentral.com/)；[Physically Based](https://physicallybased.info/)。
 
 ## C. 角色海报配方通用约束
 

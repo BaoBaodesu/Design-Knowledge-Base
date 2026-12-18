@@ -1,19 +1,20 @@
 # AGENTS.md — 设计师知识库使用说明（给 AI Agent）
 
-本仓库是中文设计参考知识库（v1，更新至 2026-12-16）。用它来推荐参考网站、拆解参考画面机制、规划电影机位与动画场面调度、决策专业打光与 CMF 质感、选择与组合设计风格、判断受众匹配、生成 AI 视觉提示词并验收。回答用户时用中文。
+本仓库是中文设计参考知识库（v1，更新至 2026-12-18）。用它来推荐参考网站、拆解参考画面机制、规划电影机位与动画场面调度、决策专业打光与 CMF 质感、选择与组合设计风格、判断受众匹配、生成 AI 视觉提示词并验收。回答用户时用中文。
 
 ## 1. 先读什么
 
 0. `08-agent-visual-design-system.md`：任务路由、风格选择、组合、提示词组装与验收流程（执行视觉设计任务时优先读）。
 0. `09-style-taxonomy-and-relations.md`：风格类型、概念边界与关系类型。
-0. `10-visual-recipes.md` 与 `data/visual-recipes.json`：扩展风格档案（15 种）、可靠参考图与 21 个可复用视觉配方（R01–R21，JSON 为机器读取入口）。
-0. `data/style-relations.json`：机器可读的 15 个扩展风格完整档案（含 5 个动画/三渲二 NPR 风格）、分级来源、参考图、关系、边界说明及主库 29 种风格的 `core_style_classifications`。
-0. `12-style-compatibility-and-composition.md` 与 `data/compatibility-matrix.json`：9×9 类型兼容矩阵、43 组风格对兼容表、维度所有权与 Agent 自主组合算法。
-0. `data/extended-prompts.json`：21 种扩展与高频主库风格的模块化提示词（`modular_tokens`），支持按视觉维度拼装。
+0. `10-visual-recipes.md` 与 `data/visual-recipes.json`：扩展风格档案（16 种）、可靠参考图与 23 个可复用视觉配方（R01–R23，JSON 为机器读取入口）。
+0. `data/style-relations.json`：机器可读的 16 个扩展风格完整档案（含 6 个次世代二次元/动画 NPR 风格）、分级来源、参考图、关系、边界说明及主库 29 种风格的 `core_style_classifications`。
+0. `12-style-compatibility-and-composition.md` 与 `data/compatibility-matrix.json`：9×9 类型兼容矩阵、46 组风格对兼容表、维度所有权与 Agent 自主组合算法。
+0. `data/extended-prompts.json`：22 种扩展与高频主库风格的模块化提示词（`modular_tokens`），支持按视觉维度拼装。
 0. `14-cinematography-and-anime-staging.md` 与 `data/cinematography-grammar.json`：电影构图、6 步机位与焦段决策、动机化运镜闸门与二次元动画调度语法。
 0. `15-reference-deconstruction-and-transfer.md` 与 `data/deconstruction-schema.json`：参考静帧/片段七维反向拆解协议与「保留机制 / 改写形式 / 禁止照搬」迁移法。
-0. `16-lighting-and-optical-grammar.md` 与 `data/lighting-grammar.json`：5 步布光决策树、12 种经典布光阵型、10 种物理光学现象门控、三媒介转译（AI/Blender/NPR）与 44 风格光照三档隔离。
+0. `16-lighting-and-optical-grammar.md` 与 `data/lighting-grammar.json`：5 步布光决策树、12 种经典布光阵型、10 种物理光学现象门控、三媒介转译（AI/Blender/NPR）与 45 风格光照三档隔离。
 0. `17-material-cmf-and-craft-tokens.md` 与 `data/craft-tokens.json`：跨流派 12 项工业 CMF 表面工艺、材质对撞、8 项建筑展台肌理、9 项色彩机制与 10 项 AI 工程防瑕疵控制词。
+0. `18-nextgen-anime-character-and-hybrid-pbr.md`：当代次世代二次元主流流派（Hybrid NPR/PBR 无描边柔渐变 + PBR 环境 GI + ACES）、角色设计四段解耦法、清洁稳定性模块与 AI 视频连续性约束。
 0. `11-design-evaluation.md`：视觉质量验收标准（含通用海报、Web/UI FDB 11 维、动画三渲二与电影镜头 A1–A6、光影质感 L1–L5）。
 
 1. `llms.txt`：全库索引，先读它了解有哪些文件。
@@ -51,7 +52,7 @@
 | 社媒内容 / 短视频 | kinetic、clay、y2k、gradient、neobrutal、acid | Motionographer(13)、Promonews(21)、Golden Wolf(25)、EyeCannndy(40)、Cosmos(97)、Pinterest(95) | 07 提示词；平台审美差异见 03 地域/平台观察 |
 | 电商 | clay、guochao、organic、minimal、flat（Flat 2.0） | 花瓣(S4)、站酷(S3)、Landingfolio(62)、Mobbin(43)、Page Flows(44，结账/订阅流程)、Pinterest(95) | 原文 100 个里没有专门的电商站，需要说明这一点；产品棚拍布光与 CMF 材质看 16 / 17 |
 | AI 出图 / AI 视频 | 任意风格，先在 07 找模板 | ShotDeck(36)、StillsLab(38)、Flim(39)、EyeCannndy(40)、StudioBinder(41)、Runway AIF(9)、styles.refero.design(S15) | 07 通用建议 → 15 参考拆解 → 16 五步打光 → 17 材质与反瑕疵控制 → 11 节五 L1–L5 验收 |
-| 二次元动画 / 三渲二 / 电影镜头 | anime_cel_film、nextgen_anime_3d2d、painterly_3d_arcane、comic_pop_3d2d、expressive_flat_sakuga、cinematic | GDC Vault(S17)、CGWORLD.jp(S18)、Sakuga Blog(S19)、Sakugabooru(20)、Character Design References(S20)、Living Lines Library(S21)、Team Deakins(S22)、Observations on Film Art(S23)、Fortiche(S24)、Blender Studio(33)、ShotDeck(36)、EyeCannndy(40) | 15 七维拆解 → 14 六步机位决策 → 16 五步打光与 NPR 转译 → 10 配方 R17–R21 → 11 节四 A1–A6 / 节五 L1–L5 验收 |
+| 二次元动画 / 三渲二 / 电影镜头 | **hybrid_anime_pbr（当代次世代主流）**、anime_cel_film、nextgen_anime_3d2d（高风格化硬边）、painterly_3d_arcane、comic_pop_3d2d、expressive_flat_sakuga、cinematic | GDC Vault(S17)、CGWORLD.jp(S18)、Sakuga Blog(S19)、Sakugabooru(20)、Character Design References(S20)、Living Lines Library(S21)、Team Deakins(S22)、Observations on Film Art(S23)、Fortiche(S24)、Blender Studio(33)、ShotDeck(36)、EyeCannndy(40) | 18 流派定调与四段解耦 → 15 七维拆解 → 14 六步机位决策 → 16 五步打光 → 10 配方 R17–R23 → 11 节四 A1–A6 / 节五 L1–L5 验收 |
 
 ## 4. 风格 → 网站 → 提示词的关联查询
 

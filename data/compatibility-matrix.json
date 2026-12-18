@@ -612,6 +612,30 @@
       "recommended_role": "默认避免：极简无影平涂线条与厚重雕塑感油画明暗在体积逻辑上直接冲突",
       "resolution": "除非刻意做角色侵入异次元的超现实反差，否则按镜头叙事二选一",
       "recipe_id": null
+    },
+    {
+      "style_a": "hybrid_anime_pbr",
+      "style_b": "cinematic",
+      "status": "recommended",
+      "recommended_role": "hybrid_anime_pbr 负责无描边柔渐变二次元角色与 PBR 环境 GI 融合，cinematic 负责焦段、构图纵深、实景布光动机与 ACES 影调",
+      "resolution": "严格禁止引入真人皮肤毛孔与写实人类面部特征，也禁止混入硬边赛璐璐描边",
+      "recipe_id": "R22"
+    },
+    {
+      "style_a": "hybrid_anime_pbr",
+      "style_b": "minimal",
+      "status": "recommended",
+      "recommended_role": "minimal 负责现代建筑空间的宽敞通透、克制装饰与留白秩序，hybrid_anime_pbr 负责二次元角色柔和受光与冷白玻璃/石材 PBR 反射",
+      "resolution": "保留建筑材质纹理与干湿/粗糙度差异，避免整片地面变成纯镜面",
+      "recipe_id": "R23"
+    },
+    {
+      "style_a": "hybrid_anime_pbr",
+      "style_b": "nextgen_anime_3d2d",
+      "status": "conflict",
+      "recommended_role": "默认互斥：前者追求无描边柔渐变 + 真实环境 PBR/GI + ACES + 流畅运动，后者追求硬边 1D 赛璐璐色块 + Line Art 彩色描边 + 拍二错帧",
+      "resolution": "按项目目标二选一：当代次世代二次元游戏与现代都市 AI 视频选 hybrid_anime_pbr；高风格化 2D 原画还原选 nextgen_anime_3d2d",
+      "recipe_id": null
     }
   ]
 }

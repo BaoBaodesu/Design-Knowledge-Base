@@ -1,7 +1,7 @@
 ---
 title: "风格分类体系与关系图谱"
 description: "定义风格类型、层级、关系与兼容规则，避免将艺术运动、审美潮流和制作技法混为一谈"
-updated: 2026-12-13
+updated: 2026-12-18
 tags: [taxonomy, ontology, style-relations]
 ---
 
@@ -45,7 +45,7 @@ tags: [taxonomy, ontology, style-relations]
 - **Glitch Art ≠ Cyberpunk**：故障艺术是数字图像表现方式，可用于赛博朋克，也可独立使用。
 - **Surrealist Collage 与 Cut-out Collage 不同**：前者是观念/图像组合逻辑，后者是素材剪切与叠层技法。
 - **Risograph** 是具体印刷工艺及其视觉美学，不应仅被理解成颗粒滤镜。
-- **三渲二（`nextgen_anime_3d2d`）≠ PBR 写实 3D + 边缘描边滤镜**：三渲二的核心是自定义/平滑法线、1D 阶梯着色、彩色线稿与角色/相机分拍（on-2s vs on-1s），而不是拿默认塑料感 3D 套一层滤镜。
+- **次世代二次元主流（`hybrid_anime_pbr`）≠ 硬边赛璐璐三渲二（`nextgen_anime_3d2d`）≠ 真人写实 CG**：当代次世代二次元游戏与 AI 视频的主流是 `hybrid_anime_pbr`（无粗黑描边、柔和渐变二次元面部 + 轻微 SSS + 真实 PBR 都市/建筑环境 GI 反弹光 + ACES 色管）；而硬边赛璐璐三渲二（`nextgen_anime_3d2d`）属于高风格化 2D 原画还原分支（1D 阶梯阴影、彩色描边 Line Art、角色 on-2s 分拍），两者互斥不可混拼。
 - **剧场版赛璐珞（`anime_cel_film`）≠ 绘本 3D（`painterly_3d_arcane`）≠ 美漫印刷三渲二（`comic_pop_3d2d`）≠ 无影作画（`expressive_flat_sakuga`）**：四者分别对应“清透 2 档赛璐珞 + 撮影融合”“无黑边方向笔触厚涂”“网点排线与 CMYK 景深错位”“去影平面弹性线条”，必须按叙事与制作条件明确区分。
 
 ## 来源与参考图等级
@@ -110,14 +110,14 @@ tags: [taxonomy, ontology, style-relations]
 }
 ```
 
-## 当前知识库的推荐归类（主库 29 + 扩展层 15）
+## 当前知识库的推荐归类（主库 29 + 扩展层 16）
 
-完整机器可读映射见 `data/style-relations.json` 的 `core_style_classifications`（主库 29 种）与 `entries[]`（扩展层 15 种）：
+完整机器可读映射见 `data/style-relations.json` 的 `core_style_classifications`（主库 29 种）与 `entries[]`（扩展层 16 种）：
 
 - 历史运动（`historical_movement`）：`bauhaus`、`memphis`（主库）；`constructivism`、`de_stijl`、`art_nouveau`、`art_deco`、`pop_art`（扩展层）。
 - 平面体系（`graphic_design_system`）：`swiss`、`editorial`（主库）；`brutalist_graphic`（扩展层，与网页 `brutal` 分开）。
 - 时代/数字美学（`visual_aesthetic`）：`y2k`、`cyber`、`vapor`、`japanese`、`guochao`、`luxury`、`organic`、`acid`、`retroweb`（主库）；`frutiger_aero`（扩展层）。
-- 视觉艺术风格（`visual_art_style`）：`minimal`（主库）；`glitch_art`、`surrealist_collage`、`anime_cel_film`、`painterly_3d_arcane`、`expressive_flat_sakuga`（扩展层）。
+- 视觉艺术风格（`visual_art_style`）：`minimal`（主库）；`glitch_art`、`surrealist_collage`、`anime_cel_film`、`painterly_3d_arcane`、`expressive_flat_sakuga`、`hybrid_anime_pbr`（扩展层）。
 - 界面风格（`interface_style`）：`brutal`、`neobrutal`、`glass`、`neumorph`、`flat`、`skeuo`、`darkmode`、`webgl`（主库）。
 - 图像技法（`image_technique`）：`riso`、`handdrawn`、`cinematic`（主库）；`cutout_collage`、`nextgen_anime_3d2d`、`comic_pop_3d2d`（扩展层）。
 - 材质语言（`material_language`）：`clay`、`gradient`（主库）。

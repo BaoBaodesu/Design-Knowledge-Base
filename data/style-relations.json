@@ -1694,13 +1694,14 @@
     },
     {
       "key": "nextgen_anime_3d2d",
-      "name": "次时代三渲二（NPR 3D-to-2D）",
-      "name_en": "Next-Gen Cel 3D-to-2D (NPR)",
+      "name": "强风格化硬边赛璐璐三渲二（2D 原画还原 NPR）",
+      "name_en": "Stylized Cel 3D-to-2D NPR (Hard Cel Shading)",
       "aliases": [
         "三渲二",
         "次时代二次元",
         "Guilty Gear NPR",
-        "Stylized Anime 3D"
+        "Stylized Anime 3D",
+        "硬边三渲二"
       ],
       "style_type": "image_technique",
       "secondary_types": [
@@ -1826,6 +1827,11 @@
           "type": "has_prompt_recipe",
           "target": "R18",
           "note": "Next-Gen Cel 3D-to-2D × Cinematic Camera Staging"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "hybrid_anime_pbr",
+          "note": "硬边赛璐璐三渲二强调 1D 阶梯硬阴影、彩色描边与角色 on-2s 分拍，属于高风格化 2D 还原分支；主流次世代二次元游戏/AI 视频采用无描边柔渐变 + 真实环境 PBR/GI 的 hybrid_anime_pbr"
         }
       ]
     },
@@ -2172,6 +2178,156 @@
           "note": "Expressive Flat Sakuga × Kinetic Graphic"
         }
       ]
+    },
+    {
+      "key": "hybrid_anime_pbr",
+      "name": "次世代二次元 Hybrid NPR/PBR（UE5 现代电影派）",
+      "name_en": "Next-Gen Hybrid NPR/PBR Anime (UE5 Modern Cinematic)",
+      "aliases": [
+        "Hybrid NPR/PBR",
+        "次世代二次元",
+        "UE5 二次元电影渲染",
+        "现代二次元 PBR",
+        "无描边柔渐变二次元"
+      ],
+      "style_type": "visual_art_style",
+      "secondary_types": [
+        "image_technique",
+        "material_language"
+      ],
+      "historical_period": "2020 年代当代一线次世代二次元游戏（实时过场与都市开放世界）、3D 动画短片与 AI 关键帧/视频主流范式",
+      "origin": "当代次世代二次元游戏与现代实时电影渲染的主流范式：保留精致二次元五官、风格化比例与清晰轮廓，摒弃传统硬边赛璐璐色块与粗黑卡通描边，改用柔和渐变角色着色、轻微次表面散射（SSS）与分区 PBR 材质，并将角色无缝融入具备 Lumen 式动态全局光照、环境色溢出与 ACES 电影色调映射的高品质现代都市或建筑空间。",
+      "visual_signature": [
+        "soft-gradient-anime-shading",
+        "no-hard-cel-no-thick-outline",
+        "pbr-urban-environment-gi",
+        "material-specific-roughness-zoning",
+        "aces-hdr-restrained-bloom",
+        "clean-large-value-groups"
+      ],
+      "layout": [
+        "前中后三层空间纵深清晰，主体周围留出呼吸空间，背景细节服从主体",
+        "潮流都市变体强调有力建筑形体、明确色块与有秩序的图形标识",
+        "清透现代变体强调车站大厅或商业交通空间的宽敞尺度与通畅视线"
+      ],
+      "geometry": [
+        "精致二次元面部平面，鼻口小而明确，头发大中小主发束清晰利落",
+        "内/中/外三层合理服装裁片结构，聚焦 1–2 个强识别设计锚点",
+        "规整可信的现代建筑与都市结构几何（参考 Nanite 资产尺度）"
+      ],
+      "palette": [
+        "中性偏冷的电影中间调，整体饱和度受控，避免霓虹过饱和杂乱",
+        "遵循主色 + 辅助色 + 强调色三层关系，以局部彩色点缀建立焦点",
+        "角色肤色与服装固有色在接收环境色溢出后仍保持干净明确"
+      ],
+      "typography": [
+        "都市环境内允许经过克制设计的图形标识与广告面板，禁止 AI 乱码文字堆砌",
+        "画面标题或 UI 信息须后期独立排版"
+      ],
+      "materials": [
+        "角色皮肤干净平滑带轻微 SSS（杜绝真人毛孔、蜡质与油腻塑料高光）",
+        "布料、皮革、金属、头发具有差异化 Roughness 与 Specular 响应",
+        "环境精确区分玻璃、金属、混凝土、石材、瓷砖、涂装表面与可选局部湿痕"
+      ],
+      "image_treatment": [
+        "ACES 电影色调映射与 HDR 柔和高光滚降，深色区保留细节不死黑",
+        "Bloom 仅轻微环绕明亮实景光源，避免全屏泛白浓雾",
+        "图像清洁稳定性：抑制随机微亮点、盐胡椒反射噪点与过度锐化光晕"
+      ],
+      "lighting": [
+        "参考 Lumen GI 的柔和间接光与动态反弹光，冷白实景灯具为有依据主光源",
+        "角色受光柔和可读，轮廓光严格服从实际光源方向",
+        "微弱体积光与淡薄空气雾建立纵深，同时保持空间与建筑清晰"
+      ],
+      "use_cases": [
+        "anime-shot",
+        "3d-to-2d-sequence",
+        "game-key-art",
+        "character-poster"
+      ],
+      "avoid_or_risks": [
+        "严禁混入硬边 cel-shading 色块与粗黑卡通描边（与柔渐变 PBR GI 直接冲突）",
+        "严禁滑向写实真人面孔、真实皮肤毛孔、蜡质皮肤或油腻塑料高光",
+        "严禁在角色立绘/三视图初期阶段过早堆砌强 Lumen、强体积光与复杂反射干扰设计判断",
+        "严禁出现随机亮斑、盐胡椒微反射、AI 碎发堆砌、面部漂移或曝光跳变"
+      ],
+      "evidence_level": "部分有据",
+      "evidence_notes": "Lumen GI、PBR 物理材质粗糙度与 ACES 色调映射机制依据 Unreal Engine、Physically Based 与 ACES Central 一手文档；二次元角色四段解耦设计法、清洁稳定性模块与潮流都市/清透现代配方来自当代次世代二次元游戏与 AI 视频生产实践。",
+      "references": [
+        {
+          "title": "Lumen Global Illumination and Reflections in Unreal Engine",
+          "publisher": "Epic Games (Unreal Engine Documentation)",
+          "tier": "T1",
+          "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
+          "supports": [
+            "lighting",
+            "materials",
+            "visual_signature"
+          ],
+          "checked": "2026-12-18"
+        },
+        {
+          "title": "ACES Central — Academy Color Encoding System",
+          "publisher": "Academy of Motion Picture Arts and Sciences",
+          "tier": "T1",
+          "url": "https://acescentral.com/",
+          "supports": [
+            "image_treatment",
+            "palette"
+          ],
+          "checked": "2026-12-18"
+        },
+        {
+          "title": "Physically Based — The PBR values database",
+          "publisher": "Physically Based",
+          "tier": "T2",
+          "url": "https://physicallybased.info/",
+          "supports": [
+            "materials",
+            "visual_signature"
+          ],
+          "checked": "2026-12-16"
+        }
+      ],
+      "reference_images": [
+        {
+          "title": "Unreal Engine Lumen Global Illumination & Reflections Documentation",
+          "creator": "Epic Games",
+          "date": "持续更新",
+          "institution": "Unreal Engine Official Documentation",
+          "page_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
+          "image_url": null,
+          "rights": "官方文档与示例归 Epic Games 所有，仅作实时 GI 与反射机制技术参考",
+          "checked": "2026-12-18"
+        }
+      ],
+      "relations": [
+        {
+          "type": "often_combined_with",
+          "target": "cinematic",
+          "note": "cinematic 提供电影机位、焦段纵深与有依据实景布光，hybrid_anime_pbr 提供无描边柔渐变二次元角色与现代 PBR 环境融合"
+        },
+        {
+          "type": "often_combined_with",
+          "target": "minimal",
+          "note": "minimal 约束现代建筑空间的留白与材质克制，构成清透现代建筑变体（R23）"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "nextgen_anime_3d2d",
+          "note": "两者属于次世代二次元中互斥的两条路线：前者为当代主流无描边柔渐变 + PBR GI + ACES，后者为高风格化硬边赛璐璐 + Line Art + 拍二，不可在同一镜头混拼"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R22",
+          "note": "Hybrid Anime PBR × Trendy Urban Graphic"
+        },
+        {
+          "type": "has_prompt_recipe",
+          "target": "R23",
+          "note": "Hybrid Anime PBR × Clean Modern Architectural"
+        }
+      ]
     }
   ],
   "core_style_classifications": {
@@ -2375,7 +2531,8 @@
     "Anime theatrical cel (anime_cel_film) and Next-Gen 3D-to-2D (nextgen_anime_3d2d) rely on intentional 2-3 band shading, edited normals, and controlled compositing (satsuei), not raw 3D PBR + edge filter.",
     "Painterly 3D (painterly_3d_arcane) avoids uniform black outlines in favor of hand-painted brushstroke planes and chiaroscuro lighting.",
     "Comic Pop 3D-to-2D (comic_pop_3d2d) uses halftone/hatching/chromatic-offset DOF as structural shading rules, never letting dots or RGB split obscure character eyes.",
-    "Expressive Flat Sakuga (expressive_flat_sakuga) removes realistic shading intentionally to prioritize silhouette, elastic deformation, and timing/spacing."
+    "Expressive Flat Sakuga (expressive_flat_sakuga) removes realistic shading intentionally to prioritize silhouette, elastic deformation, and timing/spacing.",
+    "Next-Gen Hybrid NPR/PBR Anime (hybrid_anime_pbr) is the contemporary mainstream for modern anime games and AI video: soft gradient anime shading with subtle SSS, no hard cel-shading or thick black outlines, physically grounded PBR environments with GI bounce and ACES tone mapping — strictly distinct from both photorealistic human CG and high-stylization hard cel 3D-to-2D (nextgen_anime_3d2d)."
   ],
   "agent_rules": [
     "Choose one primary style and at most two supporting styles.",

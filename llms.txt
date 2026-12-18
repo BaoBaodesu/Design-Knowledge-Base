@@ -6,25 +6,26 @@ Agent 请先读 AGENTS.md 了解检索路径与推荐规则；程序化检索优
 
 - [08-agent-visual-design-system.md](08-agent-visual-design-system.md): Agent 任务路由、风格选择、组合规则、提示词组装和角色海报专用规则
 - [09-style-taxonomy-and-relations.md](09-style-taxonomy-and-relations.md): 风格类型本体、关系类型、概念边界与字段规范
-- [10-visual-recipes.md](10-visual-recipes.md): 扩展风格完整档案（15 种）、可靠参考图、21 个视觉配方（R01–R21）、组合逻辑与提示词骨架
+- [10-visual-recipes.md](10-visual-recipes.md): 扩展风格完整档案（16 种）、可靠参考图、23 个视觉配方（R01–R23）、组合逻辑与提示词骨架
 - [11-design-evaluation.md](11-design-evaluation.md): 视觉设计验收与评分（含通用海报、Web/UI FDB 11 维、动画三渲二与电影镜头 A1–A6、光影质感 L1–L5）
-- [12-style-compatibility-and-composition.md](12-style-compatibility-and-composition.md): 9×9 类型兼容矩阵、维度所有权、43 组风格对兼容表与 Agent 自主组合 6 步算法
+- [12-style-compatibility-and-composition.md](12-style-compatibility-and-composition.md): 9×9 类型兼容矩阵、维度所有权、46 组风格对兼容表与 Agent 自主组合 6 步算法
 - [14-cinematography-and-anime-staging.md](14-cinematography-and-anime-staging.md): 电影构图、6 步机位决策、焦段心理、动机化运镜闸门与二次元动画场面调度语法
 - [15-reference-deconstruction-and-transfer.md](15-reference-deconstruction-and-transfer.md): 参考画面七维反向拆解协议与「保留机制 / 改写形式 / 禁止照搬」审美迁移法
-- [16-lighting-and-optical-grammar.md](16-lighting-and-optical-grammar.md): 打光、影调与光学物理语法（5 步布光决策、12 种阵型、10 种光学门控、三媒介转译与 44 风格光照三档隔离）
+- [16-lighting-and-optical-grammar.md](16-lighting-and-optical-grammar.md): 打光、影调与光学物理语法（5 步布光决策、12 种阵型、10 种光学门控、三媒介转译与 45 风格光照三档隔离）
 - [17-material-cmf-and-craft-tokens.md](17-material-cmf-and-craft-tokens.md): 跨流派 CMF 材质、建筑展台肌理、色彩科学机制与 AI 生成防瑕疵工程控制词典
+- [18-nextgen-anime-character-and-hybrid-pbr.md](18-nextgen-anime-character-and-hybrid-pbr.md): 当代次世代二次元角色设计四段解耦法、Hybrid NPR/PBR（R22 潮流都市 / R23 清透现代）规范、图像清洁稳定性与 AI 视频连续性约束
 
 - [个性化设计记忆协议](13-personal-taste-memory-and-decision-tree.md) · 可选本地 CLI 接入、八维参考、确认与蒸馏
 
 ## 机器可读扩展数据
 
-- [data/style-relations.json](data/style-relations.json): 15 个扩展风格完整档案（含 5 个动画/三渲二 NPR 风格）、T1–T3 分级来源、作品级参考图、概念边界、关系图谱与主库 29 种风格类型映射
-- [data/visual-recipes.json](data/visual-recipes.json): 21 个可复用视觉配方 JSON（R01–R21）
-- [data/compatibility-matrix.json](data/compatibility-matrix.json): 类型兼容矩阵、维度所有权、8 类交付物约束与 43 组风格对兼容表
-- [data/extended-prompts.json](data/extended-prompts.json): 21 种扩展与高频主库风格的模块化提示词 JSON（含 modular_tokens）
+- [data/style-relations.json](data/style-relations.json): 16 个扩展风格完整档案（含 6 个次世代二次元/动画 NPR 风格）、T1–T3 分级来源、作品级参考图、概念边界、关系图谱与主库 29 种风格类型映射
+- [data/visual-recipes.json](data/visual-recipes.json): 23 个可复用视觉配方 JSON（R01–R23）
+- [data/compatibility-matrix.json](data/compatibility-matrix.json): 类型兼容矩阵、维度所有权、8 类交付物约束与 46 组风格对兼容表
+- [data/extended-prompts.json](data/extended-prompts.json): 22 种扩展与高频主库风格的模块化提示词 JSON（含 modular_tokens）
 - [data/cinematography-grammar.json](data/cinematography-grammar.json): 6 步电影机位决策树、焦段心理、动机化运镜闸门与动画调度规则 JSON
 - [data/deconstruction-schema.json](data/deconstruction-schema.json): 七维参考画面拆解与三栏审美迁移 Schema JSON
-- [data/lighting-grammar.json](data/lighting-grammar.json): 5 步布光决策树、影调键、12 种阵型、10 种光学现象、6 套布光处方与 44 风格光照兼容隔离 JSON
+- [data/lighting-grammar.json](data/lighting-grammar.json): 5 步布光决策树、影调键、12 种阵型、10 种光学现象、7 套布光处方与 45 风格光照兼容隔离 JSON
 - [data/craft-tokens.json](data/craft-tokens.json): 39 条跨流派 CMF 材质、展台肌理、色彩机制与 AI 生成控制词典及 4 组材质对撞配对 JSON
 
 ## 使用说明
